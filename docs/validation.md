@@ -9,8 +9,9 @@ results, and do not silently replace historical experiment records.
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings]"
 python -m nltk.downloader -d .local/nltk_data wordnet
+python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python -m pip check
 python scripts/validate_repo.py syntax
 python scripts/validate_repo.py links
@@ -51,6 +52,21 @@ to train small synthetic local models. No Hugging Face model download or account
 is used. Topic tests include AppTest interactions and two temporary real-export
 checks; `--exclude-rendering` omits those exports only. The ten-section app is
 checked directly by its topic tests rather than added to the six-app global registry.
+
+Day 78's [modern embeddings study](../06-rag-semantic-search/78-modern-embeddings/)
+uses the `embeddings` extra for Sentence Transformers. Prepare its pinned public
+MiniLM files explicitly while online using the command above (roughly 90 MB of
+weights plus configuration). Resources stay under the topic's ignored
+`outputs/model-cache/`. Its required CPU integration test loads local files only
+and fails if the model or package is missing; it never downloads or silently skips.
+The NumPy and TF-IDF paths need only the base runtime. For focused verification:
+
+```bash
+python scripts/validate_repo.py tests --scope 06-rag-semantic-search/78-modern-embeddings
+```
+
+This checks geometry, independent sklearn agreement, token-limit rejection and
+real encoder shapes, not a relevance benchmark or production retrieval system.
 
 For a small change, run its specific test file, then syntax and links:
 

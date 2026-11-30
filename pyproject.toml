@@ -22,6 +22,10 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+embeddings = [
+    "sentence-transformers>=5.7,<6",
+    "transformers>=5,<6",
+]
 nlp = [
     "pydantic>=2,<3",
     "nltk>=3.9,<4",

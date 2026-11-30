@@ -42,6 +42,15 @@ data/processed/
 models/
 outputs/
 
+# Day 78: six inspected preview candidates; author publication review remains pending.
+06-rag-semantic-search/78-modern-embeddings/assets/*
+!06-rag-semantic-search/78-modern-embeddings/assets/01_cosine_similarity_geometry.gif
+!06-rag-semantic-search/78-modern-embeddings/assets/04_l2_normalization.gif
+!06-rag-semantic-search/78-modern-embeddings/assets/06_semantic_embedding_space_2d.png
+!06-rag-semantic-search/78-modern-embeddings/assets/07_semantic_similarity_heatmap.png
+!06-rag-semantic-search/78-modern-embeddings/assets/09_contrastive_learning.gif
+!06-rag-semantic-search/78-modern-embeddings/assets/10_similarity_concentration.gif
+
 # Day 77: four inspected teaching previews; complete interactive galleries stay local.
 05-transformers-llms/77-structured-outputs/assets/*
 !05-transformers-llms/77-structured-outputs/assets/constrained_decoding.gif

@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**77 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning e 15 de NLP/Transformers/LLMs.** O roteiro
+**78 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 1 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -19,6 +19,9 @@ São seis módulos com todos os tópicos implementados:
 [Deep Learning](04-deep-learning/) (10/10)
 e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
 
+O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
+tem **1/11 estudos implementados**: Dia 78. Os Dias 79–88 continuam planejados.
+
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
 delimitados e código didático testado, não implantações em produção.
@@ -30,17 +33,16 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 77 — Structured Outputs](05-transformers-llms/77-structured-outputs/).
-Ele conecta JSON Schema e validação estrita com Pydantic a regras aritméticas,
-comparação com referência e retries limitados. O laboratório visual separado tem
-13 demonstrações, com 6 GIFs, 4 PNGs e 8 HTMLs offline: gramática restrita, máscaras
-de tokens, coerção, funil de validação real, simulações de retry e autorização.
-O funil usa 108 respostas sintéticas; o Monte Carlo simula 100 mil requisições por
-modelo de falha. Quatro previews são selecionados para o portfólio; galerias e
-registros completos ficam ignorados. Não houve chamada a LLM ou ferramenta real
-nem avaliação de provider.
+O tópico mais recente é o [Dia 78 — Modern Embeddings](06-rag-semantic-search/78-modern-embeddings/).
+Ele conecta geometria NumPy, cosseno, produto escalar, distância e normalização
+a um encoder MiniLM real com revisão fixa e execução em CPU. O exemplo compara
+os rankings densos com TF-IDF ajustado apenas nos documentos, usando sete
+documentos e três consultas sintéticas em inglês. Os testes cobrem identidades,
+empates, pooling com máscara, erros de entrada e integração com o modelo local.
+O corpus não tem julgamentos de relevância aprovados e não estabelece um
+vencedor entre métodos, qualidade em português ou resultado em produção.
 A revisão das interpretações pelo autor está pendente.
-Os módulos 6–11 continuam planejados; o inventário em inglês detalha cada estudo.
+Os módulos 7–11 continuam planejados; o inventário em inglês detalha cada estudo.
 
 Implementação, verificação automatizada e revisão de interpretações são estados
 distintos. Itens explicitamente pendentes continuam pendentes; revisões técnicas
@@ -92,9 +94,10 @@ Para a suíte integral, inclua as bibliotecas opcionais utilizadas pelos estudos
 
 ```sh
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python -c "import tiktoken; [tiktoken.get_encoding(n) for n in ('cl100k_base', 'o200k_base')]"
+python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python scripts/validate_repo.py all
 ```
 
