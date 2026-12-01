@@ -1,0 +1,90 @@
+{
+  "selection_date": "2026-12-01",
+  "total_bytes": 1013270,
+  "assets": [
+    {
+      "file": "01_dense_retrieval.gif",
+      "source_run": "outputs/visual-full-2026-12-01-01",
+      "bytes": 112135,
+      "sha256": "018cfe42fbc5da378ec833e782b15169341977597838a5fc64ea1b5f05d679d2",
+      "dimensions": [
+        900,
+        495
+      ],
+      "stored_frames": 5,
+      "total_duration_ms": 4950,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    },
+    {
+      "file": "03_bm25_foundations.png",
+      "source_run": "outputs/visual-full-2026-12-01-01",
+      "bytes": 110669,
+      "sha256": "5e1afea751254c5d327f60b6919eb3dd949587975b6fc05d960898855bd63161",
+      "dimensions": [
+        1380,
+        552
+      ],
+      "stored_frames": 1,
+      "total_duration_ms": 0,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    },
+    {
+      "file": "05_hybrid_ranking_animation.gif",
+      "source_run": "outputs/visual-full-2026-12-01-01",
+      "bytes": 550388,
+      "sha256": "bad7c2aff4709feb2cec98c110fbc6f0530bb813c1958b4f900ec500605bbcc8",
+      "dimensions": [
+        900,
+        495
+      ],
+      "stored_frames": 30,
+      "total_duration_ms": 4800,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    },
+    {
+      "file": "06_rrf_ranking_flow.gif",
+      "source_run": "outputs/visual-full-2026-12-01-01",
+      "bytes": 86737,
+      "sha256": "d2bcee84f5129f9661fbb67ec7af09e034461a3350a137d16464a27f3af14c37",
+      "dimensions": [
+        900,
+        495
+      ],
+      "stored_frames": 6,
+      "total_duration_ms": 4980,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    },
+    {
+      "file": "07_pre_vs_post_filtering.gif",
+      "source_run": "outputs/visual-filtering-2026-12-01-02",
+      "bytes": 106940,
+      "sha256": "74319d666141b0ca9aa51f52b21c5b72d25aea2c6ae533d1838a7b662f41113f",
+      "dimensions": [
+        900,
+        495
+      ],
+      "stored_frames": 25,
+      "total_duration_ms": 4850,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    },
+    {
+      "file": "09_retrieval_evaluation.png",
+      "source_run": "outputs/visual-full-2026-12-01-01",
+      "bytes": 46401,
+      "sha256": "a941c0d3bfc66c38156cedf6d11dd589b52c89bb0a79da753da12aafb59672b6",
+      "dimensions": [
+        1380,
+        575
+      ],
+      "stored_frames": 1,
+      "total_duration_ms": 0,
+      "inspection": "Decoded all frames; visually inspected static views and representative animation states",
+      "review": "Technical inspection by Codex; author interpretation review pending"
+    }
+  ]
+}

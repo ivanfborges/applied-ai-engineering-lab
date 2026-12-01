@@ -429,3 +429,21 @@ outputs/
 !03-statistics-experimentation/48-multiple-testing/assets/04_error_control_tradeoffs.png
 !03-statistics-experimentation/48-multiple-testing/assets/05_peeking_problem.gif
 !03-statistics-experimentation/48-multiple-testing/assets/02_fwer_surface.html
+
+# Day 82: full visual runs remain local; curated previews use a separate allowlist.
+06-rag-semantic-search/82-rag-chunking-strategies/visualizations/
+06-rag-semantic-search/82-rag-chunking-strategies/assets/*
+!06-rag-semantic-search/82-rag-chunking-strategies/assets/01_sliding_window.gif
+!06-rag-semantic-search/82-rag-chunking-strategies/assets/07_parent_child_retrieval.gif
+!06-rag-semantic-search/82-rag-chunking-strategies/assets/10_chunking_heatmaps.png
+!06-rag-semantic-search/82-rag-chunking-strategies/assets/preview_manifest.json
+
+# Day 83: only inspected previews are publication candidates; all runs stay ignored.
+06-rag-semantic-search/83-retrieval-strategies/assets/*
+!06-rag-semantic-search/83-retrieval-strategies/assets/01_dense_retrieval.gif
+!06-rag-semantic-search/83-retrieval-strategies/assets/03_bm25_foundations.png
+!06-rag-semantic-search/83-retrieval-strategies/assets/05_hybrid_ranking_animation.gif
+!06-rag-semantic-search/83-retrieval-strategies/assets/06_rrf_ranking_flow.gif
+!06-rag-semantic-search/83-retrieval-strategies/assets/07_pre_vs_post_filtering.gif
+!06-rag-semantic-search/83-retrieval-strategies/assets/09_retrieval_evaluation.png
+!06-rag-semantic-search/83-retrieval-strategies/assets/preview_manifest.json

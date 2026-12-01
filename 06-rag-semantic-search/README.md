@@ -2,7 +2,7 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 6 spans global Days 78–88. **4 of 11 studies are implemented.**
+Module 6 spans global Days 78–88. **6 of 11 studies are implemented.**
 Author interpretation review is pending and remains separate from implementation.
 
 | Day | Implemented study | Evidence and review status |
@@ -11,6 +11,8 @@ Author interpretation review is pending and remains separate from implementation
 | 79 | [Vector Databases](79-vector-databases/) | Educational exact/IVF search, real CPU FAISS Flat/HNSW/IVFFlat, eligibility counterexample and dated synthetic evidence; database/service comparisons are architectural and pgvector SQL is unexecuted; author interpretation review required |
 | 80 | [Approximate Nearest Neighbors](80-approximate-nearest-neighbors/) | NumPy IVF, real CPU FAISS query-effort sweeps on fixed HNSW/IVF indexes, exact controls, candidate counts and dated recall/latency/build/serialized-size evidence; ScaNN/PQ conceptual; author interpretation review required |
 | 81 | [RAG Architecture I](81-rag-architecture/) | Synthetic ingestion, provenance-preserving word windows, exact sparse TF-IDF search, whole-chunk context budgets and cited extractive substitute; six diagnostic configurations with source/span coverage; no LLM execution; author interpretation review required |
+| 82 | [RAG Chunking Strategies](82-rag-chunking-strategies/) | Tested windows, recursive/structural/similarity splitting, metadata, parent expansion and source-position metrics; separate 13-group visual lab and optional dashboard, with executed synthetic TF-IDF/pinned CPU dense sweeps; no LLM or production benchmark; author interpretation review required |
+| 83 | [Retrieval Strategies](83-retrieval-strategies/) | Tested BM25, exact pinned CPU dense retrieval, RRF and common metadata eligibility; executed synthetic depth diagnostics separate candidate recall, final top-k and unsupported queries; no ANN, reranker or LLM; author interpretation review required |
 
 Day 78 connects learned representations with the geometry used to score them.
 Read its [technical notes and dated record](78-modern-embeddings/notes.md) for
@@ -43,6 +45,32 @@ distinguish source retrieval from complete evidence-span inclusion. The offline
 extractive substitute quotes passages; it does not run an LLM or validate
 whether those passages answer the question.
 
-Days 82–88 remain **planned**: chunking, retrieval strategies, reranking, grounding, evaluation,
+Day 82 isolates segmentation from representation changes and compares evidence
+admission under shared context caps. Its [notes and dated records](82-rag-chunking-strategies/notes.md)
+distinguish unique evidence coverage, repeated context and whole-unit budget
+exclusions. Lexical boundary detection teaches the semantic-chunking mechanism
+in the analytical baseline, whose original records do not evaluate dense
+semantic segmentation.
+
+Its separate [visual learning laboratory](82-rag-chunking-strategies/VISUAL_LAB.md)
+uses nine synthetic documents and ten queries, real measurements, thirteen
+visual groups and an optional local dashboard. Dense CPU diagnostics use a
+pinned cached model and explicit long-input subwindows. Their records remain
+separate from the original analytical runs; author review remains pending.
+
+Day 83 compares lexical, dense and fused rankings under identical eligibility
+constraints. Its [notes and dated diagnostic](83-retrieval-strategies/notes.md)
+separate candidate coverage from final ranking and demonstrate post-filter result
+loss with a fixed-score control. The synthetic judgments and interpretations
+remain pending author review; retrieval does not implement answer abstention.
+
+Its separate [ten-group visual laboratory](83-retrieval-strategies/VISUAL_LAB.md)
+uses 100 fictional documents, twelve fixed queries, actual pinned CPU embeddings,
+offline interactive controls, development-selected fusion parameters and measured
+reserved-query diagnostics. Analytical surfaces, rank controls and independent/
+rank-correlated filtering simulations remain explicitly distinct. Six previews
+were technically inspected; interpretation review remains pending.
+
+Days 84–88 remain **planned**: reranking, grounding, evaluation,
 chain/agent choices and production considerations. No placeholder topic folders
 or implemented RAG generation system are implied.

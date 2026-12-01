@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**81 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 4 de embeddings/busca semântica/RAG.** O roteiro
+**83 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 6 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São seis módulos com todos os tópicos implementados:
 e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
 
 O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
-tem **4/11 estudos implementados**: Dias 78–81. Os Dias 82–88 continuam planejados.
+tem **6/11 estudos implementados**: Dias 78–83. Os Dias 84–88 continuam planejados.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
@@ -33,12 +33,42 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 81 — RAG Architecture I](06-rag-semantic-search/81-rag-architecture/).
-Ele conecta ingestão sintética, chunks com origem e versão, TF-IDF, busca exata,
-orçamento de contexto e um substituto extrativo com citações. Seis configurações
-diagnósticas distinguem recuperação da fonte e preservação do trecho exigido;
-não há execução de LLM nem avaliação de qualidade de respostas geradas.
+O tópico mais recente é o [Dia 83 — Retrieval Strategies](06-rag-semantic-search/83-retrieval-strategies/).
+Ele compara BM25, embeddings MiniLM fixados em CPU e fusão RRF sobre dez documentos
+sintéticos. Filtros comuns de tenant, jurisdição e status restringem ambos os rankings.
+O diagnóstico executado separa recall de candidatos, ranking final e consulta sem
+evidência; não há ANN, reranker, execução de LLM ou benchmark de produção.
+Os rótulos sintéticos e as interpretações requerem revisão do autor.
+
+O [laboratório visual do Dia 83](06-rag-semantic-search/83-retrieval-strategies/VISUAL_LAB.md)
+acrescenta dez grupos, 100 documentos fictícios, doze consultas, embeddings reais
+MiniLM em CPU e uma galeria HTML offline com controles funcionais. As medições
+separam consultas de desenvolvimento e reservadas, cobertura de candidatos,
+ranking final e simulações de filtragem. Seis previews foram tecnicamente
+inspecionados; não há reranker, LLM ou evidência de produção, e as interpretações
+continuam pendentes de revisão do autor. Os registros analíticos anteriores
+permanecem separados.
+
+O [Dia 82 — RAG Chunking Strategies](06-rag-semantic-search/82-rag-chunking-strategies/)
+mantém seus diagnósticos de segmentação e registros anteriores.
+O exemplo analítico compara tamanho, overlap, estrutura, expansão parent-child e fronteiras
+por similaridade lexical em quatro documentos sintéticos. TF-IDF com vocabulário
+e IDF fixos e evidências por posição permitem três execuções diagnósticas com
+limites comuns de contexto. Não há benchmark de embeddings semânticos densos,
+execução de LLM ou avaliação de qualidade de respostas geradas.
 As interpretações permanecem pendentes de revisão do autor.
+
+O [laboratório visual do Dia 82](06-rag-semantic-search/82-rag-chunking-strategies/VISUAL_LAB.md)
+acrescenta 13 grupos conectados, nove documentos sintéticos, filtros de metadados,
+um painel local opcional e varreduras efetivamente executadas com TF-IDF e MiniLM
+fixado em CPU. Cada representação tem CSV e registro próprios; o exemplo analítico
+anterior mantém seus resultados separados. Não há execução ou avaliação de LLM,
+e a revisão das interpretações pelo autor permanece pendente.
+
+O [Dia 81 — RAG Architecture I](06-rag-semantic-search/81-rag-architecture/)
+conecta ingestão sintética, chunks com origem e versão, TF-IDF, busca exata,
+orçamento de contexto e um substituto extrativo com citações. Seus diagnósticos
+distinguem recuperação da fonte e preservação do trecho exigido, sem execução de LLM.
 
 O [Dia 80 — Approximate Nearest Neighbors](06-rag-semantic-search/80-approximate-nearest-neighbors/)
 inclui IVF em NumPy e varreduras de esforço de consulta sobre índices FAISS
