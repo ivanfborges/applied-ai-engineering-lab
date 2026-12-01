@@ -22,6 +22,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+vector-search = [
+    "faiss-cpu>=1.13,<2",
+]
 embeddings = [
     "sentence-transformers>=5.7,<6",
     "transformers>=5,<6",

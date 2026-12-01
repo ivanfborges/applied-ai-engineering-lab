@@ -42,6 +42,13 @@ data/processed/
 models/
 outputs/
 
+# Day 79: four inspected previews; full galleries, CSVs and records stay local.
+06-rag-semantic-search/79-vector-databases/assets/*
+!06-rag-semantic-search/79-vector-databases/assets/05_ivf_query_search.gif
+!06-rag-semantic-search/79-vector-databases/assets/06_product_quantization.gif
+!06-rag-semantic-search/79-vector-databases/assets/08_faiss_pareto_frontier.png
+!06-rag-semantic-search/79-vector-databases/assets/10_metadata_filtering.gif
+
 # Day 78: six inspected preview candidates; author publication review remains pending.
 06-rag-semantic-search/78-modern-embeddings/assets/*
 !06-rag-semantic-search/78-modern-embeddings/assets/01_cosine_similarity_geometry.gif

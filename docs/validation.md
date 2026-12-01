@@ -9,7 +9,7 @@ results, and do not silently replace historical experiment records.
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python -m pip check
@@ -67,6 +67,22 @@ python scripts/validate_repo.py tests --scope 06-rag-semantic-search/78-modern-e
 
 This checks geometry, independent sklearn agreement, token-limit rejection and
 real encoder shapes, not a relevance benchmark or production retrieval system.
+
+Day 79's [vector database study](../06-rag-semantic-search/79-vector-databases/)
+uses `.[dev,vector-search]` for CPU FAISS. Its integration tests require the real
+library, exercise Flat/HNSW/IVFFlat and a temporary index persistence round-trip,
+and do not skip when FAISS is absent. The synthetic inputs require no model
+download, database server or credentials. Run its focused checks with:
+
+```bash
+python scripts/validate_repo.py tests --scope 06-rag-semantic-search/79-vector-databases
+```
+
+That scope also includes the separately authorized visual laboratory's numerical
+and real-export tests: PQ/ADC, eligibility, RRF, context budgets, temporary
+GIF/PNG/HTML generation and a small measured FAISS CSV grid. Tests do not overwrite
+curated previews or historical runs. Browser interaction has separate evidence
+in the topic's visual guide.
 
 For a small change, run its specific test file, then syntax and links:
 
