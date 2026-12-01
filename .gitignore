@@ -42,6 +42,14 @@ data/processed/
 models/
 outputs/
 
+# Day 85: inspected visual preview candidates; galleries and run records stay local.
+06-rag-semantic-search/85-grounding-and-citations/assets/*
+!06-rag-semantic-search/85-grounding-and-citations/assets/02_similarity_heatmap.png
+!06-rag-semantic-search/85-grounding-and-citations/assets/03_claim_evidence_graph.gif
+!06-rag-semantic-search/85-grounding-and-citations/assets/04_grounding_metrics_evolution.gif
+!06-rag-semantic-search/85-grounding-and-citations/assets/05_risk_coverage_curve.png
+!06-rag-semantic-search/85-grounding-and-citations/assets/preview_manifest.json
+
 # Day 80: four technically inspected preview candidates; full runs remain local.
 06-rag-semantic-search/80-approximate-nearest-neighbors/assets/*
 !06-rag-semantic-search/80-approximate-nearest-neighbors/assets/02_exact_vs_ann.gif

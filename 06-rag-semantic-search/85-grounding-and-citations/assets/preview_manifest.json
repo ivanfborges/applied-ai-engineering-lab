@@ -1,0 +1,45 @@
+{
+  "review_status": "author review required",
+  "selection": "Four inspected complementary preview candidates; no publication approval implied",
+  "files": {
+    "02_similarity_heatmap.png": {
+      "bytes": 222756,
+      "sha256": "81b01e40a78f7c26c87bd77ae2a37fdba8a56e982a35bd443bc51bf0af37bf19",
+      "source_run": "20261201T214403375719Z",
+      "dimensions": [
+        1920,
+        1072
+      ]
+    },
+    "03_claim_evidence_graph.gif": {
+      "bytes": 263249,
+      "sha256": "0c507275a8f6b711d56ac30c1af3a116d29a51dac9d41703e65c976ee19fe360",
+      "source_run": "20261201T214403375719Z",
+      "dimensions": [
+        950,
+        532
+      ],
+      "frames": 10
+    },
+    "05_risk_coverage_curve.png": {
+      "bytes": 135357,
+      "sha256": "b2b522dc485675b2905fb343c6332cc4fe4c4ed546ad5a6038ce555cdd218fff",
+      "source_run": "20261201T214403375719Z",
+      "dimensions": [
+        1920,
+        1072
+      ]
+    },
+    "04_grounding_metrics_evolution.gif": {
+      "bytes": 185816,
+      "sha256": "de3c62ad6dd64b1cab4da1c1d8aa2e678338fdb08accd696ffffeca381aa27d9",
+      "source_run": "20261201T214921326628Z",
+      "dimensions": [
+        950,
+        532
+      ],
+      "frames": 10
+    }
+  },
+  "total_preview_bytes": 807178
+}
