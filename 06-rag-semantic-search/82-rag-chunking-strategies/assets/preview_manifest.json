@@ -1,0 +1,26 @@
+{
+  "status": "technically inspected preview candidates; author interpretation review required",
+  "previews": [
+    {
+      "file": "01_sliding_window.gif",
+      "source_run": "full-2026-12-01-03",
+      "source_file": "animations/01_sliding_window.gif",
+      "bytes": 762107,
+      "sha256": "2dae340666aae6c80a9174af227bce0c17ab7c19fd374439c791eeafe06da193"
+    },
+    {
+      "file": "07_parent_child_retrieval.gif",
+      "source_run": "full-2026-12-01-03",
+      "source_file": "animations/07_parent_child_retrieval.gif",
+      "bytes": 399831,
+      "sha256": "98b10777f7f47577ce55671b197aaced081bf3be11c94c7ac88e65cccf0df7d8"
+    },
+    {
+      "file": "10_chunking_heatmaps.png",
+      "source_run": "full-2026-12-01-03",
+      "source_file": "figures/10_chunking_heatmaps.png",
+      "bytes": 488352,
+      "sha256": "a08e8ceb5e8a2b06b03658b812836a5d1253adb268b20ea6e32f7bdfe1ba377a"
+    }
+  ]
+}
