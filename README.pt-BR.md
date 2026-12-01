@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**80 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 3 de embeddings/busca semântica/RAG.** O roteiro
+**81 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 4 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São seis módulos com todos os tópicos implementados:
 e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
 
 O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
-tem **3/11 estudos implementados**: Dias 78–80. Os Dias 81–88 continuam planejados.
+tem **4/11 estudos implementados**: Dias 78–81. Os Dias 82–88 continuam planejados.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
@@ -33,8 +33,15 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 80 — Approximate Nearest Neighbors](06-rag-semantic-search/80-approximate-nearest-neighbors/).
-Ele inclui IVF em NumPy e varreduras de esforço de consulta sobre índices FAISS
+O tópico mais recente é o [Dia 81 — RAG Architecture I](06-rag-semantic-search/81-rag-architecture/).
+Ele conecta ingestão sintética, chunks com origem e versão, TF-IDF, busca exata,
+orçamento de contexto e um substituto extrativo com citações. Seis configurações
+diagnósticas distinguem recuperação da fonte e preservação do trecho exigido;
+não há execução de LLM nem avaliação de qualidade de respostas geradas.
+As interpretações permanecem pendentes de revisão do autor.
+
+O [Dia 80 — Approximate Nearest Neighbors](06-rag-semantic-search/80-approximate-nearest-neighbors/)
+inclui IVF em NumPy e varreduras de esforço de consulta sobre índices FAISS
 fixos, com recall, latências aquecidas p50/p95, candidatos IVF, construção e
 tamanho serializado registrados em dados sintéticos. ScaNN e PQ são discutidos
 conceitualmente; não há comparação executada com eles nem evidência de produção.

@@ -1,0 +1,3 @@
+# Run from this topic directory. Dependency bounds remain canonical at the root.
+-e ../..[dev]
+# Optional dense backend: from the repository root, install .[dev,embeddings].
