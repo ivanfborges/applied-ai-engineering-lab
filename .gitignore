@@ -447,3 +447,12 @@ outputs/
 !06-rag-semantic-search/83-retrieval-strategies/assets/07_pre_vs_post_filtering.gif
 !06-rag-semantic-search/83-retrieval-strategies/assets/09_retrieval_evaluation.png
 !06-rag-semantic-search/83-retrieval-strategies/assets/preview_manifest.json
+
+# Day 84: five inspected preview candidates; dated full runs remain ignored.
+06-rag-semantic-search/84-reranking/assets/*
+!06-rag-semantic-search/84-reranking/assets/04_reranking_animation.gif
+!06-rag-semantic-search/84-reranking/assets/05_mmr_3d_interactive.html
+!06-rag-semantic-search/84-reranking/assets/06_mmr_relevance_diversity.png
+!06-rag-semantic-search/84-reranking/assets/07_candidate_recall_ceiling.gif
+!06-rag-semantic-search/84-reranking/assets/09_contextual_compression.gif
+!06-rag-semantic-search/84-reranking/assets/preview_manifest.json

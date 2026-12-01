@@ -2,7 +2,7 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 6 spans global Days 78–88. **6 of 11 studies are implemented.**
+Module 6 spans global Days 78–88. **7 of 11 studies are implemented.**
 Author interpretation review is pending and remains separate from implementation.
 
 | Day | Implemented study | Evidence and review status |
@@ -13,6 +13,7 @@ Author interpretation review is pending and remains separate from implementation
 | 81 | [RAG Architecture I](81-rag-architecture/) | Synthetic ingestion, provenance-preserving word windows, exact sparse TF-IDF search, whole-chunk context budgets and cited extractive substitute; six diagnostic configurations with source/span coverage; no LLM execution; author interpretation review required |
 | 82 | [RAG Chunking Strategies](82-rag-chunking-strategies/) | Tested windows, recursive/structural/similarity splitting, metadata, parent expansion and source-position metrics; separate 13-group visual lab and optional dashboard, with executed synthetic TF-IDF/pinned CPU dense sweeps; no LLM or production benchmark; author interpretation review required |
 | 83 | [Retrieval Strategies](83-retrieval-strategies/) | Tested BM25, exact pinned CPU dense retrieval, RRF and common metadata eligibility; executed synthetic depth diagnostics separate candidate recall, final top-k and unsupported queries; no ANN, reranker or LLM; author interpretation review required |
+| 84 | [Reranking](84-reranking/) | Analytical 36-configuration diagnostic plus a twelve-group offline visual lab on 60 fictional documents/four queries: real pinned CPU dense retrieval/reranker, eager attention, tested MMR and context preservation, 45 warm local timing rows; no LLM or production benchmark; author interpretation review required |
 
 Day 78 connects learned representations with the geometry used to score them.
 Read its [technical notes and dated record](78-modern-embeddings/notes.md) for
@@ -71,6 +72,19 @@ reserved-query diagnostics. Analytical surfaces, rank controls and independent/
 rank-correlated filtering simulations remain explicitly distinct. Six previews
 were technically inspected; interpretation review remains pending.
 
-Days 84–88 remain **planned**: reranking, grounding, evaluation,
+Day 84 separates candidate discovery, joint pair scoring, diversity selection
+and contextual compression. Its [notes and dated record](84-reranking/notes.md)
+show that better document-level ranking can coexist with missing exception
+evidence; lexical extraction can remove a qualification even with spare budget.
+The synthetic judgments and interpretation candidates require author review.
+
+Its separate [visual laboratory](84-reranking/VISUAL_LAB.md) adds offline HTML
+controls, twelve connected groups, real pinned CPU models, token attention,
+candidate/oracle recall, full-universe metrics and source-aware compression.
+The four-query ranking comparison and single-query warm timing grid are separate
+diagnostics; lower redundancy does not guarantee better nDCG or complete context.
+Implementation and browser checks do not approve the fixture's interpretations.
+
+Days 85–88 remain **planned**: grounding, evaluation,
 chain/agent choices and production considerations. No placeholder topic folders
 or implemented RAG generation system are implied.

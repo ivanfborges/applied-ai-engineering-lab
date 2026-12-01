@@ -1,0 +1,74 @@
+{
+  "created_at_utc": "2026-12-01T20:01:51.935537+00:00",
+  "selection_status": "technically inspected candidates; author review required",
+  "total_bytes": 5632647,
+  "previews": [
+    {
+      "file": "04_reranking_animation.gif",
+      "source_run": "model-20261201T200110447090Z",
+      "source_path": "outputs/visual-lab/model-20261201T200110447090Z/animations/04_reranking_animation.gif",
+      "purpose": "real CPU dense retrieval and cross-encoder",
+      "bytes": 207953,
+      "sha256": "d4fc4d4339d6ac1380ff89008b5174e7e16b46723ab9e93daee19c47a1a4f51e",
+      "author_review": "required",
+      "frames": 18,
+      "duration_ms": 4500,
+      "dimensions": [
+        900,
+        504
+      ]
+    },
+    {
+      "file": "05_mmr_3d_interactive.html",
+      "source_run": "synthetic-20261201T195518443931Z",
+      "source_path": "outputs/visual-lab/synthetic-20261201T195518443931Z/interactive/05_mmr_3d_interactive.html",
+      "purpose": "synthetic MMR geometry; adjustable K/k/lambda",
+      "bytes": 5084385,
+      "sha256": "e197bff4ef8422b3fbd41e989de55345b65faff14d5dd0001b7515d6f6abcdfd",
+      "author_review": "required"
+    },
+    {
+      "file": "06_mmr_relevance_diversity.png",
+      "source_run": "synthetic-20261201T195518443931Z",
+      "source_path": "outputs/visual-lab/synthetic-20261201T195518443931Z/static/06_mmr_relevance_diversity.png",
+      "purpose": "synthetic 101-lambda MMR sweep",
+      "bytes": 62355,
+      "sha256": "89b0c0908d56baf418523606c56365e7d51019010921716b8c62fa805aa04b69",
+      "author_review": "required",
+      "dimensions": [
+        1320,
+        638
+      ]
+    },
+    {
+      "file": "07_candidate_recall_ceiling.gif",
+      "source_run": "synthetic-20261201T195518443931Z",
+      "source_path": "outputs/visual-lab/synthetic-20261201T195518443931Z/animations/07_candidate_recall_ceiling.gif",
+      "purpose": "synthetic fixed-k candidate ceiling",
+      "bytes": 104324,
+      "sha256": "3c5d7303f141554d1c63cf878c5b335564b862224e8bbc7027d6691224a1d70a",
+      "author_review": "required",
+      "frames": 18,
+      "duration_ms": 4500,
+      "dimensions": [
+        900,
+        504
+      ]
+    },
+    {
+      "file": "09_contextual_compression.gif",
+      "source_run": "synthetic-20261201T195518443931Z",
+      "source_path": "outputs/visual-lab/synthetic-20261201T195518443931Z/animations/09_contextual_compression.gif",
+      "purpose": "synthetic lexical compression and qualification loss",
+      "bytes": 173630,
+      "sha256": "4a2e186c7f3e276dd90259f6de0f6faf63894864fccc7f59f33f5215634b0562",
+      "author_review": "required",
+      "frames": 12,
+      "duration_ms": 4500,
+      "dimensions": [
+        900,
+        504
+      ]
+    }
+  ]
+}

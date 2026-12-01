@@ -45,6 +45,9 @@ jobs:
       - name: Prepare pinned Day 78 embedding model
         run: python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 
+      - name: Prepare pinned Day 84 reranker
+        run: python 06-rag-semantic-search/84-reranking/example.py --prepare-model
+
       - name: Check installed dependency contract
         run: |
           python -m pip check

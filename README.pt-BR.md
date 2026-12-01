@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**83 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 6 de embeddings/busca semântica/RAG.** O roteiro
+**84 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 7 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São seis módulos com todos os tópicos implementados:
 e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
 
 O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
-tem **6/11 estudos implementados**: Dias 78–83. Os Dias 84–88 continuam planejados.
+tem **7/11 estudos implementados**: Dias 78–84. Os Dias 85–88 continuam planejados.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
@@ -33,8 +33,24 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 83 — Retrieval Strategies](06-rag-semantic-search/83-retrieval-strategies/).
-Ele compara BM25, embeddings MiniLM fixados em CPU e fusão RRF sobre dez documentos
+O tópico mais recente é o [Dia 84 — Reranking](06-rag-semantic-search/84-reranking/).
+Ele conecta candidatos TF-IDF, um cross-encoder MiniLM real com revisão fixada
+em CPU, MMR incremental e compressão lexical com offsets verificáveis.
+As 36 configurações executadas em oito documentos e duas consultas sintéticas
+separam recall de candidatos, ranking e retenção de trechos de origem.
+Não há execução de LLM ou benchmark de produção; rótulos e interpretações
+requerem revisão do autor.
+
+O [laboratório visual do Dia 84](06-rag-semantic-search/84-reranking/VISUAL_LAB.md)
+conecta doze grupos, 60 documentos fictícios e quatro consultas em uma galeria
+HTML offline. Inclui geometria/MMR interativos, teto de recall, métricas,
+preservação de evidências, atenção real por camada/cabeça e 45 linhas de
+microbenchmarks aquecidos em CPU com modelos fixados. As simulações, a inferência
+real e os registros analíticos anteriores permanecem separados. Não há execução
+de LLM, SLA de produção ou aprovação das interpretações pelo autor.
+
+O [Dia 83 — Retrieval Strategies](06-rag-semantic-search/83-retrieval-strategies/)
+compara BM25, embeddings MiniLM fixados em CPU e fusão RRF sobre dez documentos
 sintéticos. Filtros comuns de tenant, jurisdição e status restringem ambos os rankings.
 O diagnóstico executado separa recall de candidatos, ranking final e consulta sem
 evidência; não há ANN, reranker, execução de LLM ou benchmark de produção.
@@ -147,6 +163,7 @@ python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,exper
 python -m nltk.downloader -d .local/nltk_data wordnet
 python -c "import tiktoken; [tiktoken.get_encoding(n) for n in ('cl100k_base', 'o200k_base')]"
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
+python 06-rag-semantic-search/84-reranking/example.py --prepare-model
 python scripts/validate_repo.py all
 ```
 

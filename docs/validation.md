@@ -12,6 +12,7 @@ python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/w
 python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
+python 06-rag-semantic-search/84-reranking/example.py --prepare-model
 python -m pip check
 python scripts/validate_repo.py syntax
 python scripts/validate_repo.py links
@@ -83,6 +84,19 @@ and real-export tests: PQ/ADC, eligibility, RRF, context budgets, temporary
 GIF/PNG/HTML generation and a small measured FAISS CSV grid. Tests do not overwrite
 curated previews or historical runs. Browser interaction has separate evidence
 in the topic's visual guide.
+
+Day 84's [reranking study](../06-rag-semantic-search/84-reranking/) uses the
+existing `.[dev,embeddings]` extra and a pinned cross-encoder. Prepare it with
+`python 06-rag-semantic-search/84-reranking/example.py --prepare-model` before
+running `python scripts/validate_repo.py tests --scope 06-rag-semantic-search/84-reranking`.
+Preparation may download the public weights; ordinary inference and tests
+require the local snapshot and do not silently download or skip integration.
+The default model cache is shared with Day 78. CI prepares both models explicitly.
+That topic scope also includes its visual numerical tests and real temporary
+PNG/GIF/offline-HTML/CSV exports. The eager-attention integration test requires
+the actual pinned reranker and bi-encoder; it does not download or silently
+skip them. Browser/client parity and local timing have separate dated evidence
+in the [visual guide](../06-rag-semantic-search/84-reranking/VISUAL_LAB.md).
 
 For a small change, run its specific test file, then syntax and links:
 
