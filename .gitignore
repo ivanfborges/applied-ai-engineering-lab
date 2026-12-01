@@ -42,6 +42,13 @@ data/processed/
 models/
 outputs/
 
+# Day 80: four technically inspected preview candidates; full runs remain local.
+06-rag-semantic-search/80-approximate-nearest-neighbors/assets/*
+!06-rag-semantic-search/80-approximate-nearest-neighbors/assets/02_exact_vs_ann.gif
+!06-rag-semantic-search/80-approximate-nearest-neighbors/assets/04_hnsw_query_navigation.gif
+!06-rag-semantic-search/80-approximate-nearest-neighbors/assets/07_pq_distance_lookup.gif
+!06-rag-semantic-search/80-approximate-nearest-neighbors/assets/10_recall_latency_tradeoff.png
+
 # Day 79: four inspected previews; full galleries, CSVs and records stay local.
 06-rag-semantic-search/79-vector-databases/assets/*
 !06-rag-semantic-search/79-vector-databases/assets/05_ivf_query_search.gif
