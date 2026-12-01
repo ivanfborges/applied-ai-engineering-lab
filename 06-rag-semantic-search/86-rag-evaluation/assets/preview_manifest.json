@@ -1,0 +1,34 @@
+{
+  "run_id": "20261201T225130163429Z",
+  "generation_command": "python 06-rag-semantic-search/86-rag-evaluation/visualize.py --all",
+  "review": "Codex technical inspection only; author review required",
+  "browser": "14 interactive pages audited in Chromium 158.0.8127.89, final run 20261201T225130163429Z: 75 checks, including visible titles/axes and rapid-input consistency; zero JavaScript/console errors or external HTTP requests; seven Canvas/WebGL performance warnings.",
+  "assets": {
+    "rag_evaluation_pipeline.gif": {
+      "source": "animations/rag_evaluation_pipeline.gif",
+      "bytes": 1412823,
+      "sha256": "b50a582bd9d8c9dd71f487098e161d458d8e0bf234df638524839ee2887bad8a"
+    },
+    "faithfulness_claim_grounding.gif": {
+      "source": "animations/faithfulness_claim_grounding.gif",
+      "bytes": 126361,
+      "sha256": "3908ebec697eaa7bbabbd8794bcb24ad28d3901d759b89ad2ff87c3494e05ff0"
+    },
+    "context_precision_reranking.gif": {
+      "source": "animations/context_precision_reranking.gif",
+      "bytes": 130480,
+      "sha256": "afc69ea5497e7d6514ce2f50b1d330ef1a73e746683b47f67d908e7cbd980137"
+    },
+    "top_k_tradeoff.gif": {
+      "source": "animations/top_k_tradeoff.gif",
+      "bytes": 179720,
+      "sha256": "9d3b1c47a7d2232182f4c7f4e3da104dda5981ded26eba8ce820dc454ef0db26"
+    },
+    "rag_failure_diagnosis_heatmap.png": {
+      "source": "figures/rag_failure_diagnosis_heatmap.png",
+      "bytes": 95103,
+      "sha256": "3ff2d2df2cb5bf891d88e8be925d1c1b41be2630a029f4c76f38a0b1f2345e36"
+    }
+  },
+  "total_bytes": 1944487
+}

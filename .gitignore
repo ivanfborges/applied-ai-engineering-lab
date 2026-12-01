@@ -464,3 +464,12 @@ outputs/
 !06-rag-semantic-search/84-reranking/assets/07_candidate_recall_ceiling.gif
 !06-rag-semantic-search/84-reranking/assets/09_contextual_compression.gif
 !06-rag-semantic-search/84-reranking/assets/preview_manifest.json
+
+# Day 86: inspected preview candidates only; dated galleries and datasets stay ignored.
+06-rag-semantic-search/86-rag-evaluation/assets/*
+!06-rag-semantic-search/86-rag-evaluation/assets/rag_evaluation_pipeline.gif
+!06-rag-semantic-search/86-rag-evaluation/assets/faithfulness_claim_grounding.gif
+!06-rag-semantic-search/86-rag-evaluation/assets/context_precision_reranking.gif
+!06-rag-semantic-search/86-rag-evaluation/assets/top_k_tradeoff.gif
+!06-rag-semantic-search/86-rag-evaluation/assets/rag_failure_diagnosis_heatmap.png
+!06-rag-semantic-search/86-rag-evaluation/assets/preview_manifest.json

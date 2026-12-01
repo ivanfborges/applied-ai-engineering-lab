@@ -2,7 +2,7 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 6 spans global Days 78–88. **8 of 11 studies are implemented.**
+Module 6 spans global Days 78–88. **9 of 11 studies are implemented.**
 Author interpretation review is pending and remains separate from implementation.
 
 | Day | Implemented study | Evidence and review status |
@@ -15,6 +15,7 @@ Author interpretation review is pending and remains separate from implementation
 | 83 | [Retrieval Strategies](83-retrieval-strategies/) | Tested BM25, exact pinned CPU dense retrieval, RRF and common metadata eligibility; executed synthetic depth diagnostics separate candidate recall, final top-k and unsupported queries; no ANN, reranker or LLM; author interpretation review required |
 | 84 | [Reranking](84-reranking/) | Analytical 36-configuration diagnostic plus a twelve-group offline visual lab on 60 fictional documents/four queries: real pinned CPU dense retrieval/reranker, eager attention, tested MMR and context preservation, 45 warm local timing rows; no LLM or production benchmark; author interpretation review required |
 | 85 | [Grounding and Citations](85-grounding-and-citations/) | Tested claim-support/citation metrics over explicit synthetic annotations, actual TF-IDF contradiction scores, citation-inflation/evidence-removal controls and versioned snapshot/quote integrity checks; no semantic verifier or LLM; author interpretation review required |
+| 86 | [RAG Evaluation](86-rag-evaluation/) | Tested rank-aware context precision, ID/claim recall, faithfulness, completeness, abstention and manual reverse-question lexical proxy; three synthetic questions/twelve fixed scenarios with dated records; no LLM judge or system benchmark; author interpretation review required |
 
 Day 78 connects learned representations with the geometry used to score them.
 Read its [technical notes and dated record](78-modern-embeddings/notes.md) for
@@ -94,6 +95,18 @@ integrity, while semantic support remains an explicit AI-assisted annotation.
 No LLM generation, entailment classifier or source-authority decision is implied;
 the labels and interpretation candidates require author review.
 
-Days 86–88 remain **planned**: evaluation,
-chain/agent choices and production considerations. No placeholder topic folders
-or implemented RAG generation system are implied.
+Day 86 separates ranking, evidence sufficiency, answer-claim support and task
+coverage. Its [notes and dated diagnostic](86-rag-evaluation/notes.md) expose
+stale-source, equivalent-evidence, contradiction and abstention controls using
+explicit synthetic annotations. The lexical proxy is not a semantic relevance
+judge, and the fixture is not a human-validated held-out golden set. Annotation
+and interpretation review remain pending.
+
+Its separate [thirteen-group visual laboratory](86-rag-evaluation/VISUAL_LAB.md)
+adds offline mechanism animations and 3D controls, a 168-case synthetic dataset
+with whole-domain splits, paired bootstrap, simulated evaluator calibration and
+illustrative release gates. No real LLM judge, human-labeling study or production
+release is implied; the visual and analytical execution records remain separate.
+
+Days 87–88 remain **planned**: chain/agent choices and production considerations.
+No placeholder topic folders or implemented RAG generation system are implied.

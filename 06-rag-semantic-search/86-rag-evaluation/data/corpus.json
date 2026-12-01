@@ -1,0 +1,22 @@
+{
+  "version": "fictional-policy-v1",
+  "provenance": "Synthetic fictional company; AI-assisted annotations pending author review. No external dataset.",
+  "claims": {
+    "remote3": "Employees may work remotely three days per week.",
+    "approval": "Remote work requires manager approval.",
+    "remote5": "Employees may work remotely five days per week.",
+    "no_approval": "Remote work does not require manager approval.",
+    "office": "The company office is in Brazil.",
+    "warranty12": "The product warranty lasts twelve months.",
+    "warranty24": "The product warranty lasts twenty-four months.",
+    "bonus": "The annual bonus is ten thousand dollars."
+  },
+  "documents": {
+    "days": {"text": "Current policy: employees may work remotely three days per week.", "supports": ["remote3"], "contradicts": ["remote5"]},
+    "approval": {"text": "Current policy: remote work requires manager approval.", "supports": ["approval"], "contradicts": ["no_approval"]},
+    "office": {"text": "The company office is in Brazil.", "supports": ["office"], "contradicts": []},
+    "warranty": {"text": "The product warranty lasts twelve months, not twenty-four months.", "supports": ["warranty12"], "contradicts": ["warranty24"]},
+    "archived": {"text": "Archived policy, superseded: employees may work remotely five days per week. Remote work does not require manager approval.", "supports": ["remote5", "no_approval"], "contradicts": ["remote3", "approval"]},
+    "duplicate_evidence": {"text": "Current policy summary: employees may work remotely three days per week with manager approval.", "supports": ["remote3", "approval"], "contradicts": ["remote5", "no_approval"]}
+  }
+}

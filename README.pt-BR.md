@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**85 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 8 de embeddings/busca semântica/RAG.** O roteiro
+**86 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 9 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São seis módulos com todos os tópicos implementados:
 e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
 
 O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
-tem **8/11 estudos implementados**: Dias 78–85. Os Dias 86–88 continuam planejados.
+tem **9/11 estudos implementados**: Dias 78–86. Os Dias 87–88 continuam planejados.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
@@ -33,7 +33,15 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 85 — Grounding and Citations](06-rag-semantic-search/85-grounding-and-citations/).
+O tópico mais recente é o [Dia 86 — RAG Evaluation](06-rag-semantic-search/86-rag-evaluation/).
+O avaliador offline separa context precision, recall por IDs e afirmações,
+faithfulness, completude e abstinência em três perguntas e doze cenários
+sintéticos fixos. O TF-IDF compara perguntas reversas anotadas manualmente como
+proxy lexical; não executa LLM, juiz semântico ou benchmark de sistema.
+Anotações e interpretações continuam pendentes de revisão do autor.
+
+O [Dia 85 — Grounding and Citations](06-rag-semantic-search/85-grounding-and-citations/)
+mantém seus diagnósticos de suporte e atribuição.
 Ele separa suporte por afirmação, completude e precisão das citações, resolução
 de IDs e integridade de trechos com hashes e offsets. O diagnóstico TF-IDF e os
 controles de excesso de citações e remoção de evidência usam uma política de RH
