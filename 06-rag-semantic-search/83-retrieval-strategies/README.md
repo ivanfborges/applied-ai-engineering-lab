@@ -102,7 +102,7 @@ documents or held-out queries. There is no parameter selection, ANN index,
 reranker, LLM execution, answer-quality measurement, latency or cost benchmark.
 See [Day 80](../80-approximate-nearest-neighbors/) for ANN recall and
 [Day 81](../81-rag-architecture/) for the context/generation boundary.
-Day 84's reranking remains planned in the [roadmap](../../ROADMAP.md).
+See the implemented [Day 84 reranking study](../84-reranking/) for that separate stage.
 
 ## Interactive visual laboratory
 

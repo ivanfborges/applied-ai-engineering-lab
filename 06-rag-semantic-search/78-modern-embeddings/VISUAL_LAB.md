@@ -349,30 +349,10 @@ groups, plus preview hashes and browser evidence. It references the full
 manifest by hash and does not rewrite historical records. The private raw-study
 source retained its original SHA-256; no LinkedIn draft was edited.
 
-### Proposed root README update — pending author approval
+### Publication and review boundary
 
-Replace the existing Day 78 evidence description after approval of implementation
-and preview selection; do not add a duplicate day or change the count of 78:
-
-> Tested dense-vector geometry and pinned CPU embeddings; separate 15-experiment
-> visual lab with six curated previews, real token pooling and cross-encoder
-> reranking, synthetic contrastive SGD, concentration/hubness and live local
-> search. Synthetic English fixtures and provisional judgments; no general
-> retrieval benchmark or production claim; author interpretation review pending.
-
-Suggested Portuguese wording:
-
-> O Dia 78 inclui um laboratório visual separado com 15 experimentos e seis
-> previews selecionados: geometria, pooling real, treino contrastivo sintético,
-> concentração, hubness, reranking real e busca local ao vivo. As consultas e os
-> julgamentos são sintéticos e provisórios; interpretação do autor pendente,
-> sem benchmark geral ou validação em produção.
-
-Review the six candidates, confirm provisional judgments and interpretations,
-then approve the root wording. Inspect `git diff` and the deliberate asset list
-before staging. Commit/push only through a later explicitly authorized action.
-
-The root EN/PT visual evidence description remains unchanged during this phase,
-as requested. A proposed entry will be supplied for author review after the
-implementation and preview set are concrete. No commit, push or publication
-occurs automatically.
+Six selected previews illustrate the separate visual phase; full generated
+galleries and execution records remain ignored. Technical inspection is not
+approval of synthetic judgments or interpretations. Those remain pending author
+review, independently of navigation and implementation updates. See the
+[central curation record](../../docs/CURATION.md) for selected review items.

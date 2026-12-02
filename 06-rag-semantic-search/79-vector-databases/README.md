@@ -8,8 +8,8 @@ recommendations and RAG even when the underlying index is exact.
 
 This study connects FAISS, pgvector, Pinecone, Weaviate and Vertex AI Vector Search
 without claiming a universal product winner. Day 78 covers
-[embedding geometry](../78-modern-embeddings/); Day 80's planned study will deepen
-ANN algorithm tuning. Here, Flat/HNSW/IVFFlat are small local examples that make
+[embedding geometry](../78-modern-embeddings/); [Day 80](../80-approximate-nearest-neighbors/)
+deepens ANN algorithm tuning. Here, Flat/HNSW/IVFFlat are small local examples that make
 the architecture's contracts testable.
 
 ## Implemented scope

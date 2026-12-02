@@ -11,7 +11,8 @@ do not execute these providers, services or evaluation frameworks.
   cache is in process, not a distributed implementation of the pattern.
 - [AWS Builders' Library — Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/):
   dependency budgets, load amplification and retry considerations. Retry and
-  jitter mechanisms remain conceptual in this topic.
+  jitter remain conceptual in the analytical baseline; the separate visual
+  simulator models them on synthetic requests, without real dependency calls.
 - [Es et al. — Ragas: Automated Evaluation of Retrieval Augmented Generation](https://arxiv.org/abs/2309.15217):
   separate retrieval and generation evaluation dimensions. This study uses
   exact synthetic references and does not install Ragas or execute an LLM judge.

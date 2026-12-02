@@ -103,8 +103,10 @@ Weighted fusion such as $\alpha\widehat s_{\mathrm{dense}}+
 (1-\alpha)\widehat s_{\mathrm{sparse}}$ retains score magnitudes but needs explicit
 normalization, missing-score and constant-score policies. Per-query min-max
 normalization changes with the candidate population and is not probability
-calibration. Weighted fusion and learned fusion are conceptual extensions here,
-not implemented or evaluated alternatives.
+calibration. Weighted fusion and learned fusion are conceptual extensions of
+this analytical baseline, not alternatives evaluated in its dated record below.
+The separate [visual laboratory](VISUAL_LAB.md) implements and evaluates weighted
+fusion on a larger synthetic fixture; learned fusion remains unexecuted.
 
 Branch depth $L$ controls discovery. Final $k$ controls result admission. The
 hybrid candidate set is the union of the two depth-limited lists. RRF cannot

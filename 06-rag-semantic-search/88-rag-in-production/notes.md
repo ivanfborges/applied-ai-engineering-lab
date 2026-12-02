@@ -1,5 +1,10 @@
 # Production RAG: work avoided, failure bounded, quality rechecked
 
+These notes describe `example.py`, `from_scratch.py` and their dated analytical
+record. The separate [visual laboratory](VISUAL_LAB.md) adds synthetic queueing,
+semantic response reuse, retries/backoff and circuit-breaker state. Its workload,
+records and modeled durations are separate; neither phase is a deployed service.
+
 ## Cache consistency is part of the answer contract
 
 A response is reusable only under compatible knowledge, permissions, prompt,
@@ -94,7 +99,8 @@ failed retrieval abstains before any model attempt. Cache hits bypass generation
 and the structural gate, which makes erroneous reuse visible to evaluation.
 
 The reserve is for validation, not a guarantee that fallback can finish. No
-retry, backoff or circuit-breaker state is implemented. In a real service,
+retry, backoff or circuit-breaker state is implemented in the analytical path.
+The visual simulator models those mechanisms separately. In a real service,
 deadline propagation must include network setup, cancellation, queueing,
 serialization and downstream work that might continue after cancellation. The
 [AWS guidance](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)

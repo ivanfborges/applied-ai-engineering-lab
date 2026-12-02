@@ -39,7 +39,8 @@ Use stable Python 3.11+ and the canonical dependency extra:
 
 ```powershell
 python -m pip install -e ".[dev,embeddings]"
-# Explicit network preparation; may reuse the cache already prepared by Day 78.
+# Explicit network preparation: the full topic suite needs both pinned models.
+python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python 06-rag-semantic-search/84-reranking/example.py --prepare-model
 # Ordinary inference is local-only and never downloads missing files.
 python 06-rag-semantic-search/84-reranking/example.py
@@ -50,6 +51,11 @@ python scripts/validate_repo.py links
 ```
 
 The model revision is `233902d25c440f23af6f7d6e94d2946bac0bee0a`.
+For analytical-only iteration, select
+`tests --scope 06-rag-semantic-search/84-reranking/tests/test_reranking.py`;
+that file needs the reranker, not the additional Day 78 bi-encoder used by visual
+integration tests. Preparing resources is an explicit online step; routine tests
+are local-only. Preparing Day 78 alone does not prepare the cross-encoder.
 The default cache is shared with Day 78 under
 `06-rag-semantic-search/78-modern-embeddings/outputs/model-cache`.
 Use the same `--model-cache PATH` on preparation and execution to isolate it.

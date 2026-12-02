@@ -7,6 +7,10 @@ results, and do not silently replace historical experiment records.
 
 ## Choose the scope
 
+The full curriculum also requires **Node.js on PATH** for JavaScript parity
+tests, including Day 86. Check `node --version` before running it; Python extras
+do not install Node. Day 86's analytical-only file does not require Node.
+
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search]"
@@ -92,6 +96,8 @@ running `python scripts/validate_repo.py tests --scope 06-rag-semantic-search/84
 Preparation may download the public weights; ordinary inference and tests
 require the local snapshot and do not silently download or skip integration.
 The default model cache is shared with Day 78. CI prepares both models explicitly.
+For a fresh full Day 84 scope, run **both** preparation commands above: sharing a
+cache directory does not mean that preparing either model prepares the other.
 That topic scope also includes its visual numerical tests and real temporary
 PNG/GIF/offline-HTML/CSV exports. The eager-attention integration test requires
 the actual pinned reranker and bi-encoder; it does not download or silently
@@ -266,6 +272,45 @@ file took about 120 s and Day 77's about 77 s. These are dated observations with
 different coverage, not speed benchmarks or CI predictions. The full curriculum
 numerical suite was not repeated in that review. Keep complete tests and app
 smokes in CI; scoped daily checks do not replace that gate.
+
+### Daily embeddings, semantic search and RAG checks
+
+For Days 78–88, select an analytical file for routine iteration. The table lists
+resources required by that file, not by every visual/app/export test in its topic.
+Use the root `dev` extra in every case; base means the root runtime dependencies.
+Prepare model snapshots explicitly while online using the commands above, then
+run tests offline with the same populated cache. Do not download during tests.
+
+| Day | Analytical file (`--scope` uses its repository-relative path) | Additional requirement |
+|---:|---|---|
+| 78 | [test_embeddings.py](../06-rag-semantic-search/78-modern-embeddings/tests/test_embeddings.py) | `embeddings` extra and pinned MiniLM snapshot |
+| 79 | [test_retrieval.py](../06-rag-semantic-search/79-vector-databases/tests/test_retrieval.py) | `vector-search` extra (real CPU FAISS) |
+| 80 | [test_ann.py](../06-rag-semantic-search/80-approximate-nearest-neighbors/tests/test_ann.py) | `vector-search` extra (real CPU FAISS) |
+| 81 | [test_rag_architecture.py](../06-rag-semantic-search/81-rag-architecture/tests/test_rag_architecture.py) | Base runtime |
+| 82 | [test_chunking.py](../06-rag-semantic-search/82-rag-chunking-strategies/tests/test_chunking.py) | Base runtime |
+| 83 | [test_retrieval.py](../06-rag-semantic-search/83-retrieval-strategies/tests/test_retrieval.py) | `embeddings` extra and pinned MiniLM snapshot |
+| 84 | [test_reranking.py](../06-rag-semantic-search/84-reranking/tests/test_reranking.py) | `embeddings` extra and pinned cross-encoder snapshot |
+| 85 | [test_grounding.py](../06-rag-semantic-search/85-grounding-and-citations/tests/test_grounding.py) | Base runtime |
+| 86 | [test_evaluation.py](../06-rag-semantic-search/86-rag-evaluation/tests/test_evaluation.py) | Base runtime; no Node for this file |
+| 87 | [test_orchestration.py](../06-rag-semantic-search/87-rag-chain-vs-rag-agent/tests/test_orchestration.py) | Base runtime |
+| 88 | [test_production.py](../06-rag-semantic-search/88-rag-in-production/tests/test_production.py) | Standard library at runtime; pytest for tests |
+
+For example, run one file, then general checks:
+
+```powershell
+python scripts/validate_repo.py tests --scope 06-rag-semantic-search/80-approximate-nearest-neighbors/tests/test_ann.py
+python scripts/validate_repo.py syntax
+python scripts/validate_repo.py links
+```
+
+Changing shared numerical logic also requires its affected visual-core tests.
+A directory scope includes all its tests: exports, AppTest interactions and
+neural integration where present. Day 84's full scope needs both pinned models;
+Day 86's full scope needs Node. `--exclude-rendering` neither removes all neural
+inference nor guarantees no widget execution or temporary artifact creation.
+Keep complete export/parity checks when changing those behaviors. Do not relabel
+a focused run as complete module validation or repeat historical timing runs
+just to check Markdown. The runner's existing serial/thread limits still apply.
 
 ## What the runner establishes
 

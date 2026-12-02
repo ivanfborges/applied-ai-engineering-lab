@@ -262,11 +262,9 @@ HTTP requests were observed. One Canvas2D readback warning and four WebGL
 ReadPixels performance warnings were recorded. This is local interaction
 evidence, not native-GPU or cross-browser validation.
 
-Initial attempts to run the Playwright CLI could not write its default profile
-outside the workspace. Browser checks subsequently used the cached Playwright
-library with an explicit workspace profile. An early Python syntax error and
-an interpreter path invoked from the wrong directory were corrected before
-the successful runs; neither is presented as a successful check.
+The recorded browser checks used the cached Playwright library with an explicit
+workspace-local profile. Only the completed checks described above count as
+browser evidence; setup attempts are not successful validations.
 
 A final browser review reproduced an invalid year interval being silently treated
 as an empty eligible set. The UI now reports the invalid range, clears returned

@@ -9,7 +9,7 @@ Author interpretation review is pending and remains separate from implementation
 |---:|---|---|
 | 78 | [Modern Embeddings](78-modern-embeddings/) | NumPy geometry, exact metric/ranking contracts, masked pooling and pinned CPU sentence-encoder/TF-IDF example on synthetic text; author interpretation review required |
 | 79 | [Vector Databases](79-vector-databases/) | Educational exact/IVF search, real CPU FAISS Flat/HNSW/IVFFlat, eligibility counterexample and dated synthetic evidence; database/service comparisons are architectural and pgvector SQL is unexecuted; author interpretation review required |
-| 80 | [Approximate Nearest Neighbors](80-approximate-nearest-neighbors/) | NumPy IVF, real CPU FAISS query-effort sweeps on fixed HNSW/IVF indexes, exact controls, candidate counts and dated recall/latency/build/serialized-size evidence; ScaNN/PQ conceptual; author interpretation review required |
+| 80 | [Approximate Nearest Neighbors](80-approximate-nearest-neighbors/) | NumPy IVF, real CPU FAISS query-effort sweeps on fixed HNSW/IVF indexes, exact controls and dated evidence; separate visual IVF-PQ experiments; actual ScaNN remains unexecuted; author interpretation review required |
 | 81 | [RAG Architecture I](81-rag-architecture/) | Synthetic ingestion, provenance-preserving word windows, exact sparse TF-IDF search, whole-chunk context budgets and cited extractive substitute; six diagnostic configurations with source/span coverage; no LLM execution; author interpretation review required |
 | 82 | [RAG Chunking Strategies](82-rag-chunking-strategies/) | Tested windows, recursive/structural/similarity splitting, metadata, parent expansion and source-position metrics; separate 13-group visual lab and optional dashboard, with executed synthetic TF-IDF/pinned CPU dense sweeps; no LLM or production benchmark; author interpretation review required |
 | 83 | [Retrieval Strategies](83-retrieval-strategies/) | Tested BM25, exact pinned CPU dense retrieval, RRF and common metadata eligibility; executed synthetic depth diagnostics separate candidate recall, final top-k and unsupported queries; no ANN, reranker or LLM; author interpretation review required |
@@ -41,8 +41,9 @@ were technically inspected; interpretation review remains pending.
 Day 80 isolates approximation mechanisms and query budgets. Its
 [technical notes and dated records](80-approximate-nearest-neighbors/notes.md)
 separate synthetic neighbor recall, warm serial latency and serialized size
-from semantic relevance, service latency and process memory. ScaNN and PQ
-remain conceptual extensions, not executed comparisons.
+from semantic relevance, service latency and process memory. The separate
+[visual laboratory](80-approximate-nearest-neighbors/VISUAL_LAB.md) executes
+IVF-PQ and construction-parameter sweeps; actual ScaNN remains unexecuted.
 
 Day 81 connects document preparation to retrieval, context selection and the
 generation boundary. Its [technical notes and dated record](81-rag-architecture/notes.md)

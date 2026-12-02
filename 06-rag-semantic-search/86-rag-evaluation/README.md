@@ -28,15 +28,22 @@ ground truth or held-out evaluation data.
 
 ## Run from the repository root
 
-Python 3.11+ and the repository's base scikit-learn dependency are sufficient.
-Use the root dependency contract; no new extra or framework is required.
+Python 3.11+ and the repository's base scikit-learn dependency are sufficient
+for the analytical example. The full topic suite also requires **Node.js on
+PATH** for Python/JavaScript numerical parity; it is not supplied by pip.
+Use the root dependency contract; no new Python extra or framework is required.
 
 ```powershell
 python -m pip install -e ".[dev]"
+node --version  # Required for the full topic suite below.
 python 06-rag-semantic-search/86-rag-evaluation/from_scratch.py
 python 06-rag-semantic-search/86-rag-evaluation/example.py
 python scripts/validate_repo.py tests --scope 06-rag-semantic-search/86-rag-evaluation
 ```
+
+For lightweight analytical-only checks without Node, use
+`python scripts/validate_repo.py tests --scope 06-rag-semantic-search/86-rag-evaluation/tests/test_evaluation.py`.
+That is a partial validation, not a substitute for visual parity/export checks.
 
 The example resolves data relative to its own file and writes a new UTC-dated
 JSON report under ignored `outputs/`; `--output-dir PATH` selects another

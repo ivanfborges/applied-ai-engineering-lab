@@ -32,8 +32,10 @@ queueing and dependency spans answer different questions; stage P95s do not add.
 **What differs between retry, fallback and circuit breaking?**
 A retry repeats an operation, fallback changes path, and a breaker temporarily
 rejects calls to an unhealthy dependency. All need shared budgets and explicit
-failure handling. This study implements one model fallback, not retries or a
-breaker; a missing source produces abstention rather than unsupported generation.
+failure handling. The analytical example implements one model fallback, not
+retries or a breaker; a missing source produces abstention rather than unsupported
+generation. The separate [visual simulator](VISUAL_LAB.md) models retry/backoff
+and breaker state, not real dependency calls or cancellation.
 
 **How would you evaluate a cheaper configuration?**
 Use paired representative questions, quality and freshness slices, end-to-end

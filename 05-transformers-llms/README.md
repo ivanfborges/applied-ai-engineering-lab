@@ -5,7 +5,8 @@
 Module 5 spans global Days 63–77. **15 of 15 studies are implemented.**
 Author interpretation review remains pending; implementation is not approval.
 The following [embeddings, semantic search and RAG module](../06-rag-semantic-search/)
-has started with Day 78; Days 79–88 remain planned.
+now has all eleven studies implemented (Days 78–88); author interpretation
+review remains separate from implementation.
 
 | Day | Implemented study | Evidence and review status |
 |---:|---|---|
