@@ -2,7 +2,7 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 6 spans global Days 78–88. **9 of 11 studies are implemented.**
+Module 6 spans global Days 78–88. **11 of 11 studies are implemented.**
 Author interpretation review is pending and remains separate from implementation.
 
 | Day | Implemented study | Evidence and review status |
@@ -16,6 +16,8 @@ Author interpretation review is pending and remains separate from implementation
 | 84 | [Reranking](84-reranking/) | Analytical 36-configuration diagnostic plus a twelve-group offline visual lab on 60 fictional documents/four queries: real pinned CPU dense retrieval/reranker, eager attention, tested MMR and context preservation, 45 warm local timing rows; no LLM or production benchmark; author interpretation review required |
 | 85 | [Grounding and Citations](85-grounding-and-citations/) | Tested claim-support/citation metrics over explicit synthetic annotations, actual TF-IDF contradiction scores, citation-inflation/evidence-removal controls and versioned snapshot/quote integrity checks; no semantic verifier or LLM; author interpretation review required |
 | 86 | [RAG Evaluation](86-rag-evaluation/) | Tested rank-aware context precision, ID/claim recall, faithfulness, completeness, abstention and manual reverse-question lexical proxy; three synthetic questions/twelve fixed scenarios with dated records; no LLM judge or system benchmark; author interpretation review required |
+| 87 | [RAG Chain vs RAG Agent](87-rag-chain-vs-rag-agent/) | Shared TF-IDF, wider fixed/routed baselines, bounded deterministic adaptive policy and termination tests; 35 synthetic rows and conflicting-policy control; no LLM agent or cost/latency benchmark; author interpretation review required |
+| 88 | [RAG in Production](88-rag-in-production/) | Scoped exact/semantic TTL cache mechanisms, bounded serving fallback, charged failed attempts and paired synthetic snapshot replay; constructed-vector false-hit control; modeled latency/cost only, no LLM or production benchmark; author interpretation review required |
 
 Day 78 connects learned representations with the geometry used to score them.
 Read its [technical notes and dated record](78-modern-embeddings/notes.md) for
@@ -108,5 +110,17 @@ with whole-domain splits, paired bootstrap, simulated evaluator calibration and
 illustrative release gates. No real LLM judge, human-labeling study or production
 release is implied; the visual and analytical execution records remain separate.
 
-Days 87–88 remain **planned**: chain/agent choices and production considerations.
-No placeholder topic folders or implemented RAG generation system are implied.
+Day 87 separates fixed orchestration from model-directed retrieval decisions.
+Its [notes and dated diagnostic](87-rag-chain-vs-rag-agent/notes.md) compare fixed
+top-k breadth, greeting routing and a handwritten adaptive policy using shared
+retrieval and extractive responses. Label coverage does not detect conflicting
+facts; this simulation does not implement an LLM agent. Interpretation review
+remains pending.
+
+Day 88 connects cache consistency, deadlines and cost accounting to independent
+answer evaluation. Its [notes and dated diagnostic](88-rag-in-production/notes.md)
+separate delivered responses, correct answers, stale provenance and accepted
+cache hits across a synthetic source update. Per-snapshot and paired summaries
+support regression inspection without implementing an online evaluation service.
+No LLM generation system or production deployment is implied; author review
+of assumptions and interpretation candidates remains pending.

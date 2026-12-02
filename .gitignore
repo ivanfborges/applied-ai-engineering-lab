@@ -473,3 +473,11 @@ outputs/
 !06-rag-semantic-search/86-rag-evaluation/assets/top_k_tradeoff.gif
 !06-rag-semantic-search/86-rag-evaluation/assets/rag_failure_diagnosis_heatmap.png
 !06-rag-semantic-search/86-rag-evaluation/assets/preview_manifest.json
+
+# Day 88: four inspected preview candidates; full galleries and run records stay local.
+06-rag-semantic-search/88-rag-in-production/assets/*
+!06-rag-semantic-search/88-rag-in-production/assets/01_rag_request_lifecycle.gif
+!06-rag-semantic-search/88-rag-in-production/assets/02_cache_hit_rate_tradeoff.gif
+!06-rag-semantic-search/88-rag-in-production/assets/04_cache_invalidation.gif
+!06-rag-semantic-search/88-rag-in-production/assets/12_continuous_evaluation.gif
+!06-rag-semantic-search/88-rag-in-production/assets/preview_manifest.json

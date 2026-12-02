@@ -10,7 +10,7 @@ production-oriented reasoning across Data Science and Applied AI Engineering.
 
 ## Current Status
 
-**86 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics and 9 embeddings/semantic search/RAG topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
+**88 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics and 11 embeddings/semantic search/RAG topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
 
 Explore [Foundations](00-foundations/) for mathematical and statistical building
 blocks, and [Classical ML](01-classical-machine-learning/) for leakage-aware
@@ -29,8 +29,8 @@ fitting and generalization. [NLP, Transformers and LLMs](05-transformers-llms/)
 connects text representations, attention and training objectives to decoding,
 prompt evaluation and structured-output contracts, with bounded synthetic studies.
 
-- Latest topic: [Day 86 — RAG Evaluation](06-rag-semantic-search/86-rag-evaluation/)
-- Latest module with implemented studies: [Embeddings, Semantic Search and RAG](06-rag-semantic-search/) — 9 of 11 topics implemented; interpretation review pending
+- Latest topic: [Day 88 — RAG in Production](06-rag-semantic-search/88-rag-in-production/)
+- Latest module with implemented studies: [Embeddings, Semantic Search and RAG](06-rag-semantic-search/) — 11 of 11 topics implemented; interpretation review pending
 - Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/) and [Embeddings, Semantic Search and RAG](06-rag-semantic-search/)
 - Full plan: [140-day study roadmap](ROADMAP.md)
 
@@ -157,6 +157,8 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 84 | [Reranking](06-rag-semantic-search/84-reranking/) | Analytical TF-IDF/cross-encoder/MMR/compression diagnostic with 36 synthetic configurations; separate twelve-group offline visual lab on 60 fictional documents with real pinned CPU dense/reranker inference, measured attention and 45 warm timing rows; no LLM or production benchmark; interpretation review pending |
 | 85 | [Grounding and Citations](06-rag-semantic-search/85-grounding-and-citations/) | Tested annotation-based claim/citation metrics, actual TF-IDF contradiction diagnostic and snapshot/quote integrity checks; synthetic citation-inflation and evidence-removal controls; no semantic verifier or LLM evaluation; interpretation review pending |
 | 86 | [RAG Evaluation](06-rag-semantic-search/86-rag-evaluation/) | Tested context precision, ID/claim recall, faithfulness, completeness and abstention over three synthetic questions/twelve fixed scenarios; manual reverse-question TF-IDF proxy and dated records; no LLM judge or system benchmark; interpretation review pending |
+| 87 | [RAG Chain vs RAG Agent](06-rag-semantic-search/87-rag-chain-vs-rag-agent/) | Tested shared TF-IDF retrieval, wider fixed/routed baselines and bounded deterministic adaptive control; 35 synthetic comparison rows and contradiction counterexample; no LLM agent or cost/latency benchmark; interpretation review pending |
+| 88 | [RAG in Production](06-rag-semantic-search/88-rag-in-production/) | Tested scoped TTL cache, bounded fallback, charged failures and paired replay across a synthetic KB update; separate constructed-vector false-hit control; modeled latency/cost, no LLM or production benchmark; interpretation review pending |
 
 ## Roadmap
 
@@ -168,7 +170,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 3 | Experimentation, Causality, and Product Thinking | 45–52 | **8/8 studies implemented; interpretation review pending** |
 | 4 | [Deep Learning](04-deep-learning/) | 53–62 | **10/10 studies implemented; interpretation review pending** |
 | 5 | [NLP, Transformers, and LLMs](05-transformers-llms/) | 63–77 | **15/15 studies implemented; interpretation review pending** |
-| 6 | [Embeddings, Semantic Search, and RAG](06-rag-semantic-search/) | 78–88 | **9/11 studies implemented; interpretation review pending** |
+| 6 | [Embeddings, Semantic Search, and RAG](06-rag-semantic-search/) | 78–88 | **11/11 studies implemented; interpretation review pending** |
 | 7 | Agents and Agentic Workflows | 89–100 | Planned |
 | 8 | MLOps and LLMOps | 101–114 | Planned |
 | 9 | AI System Design | 115–122 | Planned |
@@ -289,7 +291,7 @@ applied-ai-engineering-lab/
 ├── 03-statistics-experimentation/          # Days 45–52 implemented
 ├── 04-deep-learning/                       # Days 53–62 implemented
 ├── 05-transformers-llms/                   # Days 63–77 implemented
-├── 06-rag-semantic-search/                 # Days 78–86 implemented; Days 87–88 planned
+├── 06-rag-semantic-search/                 # Days 78–88 implemented
 ├── 07-agents/                              # published when started
 ├── 08-mlops-llmops/                        # published when started
 ├── 09-ai-system-design/                    # published when started

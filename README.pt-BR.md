@@ -6,21 +6,20 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**86 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 9 de embeddings/busca semântica/RAG.** O roteiro
+**88 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 11 de embeddings/busca semântica/RAG.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
 
-São seis módulos com todos os tópicos implementados:
+São sete módulos com todos os tópicos implementados:
 [Fundamentos](00-foundations/) (15/15),
 [ML clássico](01-classical-machine-learning/) (20/20),
 [Aprendizado não supervisionado e recomendação](02-unsupervised-recommender-systems/) (9/9),
 [Experimentação, causalidade e produto](03-statistics-experimentation/) (8/8),
-[Deep Learning](04-deep-learning/) (10/10)
-e [NLP, Transformers e LLMs](05-transformers-llms/) (15/15).
-
-O sétimo módulo com conteúdo, [Embeddings, busca semântica e RAG](06-rag-semantic-search/),
-tem **9/11 estudos implementados**: Dias 78–86. Os Dias 87–88 continuam planejados.
+[Deep Learning](04-deep-learning/) (10/10),
+[NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
+e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
+A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
 representações, ranking e decisões sob incerteza. Incluem experimentos
@@ -33,12 +32,25 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 86 — RAG Evaluation](06-rag-semantic-search/86-rag-evaluation/).
-O avaliador offline separa context precision, recall por IDs e afirmações,
-faithfulness, completude e abstinência em três perguntas e doze cenários
-sintéticos fixos. O TF-IDF compara perguntas reversas anotadas manualmente como
-proxy lexical; não executa LLM, juiz semântico ou benchmark de sistema.
-Anotações e interpretações continuam pendentes de revisão do autor.
+O tópico mais recente é o [Dia 88 — RAG in Production](06-rag-semantic-search/88-rag-in-production/).
+O replay sintético compara cache com TTL e versionamento, fallback limitado por
+deadline e custos de tentativas com falha. A avaliação pareada distingue resposta
+entregue, correta e com proveniência antiga; um controle separado usa vetores
+construídos para expor falso hit semântico. Latências e custos são modelados,
+sem LLM ou benchmark de produção. Interpretações requerem revisão do autor.
+
+O [Dia 87 — RAG Chain vs RAG Agent](06-rag-semantic-search/87-rag-chain-vs-rag-agent/)
+mantém seu diagnóstico de orquestração.
+O diagnóstico compartilha TF-IDF e respostas extrativas entre fluxos fixos,
+roteamento e um controlador adaptativo determinístico. Compara 35 configurações
+de pergunta/estratégia e expõe cobertura por rótulos com fatos contraditórios.
+Não executa um agente com LLM nem mede custo ou latência. Rótulos e
+interpretações continuam pendentes de revisão do autor.
+
+O [Dia 86 — RAG Evaluation](06-rag-semantic-search/86-rag-evaluation/)
+mantém seus diagnósticos de context precision, recall por IDs e afirmações,
+faithfulness, completude e abstinência sobre três perguntas e doze cenários
+sintéticos fixos, sem juiz LLM ou benchmark de sistema.
 
 O [Dia 85 — Grounding and Citations](06-rag-semantic-search/85-grounding-and-citations/)
 mantém seus diagnósticos de suporte e atribuição.

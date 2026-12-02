@@ -1,0 +1,50 @@
+{
+  "status": "technically inspected preview candidates; author review required",
+  "recorded_date": "2026-12-02",
+  "seed": 42,
+  "requests": 1500,
+  "reproduce": "python 06-rag-semantic-search/88-rag-in-production/visualize.py --all --seed 42 --requests 1500",
+  "local_run": "outputs/visual-full-reviewed-20261202",
+  "run_manifest_sha256": "176ecf85ee1142711f93f85f020d62f27002a06a7263aa537eefaed1e3996b47",
+  "versions": {
+    "python": "3.11.14",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "12.3.0",
+    "plotly": "6.9.0"
+  },
+  "source_sha256": {
+    "production_rag_simulator.py": "96e85e5c74a5fa01badfdbcb910f19c096a72be78deafbd42a6d091b5d79a48f",
+    "from_scratch.py": "71cb0c303a57c8735c7f107869084bd27378f948d8f2628d7c8d2051c09a6fcc",
+    "visual_experiments.py": "1bdbee349ac044ce41ee0f45e97450ff6b25c4f02e9ff615ad90e0a8b9a6bed0",
+    "visual_rendering.py": "5f995feb73269a8188945149eb1ab7b2aa4d8f344bca0729758d1bfca33e63b6",
+    "visualize.py": "dedc16cb183b137491f042bfc092a5ad6683d1f7591eef8ab5470612e9d207f3",
+    "pareto_controls.js": "a9b1ff5eb3ed87d769e0719240184afb840e3efb7bc6b4d0747fa845d931a78e",
+    "playground.py": "a26df86ae7ea5bfeb8d926ff66850390f2194f1ec1e3c89c432d0880c6198558"
+  },
+  "mechanics_sha256": "cd1bd5b0f2721b0dbac989e72f52282121392e338f1a60f054faff1bb7cb2b5f",
+  "inspection": "All GIF frames decoded; four-frame contact sheets manually inspected. Selected bytes match the inspected initial full run. Local HTML/browser checks are separate from author interpretation review.",
+  "previews": [
+    {
+      "file": "01_rag_request_lifecycle.gif",
+      "bytes": 1118244,
+      "sha256": "74ad8cb83e288eb0e8ed73746127ba3d5a14e6b6da00ed15a3678956aefcbdb0"
+    },
+    {
+      "file": "02_cache_hit_rate_tradeoff.gif",
+      "bytes": 374954,
+      "sha256": "35f4a2008d9eb6436b996cc7d3b10285ab02d486ca0d1232dd3bbdb0905fd805"
+    },
+    {
+      "file": "04_cache_invalidation.gif",
+      "bytes": 1261186,
+      "sha256": "3f20deb2eab6fd47d115d0ac70fa52117e2174cb476b92030065717a8725ff13"
+    },
+    {
+      "file": "12_continuous_evaluation.gif",
+      "bytes": 120500,
+      "sha256": "ac06d0148a3283e362bd54e5756f6d364049b3f04ec0fba5c16259e3558a3df9"
+    }
+  ]
+}
