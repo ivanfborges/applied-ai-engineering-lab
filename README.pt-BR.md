@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**88 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs e 11 de embeddings/busca semântica/RAG.** O roteiro
+**89 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 1 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -19,6 +19,8 @@ São sete módulos com todos os tópicos implementados:
 [Deep Learning](04-deep-learning/) (10/10),
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
+O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
+**1/12 estudos implementados** (Dia 89); os Dias 90–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -32,7 +34,16 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 88 — RAG in Production](06-rag-semantic-search/88-rag-in-production/).
+O tópico mais recente é o [Dia 89 — What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/).
+O exemplo com biblioteca padrão compara chain, workflow e uma política
+determinística sobre ferramentas fictícias de pedidos. As três configurações
+executadas totalizam 36 episódios sintéticos com rastros, custos e limites
+comuns. Workflow e política reproduzem os mesmos caminhos padrão; não há
+execução de LLM ou de múltiplos agentes. Rótulos e interpretações requerem
+revisão do autor.
+
+O [Dia 88 — RAG in Production](06-rag-semantic-search/88-rag-in-production/)
+mantém seu estudo de operação de RAG.
 O replay sintético compara cache com TTL e versionamento, fallback limitado por
 deadline e custos de tentativas com falha. A avaliação pareada distingue resposta
 entregue, correta e com proveniência antiga; um controle separado usa vetores
@@ -128,7 +139,7 @@ arquitetura e armazenamento teórico, além de 88 configurações FAISS sintéti
 efetivamente medidas. Quatro previews foram inspecionados; simulações e medições
 permanecem distintas, sem comparação executada entre serviços gerenciados.
 A revisão das interpretações pelo autor está pendente.
-Os módulos 7–11 continuam planejados; o inventário em inglês detalha cada estudo.
+Os módulos 8–11 continuam planejados; o inventário em inglês detalha cada estudo.
 
 Implementação, verificação automatizada e revisão de interpretações são estados
 distintos. Itens explicitamente pendentes continuam pendentes; revisões técnicas
