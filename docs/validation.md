@@ -13,7 +13,7 @@ do not install Node. Day 86's analytical-only file does not require Node.
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python 06-rag-semantic-search/84-reranking/example.py --prepare-model
@@ -37,7 +37,12 @@ required and does not skip when that dependency is absent.
 The `experimentation` extra supplies statsmodels for the Day 46 visual lab,
 Day 48 correction checks and Day 51 clustered inference; their relevant tests
 require the dependency.
-Notebooks additionally use `.[notebooks]` and are not executed by this runner.
+Day 90's [tool calling study](../07-agents/90-tool-calling/) uses `.[dev,agents]`
+for strict Pydantic v2 validation and HTTPX MockTransport integration. The focused
+command is `python scripts/validate_repo.py tests --scope 07-agents/90-tool-calling`.
+Tests require those libraries directly and use no network, credentials or LLM.
+CI installs the same extra; mock timeout exceptions do not validate real network
+timing. Notebooks additionally use `.[notebooks]` and are not executed by this runner.
 Day 63's visual lab uses the `nlp` extra for NLTK and an explicit WordNet
 download for resource-backed morphology. Its analytical scripts need neither.
 CI installs both for the real morphology tests; runtime sections report a missing

@@ -10,7 +10,7 @@ production-oriented reasoning across Data Science and Applied AI Engineering.
 
 ## Current Status
 
-**89 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics and 1 agents topic.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
+**90 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics and 2 agents topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
 
 Explore [Foundations](00-foundations/) for mathematical and statistical building
 blocks, and [Classical ML](01-classical-machine-learning/) for leakage-aware
@@ -29,8 +29,8 @@ fitting and generalization. [NLP, Transformers and LLMs](05-transformers-llms/)
 connects text representations, attention and training objectives to decoding,
 prompt evaluation and structured-output contracts, with bounded synthetic studies.
 
-- Latest topic: [Day 89 — What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/)
-- Latest module with implemented studies: [Agents and Agentic Workflows](07-agents/) — 1 of 12 topics implemented; interpretation review pending
+- Latest topic: [Day 90 — Tool Calling](07-agents/90-tool-calling/)
+- Latest module with implemented studies: [Agents and Agentic Workflows](07-agents/) — 2 of 12 topics implemented; interpretation review pending
 - Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/), [Embeddings, Semantic Search and RAG](06-rag-semantic-search/) and [Agents and Agentic Workflows](07-agents/)
 - Full plan: [140-day study roadmap](ROADMAP.md)
 
@@ -162,6 +162,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 87 | [RAG Chain vs RAG Agent](06-rag-semantic-search/87-rag-chain-vs-rag-agent/) | Tested shared TF-IDF retrieval, wider fixed/routed baselines and bounded deterministic adaptive control; 35 synthetic comparison rows and contradiction counterexample; no LLM agent or cost/latency benchmark; interpretation review pending |
 | 88 | [RAG in Production](06-rag-semantic-search/88-rag-in-production/) | Tested scoped TTL cache, bounded fallback, charged failures and paired replay across a synthetic KB update; separate constructed-vector false-hit control; modeled latency/cost, no LLM or production benchmark; interpretation review pending |
 | 89 | [What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/) | Tested standard-library chain/workflow/policy comparison on fictional order tools; 36 synthetic episodes with evidence traces, costs and shared limits; no LLM or multi-agent execution; interpretation review pending |
+| 90 | [Tool Calling](07-agents/90-tool-calling/) | Strict Pydantic schemas, trusted tool/resource permissions, bounded HTTPX mock GET retries and response binding; eight synthetic retry-budget rows and 54 tests; no LLM or real network execution; interpretation review pending |
 
 ## Roadmap
 
@@ -174,7 +175,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 4 | [Deep Learning](04-deep-learning/) | 53–62 | **10/10 studies implemented; interpretation review pending** |
 | 5 | [NLP, Transformers, and LLMs](05-transformers-llms/) | 63–77 | **15/15 studies implemented; interpretation review pending** |
 | 6 | [Embeddings, Semantic Search, and RAG](06-rag-semantic-search/) | 78–88 | **11/11 studies implemented; interpretation review pending** |
-| 7 | [Agents and Agentic Workflows](07-agents/) | 89–100 | **1/12 studies implemented; interpretation review pending** |
+| 7 | [Agents and Agentic Workflows](07-agents/) | 89–100 | **2/12 studies implemented; interpretation review pending** |
 | 8 | MLOps and LLMOps | 101–114 | Planned |
 | 9 | AI System Design | 115–122 | Planned |
 | 10 | Interview Preparation | 123–132 | Planned |
@@ -227,7 +228,7 @@ Run all repository quality checks:
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python -c "import tiktoken; [tiktoken.get_encoding(n) for n in ('cl100k_base', 'o200k_base')]"
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
@@ -295,7 +296,7 @@ applied-ai-engineering-lab/
 ├── 04-deep-learning/                       # Days 53–62 implemented
 ├── 05-transformers-llms/                   # Days 63–77 implemented
 ├── 06-rag-semantic-search/                 # Days 78–88 implemented
-├── 07-agents/                              # Day 89 implemented; Days 90–100 planned
+├── 07-agents/                              # Days 89–90 implemented; Days 91–100 planned
 ├── 08-mlops-llmops/                        # published when started
 ├── 09-ai-system-design/                    # published when started
 ├── 10-interview-preparation/               # published when started
