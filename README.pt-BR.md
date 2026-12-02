@@ -109,8 +109,9 @@ distinguem recuperação da fonte e preservação do trecho exigido, sem execuç
 O [Dia 80 — Approximate Nearest Neighbors](06-rag-semantic-search/80-approximate-nearest-neighbors/)
 inclui IVF em NumPy e varreduras de esforço de consulta sobre índices FAISS
 fixos, com recall, latências aquecidas p50/p95, candidatos IVF, construção e
-tamanho serializado registrados em dados sintéticos. ScaNN e PQ são discutidos
-conceitualmente; não há comparação executada com eles nem evidência de produção.
+tamanho serializado registrados em dados sintéticos. O laboratório visual
+separado executa experimentos IVF-PQ; ScaNN real continua não executado.
+Esses registros não são evidência de produção nem benchmark de relevância.
 As interpretações permanecem pendentes de revisão do autor.
 
 O [Dia 79](06-rag-semantic-search/79-vector-databases/) conecta busca exata e IVF didático à integração real com FAISS Flat, HNSW
@@ -148,6 +149,8 @@ de escopo limitado estão identificadas no [registro de curadoria](docs/CURATION
 | Como um lote vira atualização e resultado fora do treino? | [Loop de treino PyTorch](04-deep-learning/62-pytorch-training-loop/) | Gradientes explícitos, médias ponderadas, checkpoints copiados e seleção só por validação. Uma configuração sintética, não um ranking; interpretação pendente. |
 | Acurácia com teacher forcing descreve geração livre? | [Arquitetura Transformer I](05-transformers-llms/67-transformer-architecture-i/) | Sequências sintéticas de inversão distintas, alvos deslocados e avaliação por modo. Acurácia de tokens e exact match de sequência respondem perguntas diferentes; sem benchmark de tradução; interpretação pendente. |
 | Uma saída estruturada válida pode ser consumida com segurança? | [Saídas estruturadas](05-transformers-llms/77-structured-outputs/) | Parsing, tipos, aritmética e referência testados; controles separados de permissão e retry didáticos. Contrato válido não é verdade nem autorização; sem avaliação de provedor ou produção; interpretação pendente. |
+| Contexto menos redundante preserva a evidência necessária? | [Reranking](06-rag-semantic-search/84-reranking/) | Reranking CPU com revisão fixada, MMR e controle de intervalos da fonte. Na fixture visual sintética, menor redundância também reduz nDCG; mais orçamento de extração não recupera fontes excluídas. Não mede qualidade de resposta de LLM; interpretação pendente. |
+| Mais cache hits podem significar menos respostas úteis? | [RAG em produção](06-rag-semantic-search/88-rag-in-production/) | Políticas sintéticas pareadas separam entrega, utilidade, frescor e custo hipotético. Mais hits semânticos não garantem maior utilidade; sem serviço implantado ou capacidade medida; interpretação pendente. |
 
 Em uma visita curta, leia a pergunta e os limites do estudo e examine seu código
 e seus testes. Os materiais técnicos detalhados permanecem em inglês.

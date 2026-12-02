@@ -107,6 +107,26 @@ outros estudos, interpretações visuais separadas e novas medições conservam
 seus próprios estados de revisão. Testes aprovados e autorização para editar
 não promovem esses candidatos em lote a conclusões pessoais.
 
+## Fila de revisão de embeddings, busca semântica e RAG — 02/12/2026
+
+Sob autorização para concluir o plano de revisão do módulo, o assistente
+confrontou implementações, definições das métricas e os registros datados abaixo.
+**É curadoria técnica realizada pelo assistente, não análise pessoal ou aprovação
+do autor.** Os resultados são históricos; nenhum benchmark foi reexecutado para
+esta seleção editorial. Testes de regressão numérica são evidência separada.
+
+| Estudo | Pergunta, configuração e registro datado | Resultado observado e interpretação proposta | Limite / responsável pela decisão |
+|---|---|---|---|
+| 83 | [Por que a fusão não venceu?](../06-rag-semantic-search/83-retrieval-strategies/VISUAL_LAB.md#executed-records--december-1-2026) 01/12: 100 documentos fictícios, cinco consultas reservadas respondíveis; K=5, profundidade 15; alpha=.75 e c=10 escolhidos em seis consultas de desenvolvimento. | Recall@5 médio: dense .900, weighted .867, RRF .727; nDCG .927/.892/.782. Cobertura total dos candidatos não preservou o ranking final do dense; a pergunta sem resposta continuou recebendo documentos. | Uma fixture construída, não ranking geral de dense versus híbrido nem qualidade da resposta. Autor: revisar mecanismos de falha e julgamentos sintéticos; pendente. |
+| 84 | [Menor redundância preserva a evidência necessária?](../06-rag-semantic-search/84-reranking/VISUAL_LAB.md#executed-local-records--2026-12-01) 01/12: 60 documentos fictícios, quatro consultas, encoders CPU fixados; K=10, k=3, lambda=.5. | Cross-encoder + MMR reduziu redundância média .72132→.64090 e também nDCG .90814→.82100 frente ao cross-encoder. Na seleção padrão de deadline, mais orçamento de extração não recuperou os quatro intervalos designados já excluídos a montante. | Perda da fonte designada não prova ausência de todo fato semanticamente equivalente. Médias das quatro consultas não são o grid de tempo de uma consulta; sem resultado de qualidade de LLM. Autor: revisar trade-off entre relevância, diversidade e evidência; pendente. |
+| 86 | [Uma resposta fiel ainda pode falhar?](../06-rag-semantic-search/86-rag-evaluation/notes.md#executed-synthetic-diagnostic) 01/12: três perguntas fictícias e doze cenários anotados fixos. | Evidência ausente tem CP=1, claim recall=.5 e faithfulness=1; contexto completo com resposta incompleta também tem faithfulness=1 e completude=.5. A resposta de arquivo é fiel ao contexto fornecido, mas não à referência atual. | Rótulos e fórmulas expõem dimensões distintas, não acurácia empírica de LLM/juiz. Doze cenários não são doze perguntas independentes; o visual usa outra fixture. Autor: revisar autoridade das fontes, rótulos e interpretação; pendente. |
+| 88 | [Mais cache hits podem significar menos respostas úteis?](../06-rag-semantic-search/88-rag-in-production/VISUAL_LAB.md#executed-record--2026-12-02) 02/12: seed 42, 1.500 requisições sintéticas pareadas; exact versionado + fallback versus cache semântico a .97. | Hits exatos 11,73% versus semânticos 34,07%, mas úteis/requisição 70,33% versus 61,47%. No golden separado de 240 requisições, contexto curto manteve disponibilidade técnica 95,42% com utilidade zero. | Tempos/custos modelados e qualidade plantada, não desempenho medido de serviço. Golden separado da comparação com 1.500 requisições; intervalos nominais ignoram dependência por família. Autor: revisar frescor, utilidade e premissas de cache/release; pendente. |
+
+Os Dias 84 e 88 são duas perguntas complementares na raiz, não endosso das
+configurações. As quatro interpretações e os julgamentos sintéticos continuam
+pendentes de revisão pessoal. Outros estudos, fases separadas e novas execuções
+mantêm seus estados; testes aprovados não significam aprovação em lote.
+
 ## Seleção
 
 As cinco entradas cobrem ciclo de ML (16), fronteiras de avaliação (17), premissas

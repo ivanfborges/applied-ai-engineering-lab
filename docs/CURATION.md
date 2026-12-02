@@ -108,6 +108,26 @@ other studies, separate visual interpretations and future measurements retain
 their own review status. Do not promote these candidates in bulk because tests
 passed or editing was authorized.
 
+## Embeddings, semantic search and RAG review queue — December 2, 2026
+
+Under authorization to complete the module review plan, the AI assistant
+compared the implementations, metric definitions and existing dated records
+below. **This is assistant-performed technical curation, not personal author
+analysis or approval.** Results are historical; no benchmark was rerun for this
+editorial selection. Numerical regression checks are separate evidence.
+
+| Study | Question, configuration and dated record | Observed result and interpretation candidate | Boundary / decision owner |
+|---|---|---|---|
+| 83 | [Why did fusion not win?](../06-rag-semantic-search/83-retrieval-strategies/VISUAL_LAB.md#executed-records--december-1-2026) December 1: 100 fictional documents, five answerable reserved queries; K=5, branch depth 15; alpha=.75 and RRF c=10 selected on six development queries. | Mean Recall@5: dense .900, weighted .867, RRF .727; corresponding nDCG .927/.892/.782. Full candidate coverage did not preserve dense's final ranking; the unsupported query still returned documents. | One designed fixture, not a general dense-versus-hybrid ranking or answer-quality result. Author: review the failure mechanisms and synthetic judgments; pending. |
+| 84 | [Does less redundancy preserve required evidence?](../06-rag-semantic-search/84-reranking/VISUAL_LAB.md#executed-local-records--2026-12-01) December 1: 60 fictional documents, four queries, pinned CPU encoders; K=10, k=3, lambda=.5. | Cross-encoder + MMR reduced mean cosine redundancy .72132→.64090 but nDCG .90814→.82100 relative to cross-encoder alone. For the default deadline selection, no added extraction budget recovered the four designated intervals already excluded upstream. | Designated-source loss does not prove loss of every semantically equivalent fact. Four-query ranking means are separate from the one-query warm timing grid; no LLM quality result. Author: review the relevance/diversity/evidence trade-off; pending. |
+| 86 | [Can a faithful answer still fail?](../06-rag-semantic-search/86-rag-evaluation/notes.md#executed-synthetic-diagnostic) December 1: three fictional questions and twelve fixed annotated scenarios. | Missing evidence has CP=1, claim recall=.5, faithfulness=1; a complete context with an incomplete answer also has faithfulness=1 and completeness=.5. The archive answer is faithful to its supplied context but not the current reference. | Annotations and formulas expose independent failure dimensions, not empirical LLM/judge accuracy. Twelve scenarios are not twelve independent questions; the separate visual fixture is not this record. Author: review source authority, labels and interpretation; pending. |
+| 88 | [Can more cache hits mean fewer useful answers?](../06-rag-semantic-search/88-rag-in-production/VISUAL_LAB.md#executed-record--2026-12-02) December 2: seed 42, 1,500 paired synthetic requests, versioned exact + fallback versus semantic cache at .97. | Exact hits 11.73% versus semantic hits 34.07%, but useful/request 70.33% versus 61.47%. In the separate 240-request golden workload, short context retained 95.42% technical availability while useful rate fell to zero. | Modeled durations/costs and planted quality labels, not measured service performance. The golden control is separate from the 1,500-request comparison; nominal intervals ignore family dependence. Author: review freshness, usefulness and cache/release assumptions; pending. |
+
+Days 84 and 88 are two complementary root entry questions, not endorsements of
+their configurations. All four interpretations and synthetic judgments remain
+pending personal author review. Other studies, separate phases and future runs
+retain their existing status; passing tests does not approve them in bulk.
+
 ## Selection
 
 The five entry points cover complementary questions: lifecycle (16), evaluation
