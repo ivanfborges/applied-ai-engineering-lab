@@ -1,0 +1,3 @@
+# Repository install shortcut. Dependency bounds live only in pyproject.toml.
+# Run from this topic directory; includes the shared runtime and test extra.
+-e ../../.[dev]

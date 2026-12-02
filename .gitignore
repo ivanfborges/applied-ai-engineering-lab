@@ -481,3 +481,10 @@ outputs/
 !06-rag-semantic-search/88-rag-in-production/assets/04_cache_invalidation.gif
 !06-rag-semantic-search/88-rag-in-production/assets/12_continuous_evaluation.gif
 !06-rag-semantic-search/88-rag-in-production/assets/preview_manifest.json
+
+# Day 91: three inspected visual previews; full runs remain in ignored outputs/.
+07-agents/91-react-pattern/assets/*
+!07-agents/91-react-pattern/assets/01_react_execution_loop.gif
+!07-agents/91-react-pattern/assets/07_agent_state_trajectory.png
+!07-agents/91-react-pattern/assets/03_context_growth.png
+!07-agents/91-react-pattern/assets/preview_manifest.json

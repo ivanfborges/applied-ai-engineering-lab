@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-02T22:59:36.203009+00:00",
+  "synthetic": true,
+  "author_review_required": true,
+  "source_bundle": "outputs/visual-2026-12-02-04",
+  "lineage_record": "outputs/visual-2026-12-02-04/bundle_origin.json",
+  "inspection": "Seven PNGs and selected GIF first/middle/final states inspected across the review; final offline browser audit passed all five independent HTMLs and dashboard controls. Software WebGL performance warnings remain.",
+  "source_sha256": {
+    "example.py": "37a09b30d47cb453845abea6311fffe4962c24bb275db7392d4432419ca56f8d",
+    "react_simulation.py": "7f3fd511971b3a8f1cd9e1ade8fa94360cca8962e4796d3af306a10cc741fe6d",
+    "visualize_react.py": "01ed0c8c051e02dfac93dc1442de6b25a6852f713e66294e6e80a82cae463aaa"
+  },
+  "previews": [
+    {
+      "file": "01_react_execution_loop.gif",
+      "sha256": "e3c6323bbd153279825aedc4fd6a8ac46832ceeda6957d53157f001e68258ae8",
+      "bytes": 537142,
+      "width": 1105,
+      "height": 680,
+      "frames": 41
+    },
+    {
+      "file": "07_agent_state_trajectory.png",
+      "sha256": "51e1894afbf3638f9e25309405cd18dfddfcb0abe2c1dd5f285a03b3be5487d4",
+      "bytes": 323910,
+      "width": 2340,
+      "height": 1440,
+      "frames": 1
+    },
+    {
+      "file": "03_context_growth.png",
+      "sha256": "cd137219cc161d253f729657d755d81301af70fc53c599c074bfa04f6d714587",
+      "bytes": 213644,
+      "width": 2340,
+      "height": 1440,
+      "frames": 1
+    }
+  ],
+  "other_outputs": "Regenerable HTML, traces, CSV, other GIF/PNG files and dated records remain ignored."
+}

@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**90 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 2 de agentes.** O roteiro
+**91 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 3 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São sete módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
 O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**2/12 estudos implementados** (Dias 89–90); os Dias 91–100 continuam planejados.
+**3/12 estudos implementados** (Dias 89–91); os Dias 92–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,12 +34,14 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 90 — Tool Calling](07-agents/90-tool-calling/).
-O exemplo usa Pydantic e HTTPX com API simulada para validar argumentos,
-permissões de ferramenta e recurso, tentativas limitadas e vínculo entre chamada
-e resposta. Foram executadas oito configurações sintéticas do orçamento de
-tentativas e 54 testes. Não há execução de LLM nem requisições reais de rede;
-as interpretações requerem revisão do autor.
+O tópico mais recente é o [Dia 91 — ReAct Pattern](07-agents/91-react-pattern/).
+O exemplo usa Python padrão e uma política determinística para investigar uma
+queda fictícia de receita: observações mudam a próxima ação, com fallback,
+abstenção, orçamento limitado e conclusão condicionada à evidência. Foram
+executadas 40 combinações sintéticas de cenários, políticas e orçamentos, e
+35 testes passaram. A comparação com um fluxo fixo que sempre consulta o backup
+não estabelece vantagem sobre um workflow com fallback condicional. Não há
+execução de LLM nem identificação causal; as interpretações requerem revisão do autor.
 
 O [Dia 89 — What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/)
 compara chain, workflow e uma política determinística sobre ferramentas fictícias
