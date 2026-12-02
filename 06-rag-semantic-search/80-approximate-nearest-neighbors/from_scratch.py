@@ -19,11 +19,16 @@ def matrix(values, name):
 
 
 def squared_l2(queries, vectors):
+    """Return squared L2 distances, rejecting results outside finite float64."""
     queries, vectors = matrix(queries, "queries"), matrix(vectors, "vectors")
     if queries.shape[1] != vectors.shape[1]:
         raise ValueError("query and vector dimensions must agree")
     # Direct differences avoid cancellation for nearby vectors with large offsets.
-    return np.stack([np.sum((vectors - query) ** 2, axis=1) for query in queries])
+    with np.errstate(over="ignore", invalid="ignore"):
+        distances = np.stack([np.sum((vectors - query) ** 2, axis=1) for query in queries])
+    if not np.isfinite(distances).all():
+        raise ValueError("squared L2 distances exceed finite float64 range")
+    return distances
 
 
 def exact_search(vectors, queries, k):

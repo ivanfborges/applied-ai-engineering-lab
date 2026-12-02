@@ -99,7 +99,11 @@ remain empty. Final assignments are recomputed after the last update. Short
 candidate sets return `-1`/infinity padding. Dense arrays, full sorting and
 Python loops keep the mechanism readable but make it unsuitable as a library
 replacement. Its float64 scoring and independently learned partitions are not
-expected to match FAISS's partial-probe output.
+expected to match FAISS's partial-probe output. Squared distances outside finite
+float64 range raise `ValueError`, rather than becoming infinity ties and a
+plausible but incorrect ranking. This is distinct from intentional infinity
+padding for missing candidates. Large representable distances retain raw L2
+semantics; the implementation does not silently normalize vectors.
 
 ## Quantization and ScaNN
 
@@ -131,8 +135,10 @@ quantization weights residual components parallel to the database vector more
 strongly than orthogonal components. That decomposition is relative to $x$;
 it must not be confused with the single-query projection in $q^\top e$.
 [Guo et al., anisotropic vector quantization](https://arxiv.org/abs/1908.10396).
-This study implements neither the ScaNN trainer nor PQ compression and makes no
-empirical comparison with either.
+The analytical baseline implements neither the ScaNN trainer nor PQ compression.
+The separate [visual laboratory](VISUAL_LAB.md) implements educational PQ/ADC
+and executes FAISS IVF-PQ experiments. Those records do not establish actual
+ScaNN performance or retroactively extend the analytical experiment below.
 
 ## Selecting an operating point and an indexing strategy
 

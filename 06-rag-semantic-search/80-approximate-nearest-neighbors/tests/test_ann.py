@@ -45,6 +45,29 @@ def test_distances_and_exact_ranking_against_scalar_oracle():
     assert_allclose(core.squared_l2([[1e12 + 1]], [[1e12], [1e12 + 2]]), [[1, 1]])
 
 
+@pytest.mark.numerical
+@pytest.mark.parametrize("queries,vectors", [
+    ([[0.0]], [[1e200], [9e199]]),  # Squaring overflows and would invent a tie.
+    ([[1e308]], [[-1e308]]),  # The subtraction itself is not representable.
+    ([[0.0, 0.0]], [[1e154, 1e154]]),  # Individual squares fit, their sum does not.
+])
+def test_unrepresentable_squared_distances_raise(queries, vectors):
+    # A library caller may promote runtime warnings to exceptions. The public
+    # contract must still be ValueError rather than a warning or an inf ranking.
+    with np.errstate(over="raise", invalid="raise"):
+        with pytest.raises(ValueError, match="squared L2 distances.*float64"):
+            core.squared_l2(queries, vectors)
+        with pytest.raises(ValueError, match="squared L2 distances.*float64"):
+            core.exact_search(vectors, queries, 1)
+
+
+@pytest.mark.numerical
+def test_large_representable_squared_distances_keep_metric_and_order():
+    distances, ids = core.exact_search([[1e150], [9e149]], [[0.0]], 2)
+    assert_array_equal(ids, [[1, 0]])
+    assert_allclose(distances, [[8.1e299, 1e300]], rtol=1e-14)
+
+
 def test_recall_shortfalls_order_and_fixed_denominator():
     assert core.recall_at_k([[0, 1, 2], [3, 4, 5]], [[2, 0, -1], [5, -1, -1]]) == 0.5
     assert core.recall_at_k([[1, 2]], [[2, 1]]) == 1
