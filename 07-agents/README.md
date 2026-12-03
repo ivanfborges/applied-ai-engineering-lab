@@ -2,9 +2,9 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 7 spans global Days 89–100. **6 of 12 studies are implemented.**
+Module 7 spans global Days 89–100. **7 of 12 studies are implemented.**
 Implementation and automated validation remain separate from author review of
-interpretations. Days 95–100 are planned in the roadmap.
+interpretations. Days 96–100 are planned in the roadmap.
 
 | Day | Implemented study | Evidence and review status |
 |---:|---|---|
@@ -14,6 +14,7 @@ interpretations. Days 95–100 are planned in the roadmap.
 | 92 | [Planning Agents](92-planning-agents/) | Sequential DAG executor, provenance-bound reuse/invalidation, bounded retries and source replanning, persisted counters and JSON resume; 12 synthetic comparison rows and 49 tests; no LLM, parallel benchmark or external-effect guarantee; author interpretation review required |
 | 93 | [Reflection and Self-Correction](93-reflection/) | Bounded revision with hard acceptance, cycle/stagnation controls and diagnostic best-candidate tracking; 12 synthetic comparisons, two evaluator controls, exact correction/regression model and 47 tests; no LLM benchmark or measured latency/cost; author interpretation review required |
 | 94 | [Agent Memory](94-agent-memory/) | Five analytical retrieval cases plus a separate [ten-section visual lab](94-agent-memory/VISUAL_LAB.md): availability-aware versions, candidate consolidation, original-space vector retrieval, exact context packing and six-policy evaluation; 288 synthetic query/policy/size rows, local timing, 130 tests and four inspected previews; process-local storage, no LLM or production benchmark; author interpretation review required |
+| 95 | [Multi-Agent Systems](95-multi-agent-systems/) | Serial supervisor, lexical router, approved-evidence handoffs, deterministic critic, bounded repair and failure statuses; six synthetic control cases, nine seeded binary-voting configurations and 80 tests; no LLM or autonomous collaboration benchmark; author interpretation review required |
 
 Start with the distinction between interface and control flow. The
 [technical notes](89-ai-agent-fundamentals/notes.md) explain why a deterministic
@@ -26,7 +27,9 @@ adds explicit task dependencies, partial recovery and checkpointed state.
 [Reflection](93-reflection/) adds actionable critique, targeted revision and
 stopping while exposing incomplete acceptance criteria. [Memory](94-agent-memory/)
 adds scoped recall, temporal corrections, selective context and forgetting.
-Future studies introduce coordination,
+[Multi-agent systems](95-multi-agent-systems/) adds role coordination and
+evidence handoffs, with a separate model of dependent voting errors.
+Future studies introduce
 approval, safety and observability.
 
 The separate [Day 89 visual learning lab](89-ai-agent-fundamentals/VISUAL_LAB.md)

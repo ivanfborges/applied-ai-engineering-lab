@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**94 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 6 de agentes.** O roteiro
+**95 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 7 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São sete módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
 O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**6/12 estudos implementados** (Dias 89–94); os Dias 95–100 continuam planejados.
+**7/12 estudos implementados** (Dias 89–95); os Dias 96–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,7 +34,14 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 94 — Agent Memory](07-agents/94-agent-memory/).
+O tópico mais recente é o [Dia 95 — Multi-Agent Systems](07-agents/95-multi-agent-systems/).
+O estudo implementa supervisão serial, roteamento lexical, passagem de evidências
+aprovadas e revisão limitada por um crítico determinístico. Foram executados
+seis casos sintéticos de controle e nove configurações de votação binária com
+erros compartilhados; 80 testes passaram. Não há execução de LLM, agentes
+autônomos ou benchmark de produção. As interpretações requerem revisão do autor.
+
+O [Dia 94 — Agent Memory](07-agents/94-agent-memory/) mantém seu estudo de memória.
 O exemplo usa NumPy e TF-IDF para recuperar memórias sintéticas após filtrar
 tenant, usuário, conversa e validade/disponibilidade temporal. Perfis têm
 consulta por chave e correções versionadas; o exemplo também aplica abstenção,
