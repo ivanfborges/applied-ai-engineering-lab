@@ -1,0 +1,94 @@
+{
+  "source_run": "outputs/visual-2026-12-02-04",
+  "run_utc": "2026-12-03T01:10:20.862256+00:00",
+  "seed": 92,
+  "source_sha256": {
+    "simulation.py": "b2d4691f7994ece71105c426fefff9f0c90f1463768d85a11461ebc856ede85b",
+    "visual_experiments.py": "302155ae31732c3c8e494a8c32ea8a3646054e02cfc5a781ca7efe0347e7e713",
+    "visualizations.py": "7ca617d039a9b99301e22b6fa2bc3789ab31b2570250affa14fcbb4be26fe263"
+  },
+  "dashboard_validation_sha256": "3794b0782aeae26537a4122f34c9690215eca3b96976936325e9d5bf1187f187",
+  "assets": [
+    {
+      "name": "task_decomposition.gif",
+      "bytes": 508409,
+      "frames": 19,
+      "width": 1020,
+      "height": 595,
+      "inspected_frames": [
+        0,
+        1,
+        2,
+        9,
+        18
+      ],
+      "sha256": "d8271634aecce1fff7460de556e58e8c084183c7efd3db6309b770de0cafe99b"
+    },
+    {
+      "name": "sequential_vs_parallel.gif",
+      "bytes": 523756,
+      "frames": 29,
+      "width": 1020,
+      "height": 595,
+      "inspected_frames": [
+        0,
+        1,
+        2,
+        14,
+        28
+      ],
+      "sha256": "1dd5b6cce3d44dfa16930bfee05927af38074014311a56c17631d902db1b874c"
+    },
+    {
+      "name": "dynamic_replanning.gif",
+      "bytes": 501644,
+      "frames": 22,
+      "width": 1020,
+      "height": 595,
+      "inspected_frames": [
+        0,
+        1,
+        2,
+        11,
+        21
+      ],
+      "sha256": "a9b0c3d063b6da03c067d1faf8ba13f99e775c6bf677dd4060d90d24d3467638"
+    },
+    {
+      "name": "long_horizon_reliability.gif",
+      "bytes": 581777,
+      "frames": 26,
+      "width": 1020,
+      "height": 595,
+      "inspected_frames": [
+        0,
+        1,
+        2,
+        13,
+        25
+      ],
+      "sha256": "051df05e5db18640a3e5c3448e60045350502ea30af09b1ce572577e631572a1"
+    }
+  ],
+  "total_preview_bytes": 2115586,
+  "technical_review": "Contact-sheet inspection of listed frames; structural decode/export checks and local offline browser review.",
+  "validation": {
+    "topic_tests_passed": 90,
+    "browser_checks": 14,
+    "browser_errors": 0,
+    "external_requests": 0,
+    "browser_warnings": [
+      "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[.WebGL-0x183c003efc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x183c003efc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x183c003efc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "[.WebGL-0x183c003f3200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+    ],
+    "agent_api_interactions": 9,
+    "repeated_resume_persists_final_progress": true
+  },
+  "author_review_required": true,
+  "limitations": "Windows, Python 3.11.14, headless Chrome with software rendering; not author approval, cross-browser/accessibility/GPU/CI/scientific/production validation."
+}

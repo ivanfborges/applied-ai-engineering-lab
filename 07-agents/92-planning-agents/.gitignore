@@ -1,0 +1,7 @@
+# Full runs belong in ignored outputs/. Only reviewed preview candidates live here.
+assets/*
+!assets/task_decomposition.gif
+!assets/sequential_vs_parallel.gif
+!assets/dynamic_replanning.gif
+!assets/long_horizon_reliability.gif
+!assets/preview_manifest.json
