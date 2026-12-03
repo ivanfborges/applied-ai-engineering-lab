@@ -496,3 +496,10 @@ outputs/
 !07-agents/94-agent-memory/assets/08_token_budget_optimization.png
 !07-agents/94-agent-memory/assets/02_memory_lifecycle.png
 !07-agents/94-agent-memory/assets/preview_manifest.json
+
+# Day 96: three inspected previews; complete galleries, data and SQLite stay local.
+07-agents/96-human-in-the-loop/assets/*
+!07-agents/96-human-in-the-loop/assets/approval_workflow.gif
+!07-agents/96-human-in-the-loop/assets/approval_state_machine.gif
+!07-agents/96-human-in-the-loop/assets/risk_coverage_tradeoff.png
+!07-agents/96-human-in-the-loop/assets/preview_manifest.json

@@ -1,0 +1,37 @@
+{
+  "selected_date": "2026-12-03",
+  "generator": "visualize.py --all --seed 42 --n-actions 10000 --fps 8",
+  "run_manifest_sha256": "31949918d191fb730fa7451bc416fce4637ffb0a7f7e3d9a6cee28f58e42ad96",
+  "source_sha256": {
+    "example.py": "d1a681ee879e0348da23711066bf728bda218d46d62c7423dc8ec57787634085",
+    "from_scratch.py": "b43826d7da3cff26915cc11710372ca2fbd7a5dfe82476575075ce40700a2f45",
+    "hitl_html.py": "ad480ad1c1bd1ea68f6a937022d1fc77718d6b642095d83868baae90bd2dd158",
+    "hitl_persistence.py": "963aac9484ed80778a0faf965e73e362185f5ba7769ba98334e6e88d1e59be25",
+    "hitl_rendering.py": "3d9d642479020d94e0b0c893583490b3771bac4c5a6c56b73d7c4fd71e7db5a1",
+    "hitl_simulation.py": "4d946e3b96db9e787d7b13c65757f7d02c6c960e0a0193a2ec789b0c9d6061cb",
+    "visualize.py": "4a4050fb2a45c61214228a460bc36217c752776d4c5a7320e9981d81cfac3c95"
+  },
+  "previews": [
+    {
+      "file": "approval_workflow.gif",
+      "bytes": 975679,
+      "sha256": "bd7ef67b5b0fd7aa3b1766bc9028ed074957729c74753b9b011044c7f17bb1ab",
+      "source_run": "visual-2026-12-03-full-02",
+      "inspection": "Decoded every frame and inspected representative states; author interpretation review pending"
+    },
+    {
+      "file": "approval_state_machine.gif",
+      "bytes": 936772,
+      "sha256": "8a6dbc44a3eb12abb220dc1444f9ff8feaa42016f6bfa93faa015c3bd1e0ed96",
+      "source_run": "visual-2026-12-03-full-02",
+      "inspection": "Decoded every frame and inspected representative states; author interpretation review pending"
+    },
+    {
+      "file": "risk_coverage_tradeoff.png",
+      "bytes": 169534,
+      "sha256": "8dfda27965ac21ee6debf626ea1f957c07d66243a88a9f17f31473c9c91a1858",
+      "source_run": "visual-2026-12-03-full-02",
+      "inspection": "Decoded every frame and inspected representative states; author interpretation review pending"
+    }
+  ]
+}
