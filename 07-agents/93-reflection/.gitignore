@@ -1,0 +1,8 @@
+# Five deliberately curated previews; complete dated runs inherit outputs/ ignore.
+assets/*
+!assets/reflection_execution_loop.gif
+!assets/quality_trajectories.png
+!assets/cycle_detection.gif
+!assets/cost_quality_tradeoff.gif
+!assets/correction_regression_surface_preview.png
+!assets/preview_manifest.json

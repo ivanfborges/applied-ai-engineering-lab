@@ -1,0 +1,137 @@
+{
+  "selection_date": "2026-12-03",
+  "author_review_required": true,
+  "source_run": "outputs/visual-20261203T124913404307Z",
+  "generator_sha256": {
+    "visualizations.py": "6f1378c930ac710280a7c0eab7c60430e1f7cc01e0a504ae2a78e395da17c388",
+    "lab_simulation.py": "ab37568102c1ddaf7872d7162640627beba2f97662f23888c8f1721f1381d491",
+    "example.py": "46f11298abaf8370995187362ebe80586d5d796129d78f2117153543a7c673d8",
+    "from_scratch.py": "67a760ed0f853d7cc127f7e4f6c31a19a8650332746635335fdc89143f762cef"
+  },
+  "inspection": "Selected stills and listed representative composited GIF frames inspected; unchanged previews compared by SHA256 against the first run. Final cost frames re-inspected after layout correction. This is technical curation, not author approval.",
+  "assets": [
+    {
+      "file": "reflection_execution_loop.gif",
+      "source": "animations/reflection_execution_loop.gif",
+      "question": "Which component controls each targeted repair?",
+      "bytes": 418347,
+      "sha256": "a2359c44a919b5dac43d4e708b0d934fb7f21ba4f1cf053c41afa863966613ed",
+      "width": 1020,
+      "height": 595,
+      "frames": 18,
+      "visually_inspected_frames": [
+        0,
+        6,
+        12,
+        17
+      ],
+      "durations_ms": [
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660
+      ]
+    },
+    {
+      "file": "quality_trajectories.png",
+      "source": "figures/quality_trajectories.png",
+      "question": "Does the latest candidate equal the best observed candidate?",
+      "bytes": 173466,
+      "sha256": "971ab94e603b16457d59551bb2ce212d6fd1198d96e42037c58de54f10cd242f",
+      "width": 1920,
+      "height": 1120,
+      "frames": 1,
+      "visually_inspected_frames": [
+        0
+      ]
+    },
+    {
+      "file": "cycle_detection.gif",
+      "source": "animations/cycle_detection.gif",
+      "question": "How do identical revisers consume different evaluation counts?",
+      "bytes": 127973,
+      "sha256": "7290789206e829cabbbac51553b7dcccb9936ec2d721e5f9cf134842f8b40262",
+      "width": 1020,
+      "height": 595,
+      "frames": 7,
+      "visually_inspected_frames": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "durations_ms": [
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660
+      ]
+    },
+    {
+      "file": "cost_quality_tradeoff.gif",
+      "source": "animations/cost_quality_tradeoff.gif",
+      "question": "When does observed marginal gain cease to justify revision?",
+      "bytes": 210621,
+      "sha256": "fd4b8e5b7e856dc9d4f1979b28950bc90f1d58f1fa3be6eb287848fd34b2555b",
+      "width": 1020,
+      "height": 595,
+      "frames": 6,
+      "visually_inspected_frames": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "durations_ms": [
+        660,
+        660,
+        660,
+        660,
+        660,
+        660
+      ]
+    },
+    {
+      "file": "correction_regression_surface_preview.png",
+      "source": "figures/correction_regression_surface_preview.png",
+      "question": "How do correction and regression shape finite-horizon correctness?",
+      "bytes": 260964,
+      "sha256": "1eea4045e618526e3e8c8561539a42f2306cf0eb7c4a77c6d47f2d578d69f94f",
+      "width": 1920,
+      "height": 1120,
+      "frames": 1,
+      "visually_inspected_frames": [
+        0
+      ]
+    }
+  ],
+  "total_bytes": 1191371,
+  "browser_validation": {
+    "checks": 22,
+    "errors": 0,
+    "external_page_requests": 0,
+    "warnings": 7,
+    "chrome": "158.0.8127.89",
+    "headless": true,
+    "software_webgl": true,
+    "receipt_sha256": "ef23065aa503b45d2847c70af2ee2ba9ff7bf5aa03ea758ba947a5caf7abf151",
+    "scope": "Desktop offline controls and rendered screenshots; not cross-browser, mobile, accessibility or scientific review."
+  }
+}

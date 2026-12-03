@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**92 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 4 de agentes.** O roteiro
+**93 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 5 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São sete módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
 O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**4/12 estudos implementados** (Dias 89–92); os Dias 93–100 continuam planejados.
+**5/12 estudos implementados** (Dias 89–93); os Dias 94–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,15 +34,15 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 92 — Planning Agents](07-agents/92-planning-agents/).
-O exemplo usa Python padrão para executar um DAG sequencial, validar o objetivo,
-trocar a fonte e invalidar resultados dependentes, preservando trabalho válido.
-Inclui limites de chamadas, retries e replanejamento, além de checkpoint JSON
-com pausa e retomada. Foram executadas 12 combinações sintéticas de cenários e
-estratégias, e 49 testes passaram. A recuperação parcial usou 7 chamadas contra
-8 no reinício completo; sem fontes disponíveis, o objetivo permaneceu insatisfeito.
-Não há LLM, medição de paralelismo ou garantia de efeitos externos únicos.
-As interpretações requerem revisão do autor.
+O tópico mais recente é o [Dia 93 — Reflection and Self-Correction](07-agents/93-reflection/).
+O exemplo usa Python padrão para comparar correção guiada, repetição cega e
+oscilação em uma fatura sintética. O controlador limita revisões, detecta ciclos
+e estagnação e separa aceitação do melhor candidato para diagnóstico. Foram
+executadas 12 comparações, dois controles de cobertura do avaliador e um modelo
+exato de correção/regressão; 47 testes passaram. A correção guiada exigiu duas
+revisões; a checagem apenas aritmética aceitou uma extração incorreta, que a
+checagem vinculada à fonte rejeitou. Não há execução de LLM, benchmark ou medição
+de latência/custo. As interpretações requerem revisão do autor.
 
 O [Dia 89 — What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/)
 compara chain, workflow e uma política determinística sobre ferramentas fictícias
