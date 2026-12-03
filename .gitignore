@@ -488,3 +488,11 @@ outputs/
 !07-agents/91-react-pattern/assets/07_agent_state_trajectory.png
 !07-agents/91-react-pattern/assets/03_context_growth.png
 !07-agents/91-react-pattern/assets/preview_manifest.json
+
+# Day 94: four inspected teaching previews; complete visual runs stay in outputs/.
+07-agents/94-agent-memory/assets/*
+!07-agents/94-agent-memory/assets/05_memory_ranking_animation.gif
+!07-agents/94-agent-memory/assets/06_memory_versioning.gif
+!07-agents/94-agent-memory/assets/08_token_budget_optimization.png
+!07-agents/94-agent-memory/assets/02_memory_lifecycle.png
+!07-agents/94-agent-memory/assets/preview_manifest.json

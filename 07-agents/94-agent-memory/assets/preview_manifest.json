@@ -1,0 +1,57 @@
+{
+  "run": "2026-12-03-full-03",
+  "seed": 94,
+  "synthetic": true,
+  "selection_date": "2026-12-03",
+  "review_status": "Codex inspected static previews and first/middle/final GIF states; author interpretation review pending",
+  "source_sha256": {
+    "generate_visualizations.py": "9eb99936ce31473e3a2066e749bb1d4425ea109374e7b6aa57868a8212416be6",
+    "visualizations.py": "8a4a4952ccba5643541a3bcd0c55ef43d45d44ba5d12cf612ca6e53238be684a",
+    "simulation_data.py": "a9be27ab234abf6980bf59a39c35ab9d73a0d547bac6538610f5d698073203d9",
+    "memory_engine.py": "6ea1debc71fee6f578f66a7bea2c5c3250ee07c8c58f5bf26cba74260d8d1850",
+    "evaluation.py": "a63414c3b3b885e3426dd6091d3d548667e84acae8603d859acd2732528bf8d6",
+    "from_scratch.py": "d840333e1a8d06c4f0ba3b25cfd347e4a0e7ddfa21b96e7b2307c5a955f272ff"
+  },
+  "previews": [
+    {
+      "file": "05_memory_ranking_animation.gif",
+      "sha256": "cc57a011734b4ff7e20e9864dcda50da6b7ad9308f70322d952d2116cd9dae0d",
+      "bytes": 387521,
+      "width": 1100,
+      "height": 640,
+      "frames": 24,
+      "question": "How do normalized relevance and recency weights change eligible ranks?",
+      "source_artifact": "animations/05_memory_ranking_animation.gif"
+    },
+    {
+      "file": "06_memory_versioning.gif",
+      "sha256": "95da026f4be513ad7832b0b628df180115ee23e248c957d1f7005865a3fafcba",
+      "bytes": 171423,
+      "width": 1100,
+      "height": 640,
+      "frames": 10,
+      "question": "How do preference versions and deletion change historical recall?",
+      "source_artifact": "animations/06_memory_versioning.gif"
+    },
+    {
+      "file": "08_token_budget_optimization.png",
+      "sha256": "b25b1b79f3213fb2c117145d1bce31a67ef5d01f62ceefd7845fb0ec21d2ba39",
+      "bytes": 106755,
+      "width": 1650,
+      "height": 960,
+      "frames": 1,
+      "question": "Can greedy utility fall as the budget changes, and how does exact packing compare?",
+      "source_artifact": "figures/08_token_budget_optimization.png"
+    },
+    {
+      "file": "02_memory_lifecycle.png",
+      "sha256": "b6250eddfe60e1ba51b1d3439574538b5c3634990c387f58599adf8e7f2ac0c8",
+      "bytes": 96612,
+      "width": 1650,
+      "height": 960,
+      "frames": 1,
+      "question": "Where do validation, storage, retrieval and forgetting belong in the lifecycle?",
+      "source_artifact": "figures/02_memory_lifecycle.png"
+    }
+  ]
+}
