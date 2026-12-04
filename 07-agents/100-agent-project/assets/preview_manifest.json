@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "author_interpretation_review": "required",
+  "previews": [
+    {
+      "path": "agent_architecture.gif",
+      "source_run": "outputs/trace-refinement/run-20261204T111058Z-b3c976",
+      "bytes": 1303254,
+      "size": [
+        1080,
+        630
+      ],
+      "frames": 43,
+      "sha256": "64532792a58156c9baf43b0c686b4889d875e069ed692395035335464312ae4f",
+      "inspection": "static visual inspection or sampled GIF frames including all four terminal paths; author interpretation review required"
+    },
+    {
+      "path": "reliability_heatmap.png",
+      "source_run": "outputs/visual/run-20261204T104428Z-bd3464",
+      "bytes": 191234,
+      "size": [
+        1680,
+        980
+      ],
+      "frames": 1,
+      "sha256": "061cc63859a57f4fe5fa2e756af8ae7a57ff00bcf4bee40b235760a5a0fb9d21",
+      "inspection": "static visual inspection or sampled GIF frames including all four terminal paths; author interpretation review required"
+    },
+    {
+      "path": "execution_trace_waterfall.png",
+      "source_run": "outputs/visual-refinement/run-20261204T105135Z-b62b61",
+      "bytes": 86496,
+      "size": [
+        1680,
+        980
+      ],
+      "frames": 1,
+      "sha256": "f32a50f9de75b52f6842461746c04f321d22ca5889c6b92f60be8f6049b06688",
+      "inspection": "static visual inspection or sampled GIF frames including all four terminal paths; author interpretation review required"
+    },
+    {
+      "path": "validation_ablation.png",
+      "source_run": "outputs/visual/run-20261204T104428Z-bd3464",
+      "bytes": 65405,
+      "size": [
+        1680,
+        980
+      ],
+      "frames": 1,
+      "sha256": "36a51b7d30251c0d76f1f0a7526ec2a19c0fb024eb7bc3c2a66feb96ffb68198",
+      "inspection": "static visual inspection or sampled GIF frames including all four terminal paths; author interpretation review required"
+    }
+  ]
+}

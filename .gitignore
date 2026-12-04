@@ -511,3 +511,11 @@ outputs/
 !07-agents/97-agents-safety/assets/09_monte_carlo_validation.png
 !07-agents/97-agents-safety/assets/13_secure_vs_unsecure_agent.gif
 !07-agents/97-agents-safety/assets/preview_manifest.json
+
+# Day 100: four inspected previews; complete visual and simulation runs stay local.
+07-agents/100-agent-project/assets/*
+!07-agents/100-agent-project/assets/agent_architecture.gif
+!07-agents/100-agent-project/assets/reliability_heatmap.png
+!07-agents/100-agent-project/assets/execution_trace_waterfall.png
+!07-agents/100-agent-project/assets/validation_ablation.png
+!07-agents/100-agent-project/assets/preview_manifest.json

@@ -6,21 +6,20 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**99 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 11 de agentes.** O roteiro
+**100 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 12 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
 
-São sete módulos com todos os tópicos implementados:
+São oito módulos com todos os tópicos implementados:
 [Fundamentos](00-foundations/) (15/15),
 [ML clássico](01-classical-machine-learning/) (20/20),
 [Aprendizado não supervisionado e recomendação](02-unsupervised-recommender-systems/) (9/9),
 [Experimentação, causalidade e produto](03-statistics-experimentation/) (8/8),
 [Deep Learning](04-deep-learning/) (10/10),
-[NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
-e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
-O oitavo módulo, [Agentes e workflows agênticos](07-agents/), tem
-**11/12 estudos implementados** (Dias 89–99); o Dia 100 continua planejado.
+[NLP, Transformers e LLMs](05-transformers-llms/) (15/15),
+[Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88)
+e [Agentes e workflows agênticos](07-agents/) (**12/12**, Dias 89–100).
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,7 +33,18 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 99 — Enterprise Conversational Agent Architecture](07-agents/99-conversational-agent/).
+O tópico mais recente é o [Dia 100 — Practical Agent Project](07-agents/100-agent-project/).
+O controlador de estoque usa propostas estritas, permissões de leitura,
+validação de evidência e idade, eventos JSON e fallback limitado. O estudo analítico
+mantém cinco casos sintéticos e vinte combinações de limite de idade. O
+[laboratório visual separado](07-agents/100-agent-project/VISUAL_LAB.md) acrescenta
+spans locais medidos, nove cenários de execução, avaliação pareada de 10.000 tarefas
+sintéticas, estudos de validação/frescor/falhas compartilhadas e custo/latência,
+dashboard Streamlit e quatro previews inspecionados. A suíte atual tem 118 testes
+locais aprovados. Não há LLM, API remota ou validação de produção; as interpretações
+permanecem pendentes de revisão do autor.
+
+O [Dia 99 — Enterprise Conversational Agent Architecture](07-agents/99-conversational-agent/) mantém seu estudo de arquitetura conversacional.
 O estudo integra evidência de políticas via TF-IDF, consultas SQLite com escopo,
 confirmação vinculada à ação e ao estado, API simulada de cancelamento,
 reconciliação de timeout e entrega pendente para suporte. Passaram 19 cenários
