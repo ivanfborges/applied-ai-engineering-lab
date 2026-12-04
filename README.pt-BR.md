@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**98 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 10 de agentes.** O roteiro
+**99 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 11 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -19,8 +19,8 @@ São sete módulos com todos os tópicos implementados:
 [Deep Learning](04-deep-learning/) (10/10),
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
-O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**10/12 estudos implementados** (Dias 89–98); os Dias 99–100 continuam planejados.
+O oitavo módulo, [Agentes e workflows agênticos](07-agents/), tem
+**11/12 estudos implementados** (Dias 89–99); o Dia 100 continua planejado.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,7 +34,14 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 98 — Agent Observability](07-agents/98-agent-observability/).
+O tópico mais recente é o [Dia 99 — Enterprise Conversational Agent Architecture](07-agents/99-conversational-agent/).
+O estudo integra evidência de políticas via TF-IDF, consultas SQLite com escopo,
+confirmação vinculada à ação e ao estado, API simulada de cancelamento,
+reconciliação de timeout e entrega pendente para suporte. Passaram 19 cenários
+sintéticos e 84 testes locais. Não há execução de LLM, API remota ou validação
+de produção; as interpretações permanecem pendentes de revisão do autor.
+
+O [Dia 98 — Agent Observability](07-agents/98-agent-observability/) mantém seu estudo de observabilidade.
 O estudo usa tracing local, erros preservados, retries limitados e contabilização
 de tokens e custos em cinco cenários determinísticos; 47 testes passaram.
 Separa conclusão operacional de sucesso avaliado. Tempos são sintéticos e preços
