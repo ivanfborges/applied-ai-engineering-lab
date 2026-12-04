@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**97 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 9 de agentes.** O roteiro
+**98 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 10 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São sete módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
 O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**9/12 estudos implementados** (Dias 89–97); os Dias 98–100 continuam planejados.
+**10/12 estudos implementados** (Dias 89–98); os Dias 99–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,7 +34,14 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 97 — Agent Safety and Guardrails](07-agents/97-agents-safety/).
+O tópico mais recente é o [Dia 98 — Agent Observability](07-agents/98-agent-observability/).
+O estudo usa tracing local, erros preservados, retries limitados e contabilização
+de tokens e custos em cinco cenários determinísticos; 47 testes passaram.
+Separa conclusão operacional de sucesso avaliado. Tempos são sintéticos e preços
+são hipotéticos; não há SDK de observabilidade, execução de LLM ou benchmark de
+produção. As interpretações permanecem pendentes de revisão do autor.
+
+O [Dia 97 — Agent Safety and Guardrails](07-agents/97-agents-safety/) mantém seu estudo de segurança.
 O gateway didático verifica ferramenta, tarefa, papel, tenant, ACL, classificação
 e destino antes de retornar conteúdo. Foram executados 14 cenários sintéticos
 e 73 testes passaram. Houve duas leituras autorizadas, onze negativas e uma

@@ -25,6 +25,7 @@ dependencies = [
 agents = [
     "pydantic>=2,<3",
     "httpx>=0.28,<0.29",
+    "opentelemetry-sdk>=1.39,<2",
 ]
 vector-search = [
     "faiss-cpu>=1.13,<2",
