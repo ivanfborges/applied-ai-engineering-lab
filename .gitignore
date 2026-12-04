@@ -503,3 +503,11 @@ outputs/
 !07-agents/96-human-in-the-loop/assets/approval_state_machine.gif
 !07-agents/96-human-in-the-loop/assets/risk_coverage_tradeoff.png
 !07-agents/96-human-in-the-loop/assets/preview_manifest.json
+
+# Day 97: four inspected visual previews; complete runs remain in ignored outputs/.
+07-agents/97-agents-safety/assets/*
+!07-agents/97-agents-safety/assets/01_prompt_injection_flow.gif
+!07-agents/97-agents-safety/assets/07_guardrail_threshold.gif
+!07-agents/97-agents-safety/assets/09_monte_carlo_validation.png
+!07-agents/97-agents-safety/assets/13_secure_vs_unsecure_agent.gif
+!07-agents/97-agents-safety/assets/preview_manifest.json

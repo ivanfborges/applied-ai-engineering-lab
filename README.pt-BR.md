@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**96 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 8 de agentes.** O roteiro
+**97 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG e 9 de agentes.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,7 +20,7 @@ São sete módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15)
 e [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88).
 O oitavo módulo, [Agentes e workflows agênticos](07-agents/), começou com
-**8/12 estudos implementados** (Dias 89–96); os Dias 97–100 continuam planejados.
+**9/12 estudos implementados** (Dias 89–97); os Dias 98–100 continuam planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -34,8 +34,17 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 96 — Human-in-the-Loop](07-agents/96-human-in-the-loop/).
-O estudo implementa aprovação vinculada à ação, níveis de revisão, expiração,
+O tópico mais recente é o [Dia 97 — Agent Safety and Guardrails](07-agents/97-agents-safety/).
+O gateway didático verifica ferramenta, tarefa, papel, tenant, ACL, classificação
+e destino antes de retornar conteúdo. Foram executados 14 cenários sintéticos
+e 73 testes passaram. Houve duas leituras autorizadas, onze negativas e uma
+revisão pendente; nenhum caso negado ou em revisão chamou a ferramenta de
+conteúdo. Um falso negativo forçado do detector continuou bloqueado pela
+autorização. Não há autenticação real, benchmark de ataques com LLM ou proteção
+completa de PII; as interpretações e escolhas de política requerem revisão do autor.
+
+O [Dia 96 — Human-in-the-Loop](07-agents/96-human-in-the-loop/)
+implementa aprovação vinculada à ação, níveis de revisão, expiração,
 revalidação, auditoria e recibos simulados locais ao processo. Foram executados
 cinco fluxos e nove comparações sintéticas de custo em dados de teste separados;
 75 testes passaram. Os três seeds selecionaram revisão integral, sem economia

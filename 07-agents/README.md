@@ -2,9 +2,9 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 7 spans global Days 89–100. **8 of 12 studies are implemented.**
+Module 7 spans global Days 89–100. **9 of 12 studies are implemented.**
 Implementation and automated validation remain separate from author review of
-interpretations. Days 97–100 are planned in the roadmap.
+interpretations. Days 98–100 are planned in the roadmap.
 
 | Day | Implemented study | Evidence and review status |
 |---:|---|---|
@@ -16,6 +16,7 @@ interpretations. Days 97–100 are planned in the roadmap.
 | 94 | [Agent Memory](94-agent-memory/) | Five analytical retrieval cases plus a separate [ten-section visual lab](94-agent-memory/VISUAL_LAB.md): availability-aware versions, candidate consolidation, original-space vector retrieval, exact context packing and six-policy evaluation; 288 synthetic query/policy/size rows, local timing, 130 tests and four inspected previews; process-local storage, no LLM or production benchmark; author interpretation review required |
 | 95 | [Multi-Agent Systems](95-multi-agent-systems/) | Serial supervisor, lexical router, approved-evidence handoffs, deterministic critic, bounded repair and failure statuses; six synthetic control cases, nine seeded binary-voting configurations and 80 tests; no LLM or autonomous collaboration benchmark; author interpretation review required |
 | 96 | [Human-in-the-Loop](96-human-in-the-loop/) | Original action-bound approval study plus a separate [ten-group offline visual lab](96-human-in-the-loop/VISUAL_LAB.md): paired risk/cost policies, imperfect reviewers, finite queues, calibration/impact shift, eight SQLite audit scenarios and three inspected previews; 122 topic tests; local transactional mock receipts and checkpoint restoration, no real human review or distributed execution guarantee; author interpretation review required |
+| 97 | [Agent Safety and Guardrails](97-agents-safety/) | Standard-library gateway with strict arguments, tool/task/role checks, tenant/reader isolation, classification/destination gates, limited email redaction and pending export review; 14 synthetic scenarios, forced detector miss and 73 tests; no LLM, real authentication, network egress enforcement or production safety proof; author interpretation review required |
 
 Start with the distinction between interface and control flow. The
 [technical notes](89-ai-agent-fundamentals/notes.md) explain why a deterministic
@@ -32,7 +33,9 @@ adds scoped recall, temporal corrections, selective context and forgetting.
 evidence handoffs, with a separate model of dependent voting errors.
 [Human-in-the-loop](96-human-in-the-loop/) adds explicit human decision points,
 escalation and action-bound consent, alongside a separate review-cost model.
-Future studies introduce safety and observability.
+[Safety and guardrails](97-agents-safety/) adds independent authorization and
+disclosure checks even when a scripted detector misses an unsafe proposal.
+Future studies introduce observability and integrated agent architectures.
 
 The separate [Day 89 visual learning lab](89-ai-agent-fundamentals/VISUAL_LAB.md)
 adds an offline interactive gallery, finite-MDP and Bayesian models, seeded
