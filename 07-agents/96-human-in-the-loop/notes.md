@@ -1,5 +1,11 @@
 # Human judgment as an execution boundary
 
+The state machine and execution record below describe the original process-local
+analytical example. The separate [visual laboratory](VISUAL_LAB.md) adds finite
+review queues and a SQLite prototype with transactional receipts, reconnect and
+restoration. Those synthetic protocols have their own results; they do not turn
+the RAM-only example into a durable service or establish real human behavior.
+
 ## Approval, authority and evidence
 
 An agent can propose a well-formed action that remains impermissible. Separate

@@ -128,6 +128,27 @@ their configurations. All four interpretations and synthetic judgments remain
 pending personal author review. Other studies, separate phases and future runs
 retain their existing status; passing tests does not approve them in bulk.
 
+## Agents review queue — December 7, 2026
+
+Under authorization to complete the module review plan, the AI assistant
+compared the implementations and existing dated records below. **This is
+assistant-performed technical curation, not personal author analysis or
+approval.** Historical configurations, measurements and interpretation status
+are preserved; no experiment was rerun for this editorial selection.
+
+| Study | Question, configuration and dated record | Observed result and interpretation candidate | Boundary / decision owner |
+|---|---|---|---|
+| 96 | [Does selective review necessarily save work?](../07-agents/96-human-in-the-loop/notes.md#local-execution-record--2026-12-03) December 3: three seed pairs, each with 10,000 validation and 10,000 test actions; seven fixed thresholds, assumed reviewer detection .90 and false rejection .05. | All three validation populations selected threshold zero, duplicating full review. Held-out review retained 149/163/147 harmful executions; selected review saved no workload under this configuration. | Constructed costs, impacts and reviewer behavior, unlimited instantaneous capacity; not evidence that full review is generally best. The later SQLite/queue laboratory is a separate protocol. Author: review policy assumptions and residual harm; pending. |
+| 98 | [Can a successful trace hide task failure?](../07-agents/98-agent-observability/experiments.md) December 3: five scripted tasks, declared tokens/prices and logical durations. | Operational completion was 3/5; evaluated success 2/5. All spending totaled USD .0608: .0304 per evaluated success versus .01216 per attempted task. Failed attempts still consume resources. | Supplied semantic labels, hypothetical billing and synthetic time, not provider usage or service P95. The later local OpenTelemetry demo does not turn these fixture quantities into measured service results. Author: review outcome labels and accounting scope; pending. |
+| 99 | [Did a timed-out action actually commit?](../07-agents/99-conversational-agent/experiments.md#e1-integrated-support-scenario-fixture) December 4: 19 authored scenarios, 28 requests, five mock API attempts and eight distinct handoffs; fresh SQLite fixture per scenario. | A post-commit timeout reconciled a receipt with one API attempt. When receipt lookup was unavailable, cancellation remained committed while the response reported an unknown-outcome handoff; repeated confirmation made no additional API call. | Synchronous local transactions and a constructed grammar, not remote exactly-once execution, independent language evaluation or human resolution. Author: review uncertainty handling and authority boundaries; pending. |
+| 100 | [Does more acceptance mean more correct completion?](../07-agents/100-agent-project/VISUAL_RESULTS.md#2026-12-04--paired-synthetic-evaluation-and-recorded-runtime-traces) December 4: 10,000 paired synthetic tasks, seed 100, strategies A–D. | B accepted 88.33% with 19.18% incorrect acceptance; D accepted 74.18% with 3.52% incorrect acceptance. Raising D's age limit 300→1,000s increased correct completion 70.66→73.00% and incorrect acceptance 3.52→5.51%. | A–D are not single-factor ablations. Vectorized simulation is separate from the nine recorded controller scenarios; latency/cost are modeled, not 10,000 measured controller executions or real billing. Author: review freshness, correctness and cost trade-offs; pending. |
+
+Day 99 replaces the overlapping Day 77 question in the bounded root selection,
+which remains at thirteen questions. Day 77 stays in the complete inventory and
+its dated curation record; it was not removed or downgraded. These four items
+are a selected review queue, not blanket approval of Days 89–100, separate visual
+interpretations or future runs. Passing tests does not settle personal conclusions.
+
 ## Selection
 
 The five entry points cover complementary questions: lifecycle (16), evaluation

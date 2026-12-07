@@ -434,6 +434,7 @@ verify links against Git candidates. The 1.67 MB rotating surface and 2.03 MB
 topology animation from the first full run exceed the usual 1 MiB GIF curation
 target; they remain local and are not recommended as inline public previews.
 
-The topic README integrates this laboratory. Root EN/PT READMEs and the module
-index retain the analytical-phase state pending the author's requested review
-and approval. No commit, push or publication is performed by these commands.
+The [topic README](README.md) and [module index](../README.md) distinguish the
+serial analytical baseline from the laboratory's virtual scheduling and
+communication models. Neither simulation nor passing checks establishes a
+distributed LLM deployment; interpretation candidates remain pending author review.

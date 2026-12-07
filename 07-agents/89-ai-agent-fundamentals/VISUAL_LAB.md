@@ -329,5 +329,5 @@ quality, causal business impact or author-approved conclusions.
 | `06_reliability_decay.png` | Compact mathematical baseline with clearly stated assumptions | 101 KiB |
 
 No preview was copied into a public assets directory or unignored. Full runs,
-HTMLs and intermediate review images remain local. Preview selection, root
-README integration and the final publication decision remain with the author.
+HTMLs and intermediate review images remain local. The candidates above are
+recommendations, not published assets or author-approved interpretations.

@@ -219,6 +219,6 @@ language/retrieval/calibration studies remain unexecuted. Synthetic ability
 tables, prices, queue effectiveness and loss assumptions require author review;
 the code and tests do not establish production readiness or model rankings.
 
-Root README EN/PT files and the module index were preserved during this visual
-phase. The raw study and LinkedIn drafts were not edited. No commit, push,
-deployment or public asset promotion was performed.
+No public asset promotion was performed in this visual phase. The candidates
+above remain ignored; inspecting them locally does not approve publication or
+the pending interpretations.

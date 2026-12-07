@@ -1,5 +1,11 @@
 # Reading an execution without confusing its metrics
 
+These notes describe the standard-library analytical tracer and its original
+five-scenario record. The separate [visual laboratory](VISUAL_LAB.md) adds a
+virtual-time simulator and [local OpenTelemetry SDK demonstration](otel_demo.py).
+The latter creates actual SDK spans and exports to memory; neither phase runs
+a distributed service, real LLM or provider-billing experiment.
+
 ## Evidence, evaluation and control
 
 A trace describes what an instrumented execution did. A span describes one
@@ -44,8 +50,9 @@ outside the implementation here.
 
 The schema uses local `task`, `model`, `tool` and `internal` categories, not
 OpenTelemetry SpanKind values. Its default `OK` also differs from the SDK's
-default `Unset` status. A future SDK example should map these deliberately,
-use a managed exporter and pin its convention version. The
+default `Unset` status. The separate local SDK demo uses actual SDK statuses;
+a production integration would also need a managed exporter and a pinned
+convention version. The
 [GenAI conventions](https://github.com/open-telemetry/semantic-conventions-genai)
 are maintained separately; this example does not claim conformance to them.
 

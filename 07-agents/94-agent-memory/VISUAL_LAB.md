@@ -317,9 +317,7 @@ Final local validation on 2026-12-03:
   unit, export, AppTest and browser checks are distinct evidence; none is
   presented as a static type-check result.
 
-The root EN/PT READMEs retain their previously validated analytical-phase
-changes, with no additional edits in this visual phase. The topic README,
-this guide and the agents module index describe the visual evidence without
-changing the pending author-review status. Raw study and LinkedIn files remain
-untouched. Suggested commit after review:
-`feat(agents): add Day 94 agent memory study and interactive visual lab`.
+The [topic README](README.md) and [module index](../README.md) distinguish the
+analytical memory implementation from this visual laboratory. Automated checks
+and technical preview inspection do not approve interpretation candidates on
+the author's behalf; those candidates remain pending review.

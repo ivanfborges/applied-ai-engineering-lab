@@ -39,7 +39,9 @@
    Prefer isolated, versioned results with an application-owned merge policy.
    Validate task and evidence bindings and detect stale/conflicting updates.
    Shared mutable conversation history is not a concurrency protocol.
-   Parallel execution is not implemented here.
+   The analytical supervisor runs serially. The separate [visual lab](VISUAL_LAB.md)
+   models dependency scheduling and worker concurrency on a virtual clock; it
+   does not execute a real distributed or parallel LLM-worker service.
 
 8. **How would you evaluate whether specialization helps?**
    Compare a deterministic workflow and a single-agent baseline on held-out

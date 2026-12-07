@@ -376,6 +376,6 @@ The three interactive HTMLs embed their runtime and are approximately 4.6–5.6 
 each; their size is the reason they are regenerated locally rather than selected
 as public previews. No new dependency or optional extra was introduced.
 
-Author review of interpretations and publication remains distinct from generation,
-automated checks and technical preview inspection. Root README evidence updates
-are deferred until the author reviews this visual implementation and its assets.
+Author review of interpretations remains distinct from generation, automated
+checks and technical preview inspection. Public previews illustrate the recorded
+local scenarios; they do not validate a production planner or approve conclusions.

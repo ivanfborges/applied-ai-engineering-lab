@@ -240,6 +240,35 @@ and P95 modeled latency while maximizing correctness, among only the six
 evaluated configurations. Ties are all non-dominated; no universal optimum or
 population-level Pareto frontier is claimed.
 
+## Selected preview size exception — December 7, 2026
+
+Keep the existing [architecture replay](assets/agent_architecture.gif) as a
+documented exception to the [1 MiB GIF review target](../../docs/visual-assets.md).
+It is 1,303,254 bytes, 1080×630, with 43 decoded frames. The four selected inline
+images total 1,646,389 bytes (about 1.57 MiB), below the 3 MiB topic target.
+
+The learning question is **where do primary execution, fallback, escalation and
+rejection occur as the controller changes state?** The replay follows actual
+recorded local event histories. A single architecture still would omit their
+ordering and changing active paths. The selected static waterfall serves a
+different question—measured local spans—rather than replacing state replay.
+This is a technical retention rationale, not a claim that smaller encodings are
+impossible, a performance benchmark or personal approval of interpretations.
+
+The existing artifact was selected from
+`outputs/trace-refinement/run-20261204T111058Z-b3c976`, generated with:
+
+```powershell
+python 07-agents/100-agent-project/visualize.py --tasks 10000 --seed 100 --frames 72 --visual agent_architecture --output 07-agents/100-agent-project/outputs/trace-refinement
+```
+
+Its SHA-256 is
+`64532792a58156c9baf43b0c686b4889d875e069ed692395035335464312ae4f`,
+also recorded in the [preview manifest](assets/preview_manifest.json). This
+documentation update did not rerun that command, re-encode the image or change
+the manifest. The December 7 audit verified bytes and decoded frames, not a new
+browser session or visual review of every GIF frame. Full galleries remain ignored.
+
 ## Dashboard and review
 
 The form batches parameter changes; **Run simulation** applies them together.

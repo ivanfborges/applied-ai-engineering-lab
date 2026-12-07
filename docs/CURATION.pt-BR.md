@@ -127,6 +127,27 @@ configurações. As quatro interpretações e os julgamentos sintéticos continu
 pendentes de revisão pessoal. Outros estudos, fases separadas e novas execuções
 mantêm seus estados; testes aprovados não significam aprovação em lote.
 
+## Fila de revisão de agentes — 07/12/2026
+
+Sob autorização para concluir o plano de revisão do módulo, o assistente de IA
+confrontou implementações e os registros datados existentes abaixo. **É curadoria
+técnica realizada pelo assistente, não análise pessoal ou aprovação do autor.**
+Configurações, medições e estados históricos de interpretação foram preservados;
+nenhum experimento foi reexecutado para esta seleção editorial.
+
+| Estudo | Pergunta, configuração e registro datado | Resultado observado e interpretação proposta | Limite / responsável pela decisão |
+|---|---|---|---|
+| 96 | [Revisão seletiva necessariamente reduz trabalho?](../07-agents/96-human-in-the-loop/notes.md#local-execution-record--2026-12-03) 03/12: três pares de seeds, cada um com 10.000 ações de validação e 10.000 de teste; sete limiares fixos, detecção assumida .90 e falsa rejeição .05. | As três populações de validação selecionaram limiar zero, duplicando revisão integral. No teste, restaram 149/163/147 execuções prejudiciais; a política selecionada não economizou trabalho nesta configuração. | Custos, impactos e comportamento humano construídos, capacidade instantânea ilimitada; não demonstra que revisão integral é geralmente melhor. O laboratório posterior de SQLite/filas usa outro protocolo. Autor: revisar premissas da política e dano residual; pendente. |
+| 98 | [Um trace concluído pode esconder falha da tarefa?](../07-agents/98-agent-observability/experiments.md) 03/12: cinco tarefas roteirizadas, tokens/preços declarados e durações lógicas. | Conclusão operacional foi 3/5; sucesso avaliado, 2/5. O gasto total foi USD .0608: .0304 por sucesso avaliado contra .01216 por tarefa tentada. Tentativas malsucedidas também consomem recursos. | Rótulos semânticos fornecidos, cobrança hipotética e tempo sintético, não uso de provedor ou P95 de serviço. O demo posterior de OpenTelemetry local não transforma essas quantidades em medições de serviço. Autor: revisar rótulos e escopo contábil; pendente. |
+| 99 | [Uma ação com timeout chegou a ser efetivada?](../07-agents/99-conversational-agent/experiments.md#e1-integrated-support-scenario-fixture) 04/12: 19 cenários autorados, 28 requisições, cinco tentativas de API mock e oito handoffs distintos; fixture SQLite nova por cenário. | Timeout pós-commit reconciliou o recibo com uma tentativa de API. Sem consulta de recibo disponível, o cancelamento permaneceu efetivado enquanto a resposta sinalizou resultado desconhecido e handoff; confirmação repetida não gerou nova chamada. | Transações locais síncronas e gramática construída, não execução remota exatamente uma vez, avaliação linguística independente ou resolução humana. Autor: revisar incerteza e fronteiras de autoridade; pendente. |
+| 100 | [Mais aceitação significa mais conclusões corretas?](../07-agents/100-agent-project/VISUAL_RESULTS.md#2026-12-04--paired-synthetic-evaluation-and-recorded-runtime-traces) 04/12: 10.000 tarefas sintéticas pareadas, seed 100, estratégias A–D. | B aceitou 88,33% com 19,18% de aceitação incorreta; D aceitou 74,18% com 3,52% de aceitação incorreta. Ampliar o limite de idade de D de 300→1.000s elevou conclusão correta de 70,66→73,00% e aceitação incorreta de 3,52→5,51%. | A–D não isolam um único fator. A simulação vetorizada é separada dos nove cenários registrados do controlador; tempo/custo são modelados, não 10.000 execuções medidas do controlador ou cobrança real. Autor: revisar frescor, correção e custo; pendente. |
+
+O Dia 99 substitui a pergunta sobreposta do Dia 77 na seleção da raiz, que
+continua com treze perguntas. O Dia 77 permanece no inventário completo e no
+registro de curadoria datado; não foi removido ou rebaixado. Esta fila selecionada
+não aprova em lote os Dias 89–100, interpretações visuais separadas ou novas
+execuções. Testes aprovados não resolvem conclusões pessoais.
+
 ## Seleção
 
 As cinco entradas cobrem ciclo de ML (16), fronteiras de avaliação (17), premissas

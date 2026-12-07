@@ -48,49 +48,59 @@ O [Dia 99 — Enterprise Conversational Agent Architecture](07-agents/99-convers
 O estudo integra evidência de políticas via TF-IDF, consultas SQLite com escopo,
 confirmação vinculada à ação e ao estado, API simulada de cancelamento,
 reconciliação de timeout e entrega pendente para suporte. Passaram 19 cenários
-sintéticos e 84 testes locais. Não há execução de LLM, API remota ou validação
-de produção; as interpretações permanecem pendentes de revisão do autor.
+sintéticos na fase analítica. O [laboratório separado](07-agents/99-conversational-agent/VISUAL_LAB.md)
+acrescenta replay de transações e modelos de roteamento, retrieval, filas e
+recursos. Não há execução de LLM, API remota ou validação de produção; as
+interpretações permanecem pendentes de revisão do autor.
 
 O [Dia 98 — Agent Observability](07-agents/98-agent-observability/) mantém seu estudo de observabilidade.
 O estudo usa tracing local, erros preservados, retries limitados e contabilização
-de tokens e custos em cinco cenários determinísticos; 47 testes passaram.
-Separa conclusão operacional de sucesso avaliado. Tempos são sintéticos e preços
-são hipotéticos; não há SDK de observabilidade, execução de LLM ou benchmark de
+de tokens e custos em cinco cenários analíticos determinísticos, separando
+conclusão operacional de sucesso avaliado. O [laboratório separado](07-agents/98-agent-observability/VISUAL_LAB.md)
+inclui simulação temporal e spans reais do SDK OpenTelemetry com exportação em
+memória e propagação local de carrier W3C. Tempos do simulador e preços são
+hipotéticos; isso não é serviço distribuído implantado nem benchmark de LLM ou
 produção. As interpretações permanecem pendentes de revisão do autor.
 
 O [Dia 97 — Agent Safety and Guardrails](07-agents/97-agents-safety/) mantém seu estudo de segurança.
 O gateway didático verifica ferramenta, tarefa, papel, tenant, ACL, classificação
 e destino antes de retornar conteúdo. Foram executados 14 cenários sintéticos
-e 73 testes passaram. Houve duas leituras autorizadas, onze negativas e uma
+na fase analítica. Houve duas leituras autorizadas, onze negativas e uma
 revisão pendente; nenhum caso negado ou em revisão chamou a ferramenta de
 conteúdo. Um falso negativo forçado do detector continuou bloqueado pela
-autorização. Não há autenticação real, benchmark de ataques com LLM ou proteção
+autorização. O [laboratório separado](07-agents/97-agents-safety/VISUAL_LAB.md)
+modela limiares do detector, autorização, privacidade e trade-offs entre políticas.
+Não há autenticação real, benchmark de ataques com LLM ou proteção
 completa de PII; as interpretações e escolhas de política requerem revisão do autor.
 
 O [Dia 96 — Human-in-the-Loop](07-agents/96-human-in-the-loop/)
 implementa aprovação vinculada à ação, níveis de revisão, expiração,
 revalidação, auditoria e recibos simulados locais ao processo. Foram executados
-cinco fluxos e nove comparações sintéticas de custo em dados de teste separados;
-75 testes passaram. Os três seeds selecionaram revisão integral, sem economia
-de trabalho por revisão seletiva nessa configuração. Não há revisão humana real,
-execução de LLM ou garantia durável de execução. As interpretações requerem
-revisão do autor.
+cinco fluxos e nove comparações sintéticas de custo na fase analítica. Os três
+seeds selecionaram revisão integral, sem economia de trabalho por revisão
+seletiva nessa configuração. O [laboratório separado](07-agents/96-human-in-the-loop/VISUAL_LAB.md)
+acrescenta revisão imperfeita, filas e um protótipo SQLite com transação local,
+recibos e restauração após reconexão. Não há revisão humana real, execução de
+LLM ou garantia de efeitos distribuídos. As interpretações requerem revisão do autor.
 
 O [Dia 94 — Agent Memory](07-agents/94-agent-memory/) mantém seu estudo de memória.
 O exemplo usa NumPy e TF-IDF para recuperar memórias sintéticas após filtrar
 tenant, usuário, conversa e validade/disponibilidade temporal. Perfis têm
 consulta por chave e correções versionadas; o exemplo também aplica abstenção,
 orçamento em palavras e remoção dos registros de um usuário. Foram executados
-cinco casos de recuperação e 67 testes passaram. A consulta histórica retornou
+cinco casos de recuperação e 67 testes passaram na fase analítica. A consulta histórica retornou
 Vim, a atual retornou VS Code e a pergunta sem relação retornou zero registros.
-O armazenamento existe apenas no processo; não há persistência durável,
+O [laboratório separado](07-agents/94-agent-memory/VISUAL_LAB.md) acrescenta
+consolidação candidata, retrieval no espaço original, packing exato de contexto
+e avaliação sintética. O armazenamento existe apenas no processo; não há persistência durável,
 execução de LLM ou benchmark de qualidade. As interpretações requerem revisão
 do autor.
 
 O [Dia 89 — What Is an AI Agent?](07-agents/89-ai-agent-fundamentals/)
 compara chain, workflow e uma política determinística sobre ferramentas fictícias
-de pedidos em 36 episódios sintéticos, sem execução de LLM ou múltiplos agentes.
-Suas interpretações também permanecem pendentes de revisão do autor.
+de pedidos em 36 episódios analíticos sintéticos. O [laboratório separado](07-agents/89-ai-agent-fundamentals/VISUAL_LAB.md)
+acrescenta controles de MDP/Bayes e mensagens entre workers simulados, não
+colaboração autônoma ou benchmark de LLM. As interpretações permanecem pendentes.
 
 O [Dia 88 — RAG in Production](06-rag-semantic-search/88-rag-in-production/)
 mantém seu estudo de operação de RAG.
@@ -209,7 +219,7 @@ de escopo limitado estão identificadas no [registro de curadoria](docs/CURATION
 | Ajustar resolve sobreposição fraca? | [Propensity score e matching](03-statistics-experimentation/50-causal-inference-ii-propensity-score-matching/) | Matching, pesos, balanceamento, retenção e ESS em dados sintéticos. Correção algébrica não estabelece identificação causal. |
 | Como um lote vira atualização e resultado fora do treino? | [Loop de treino PyTorch](04-deep-learning/62-pytorch-training-loop/) | Gradientes explícitos, médias ponderadas, checkpoints copiados e seleção só por validação. Uma configuração sintética, não um ranking; interpretação pendente. |
 | Acurácia com teacher forcing descreve geração livre? | [Arquitetura Transformer I](05-transformers-llms/67-transformer-architecture-i/) | Sequências sintéticas de inversão distintas, alvos deslocados e avaliação por modo. Acurácia de tokens e exact match de sequência respondem perguntas diferentes; sem benchmark de tradução; interpretação pendente. |
-| Uma saída estruturada válida pode ser consumida com segurança? | [Saídas estruturadas](05-transformers-llms/77-structured-outputs/) | Parsing, tipos, aritmética e referência testados; controles separados de permissão e retry didáticos. Contrato válido não é verdade nem autorização; sem avaliação de provedor ou produção; interpretação pendente. |
+| Uma ação com timeout chegou a ser efetivada? | [Agente conversacional](07-agents/99-conversational-agent/) | Leituras com escopo, consentimento e recibos SQLite separam efeitos efetivados de respostas entregues. Sem reconciliação, mantém handoff de resultado desconhecido em vez de retry cego. Mock local, não execução remota exatamente uma vez; interpretação pendente. |
 | Contexto menos redundante preserva a evidência necessária? | [Reranking](06-rag-semantic-search/84-reranking/) | Reranking CPU com revisão fixada, MMR e controle de intervalos da fonte. Na fixture visual sintética, menor redundância também reduz nDCG; mais orçamento de extração não recupera fontes excluídas. Não mede qualidade de resposta de LLM; interpretação pendente. |
 | Mais cache hits podem significar menos respostas úteis? | [RAG em produção](06-rag-semantic-search/88-rag-in-production/) | Políticas sintéticas pareadas separam entrega, utilidade, frescor e custo hipotético. Mais hits semânticos não garantem maior utilidade; sem serviço implantado ou capacidade medida; interpretação pendente. |
 
