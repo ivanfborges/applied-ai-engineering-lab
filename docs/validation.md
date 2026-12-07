@@ -317,6 +317,65 @@ Keep complete export/parity checks when changing those behaviors. Do not relabel
 a focused run as complete module validation or repeat historical timing runs
 just to check Markdown. The runner's existing serial/thread limits still apply.
 
+### Daily agents checks
+
+For Days 89–100, choose the analytical file(s) below for routine logic changes.
+Every row needs the root `dev` extra; base means the root runtime dependencies.
+The `agents` extra supplies Pydantic, HTTPX and OpenTelemetry, but not Node.js.
+Do not install or download resources automatically during tests.
+
+| Day | Analytical file(s); use the repository-relative path as `--scope` | Runtime beyond the standard library |
+|---:|---|---|
+| 89 | [test_execution.py](../07-agents/89-ai-agent-fundamentals/tests/test_execution.py) | None |
+| 90 | [test_tool_calling.py](../07-agents/90-tool-calling/tests/test_tool_calling.py) | `agents` extra: strict Pydantic and HTTPX MockTransport |
+| 91 | [test_react.py](../07-agents/91-react-pattern/tests/test_react.py) | None |
+| 92 | [test_planning.py](../07-agents/92-planning-agents/tests/test_planning.py) | None |
+| 93 | [test_reflection.py](../07-agents/93-reflection/tests/test_reflection.py) | None |
+| 94 | [test_memory.py](../07-agents/94-agent-memory/tests/test_memory.py) | Base NumPy and scikit-learn |
+| 95 | [test_orchestration.py](../07-agents/95-multi-agent-systems/tests/test_orchestration.py), [test_voting.py](../07-agents/95-multi-agent-systems/tests/test_voting.py) | Base NumPy for voting; supervisor is standard-library-only |
+| 96 | [test_approval_workflow.py](../07-agents/96-human-in-the-loop/tests/test_approval_workflow.py) | None |
+| 97 | [test_gateway.py](../07-agents/97-agents-safety/tests/test_gateway.py), [test_security_metrics.py](../07-agents/97-agents-safety/tests/test_security_metrics.py) | None |
+| 98 | [test_observability.py](../07-agents/98-agent-observability/tests/test_observability.py) | None; no SDK or Node for this file |
+| 99 | [test_conversational_agent.py](../07-agents/99-conversational-agent/tests/test_conversational_agent.py), [test_decision_policy.py](../07-agents/99-conversational-agent/tests/test_decision_policy.py) | Base scikit-learn for the integrated application |
+| 100 | [test_inventory_agent.py](../07-agents/100-agent-project/tests/test_inventory_agent.py) | None |
+
+For example, from the repository root:
+
+```powershell
+python scripts/validate_repo.py tests --scope 07-agents/99-conversational-agent/tests/test_conversational_agent.py
+python scripts/validate_repo.py tests --scope 07-agents/99-conversational-agent/tests/test_decision_policy.py
+python scripts/validate_repo.py syntax
+python scripts/validate_repo.py links
+```
+
+Choose additional checks by the changed behavior:
+
+- Visual model logic: run the affected simulator/model file too. Names alone
+  do not identify analytical scope: some visual tests are called `test_simulation`
+  or `test_memory_engine` rather than `test_visual_*`.
+- UI state: run the topic AppTest. Days 92, 94 and 100 exercise their apps in
+  `test_visual_exports.py`, `test_visual_lab.py` and `test_lab_exports.py`, respectively.
+  These are headless checks, not browser rendering or media playback.
+- Exports: include the relevant rendering tests. A whole-directory scope includes
+  GIF/PNG/HTML generation, SQLite fixtures and AppTests where present; they use
+  temporary destinations, not curated assets. `--exclude-rendering` leaves
+  unmarked plots, integration, imports and UI work eligible.
+- Full Day 98: install `.[dev,agents]` explicitly beforehand and provide Node.
+  The SDK test creates real local spans with in-memory export; it never starts
+  an external collector. Full Day 99 also requires Node for client parity.
+
+The existing complete CI gate and skip policy are unchanged. A scoped daily
+check does not replace full-topic, repository-wide or remote CI evidence.
+
+The December 7, 2026 read-only review at `cc08a3a` passed 1,379 cases across all
+42 Module 7 test files, including three AppTests, local SDK integration and
+temporary exports; there were no skips or warnings in the inspected logs.
+Serial test commands totaled 712.55 s on that Windows/Python 3.11.14 environment.
+The Day 92 export/AppTest file took 170.27 s, Day 90 exports 96.14 s and Day 91
+exports 95.69 s. Those are dated, different-coverage durations, not benchmark
+speedups or predictions for CI. Documentation edits after that review do not
+constitute a new full test run. Keep the current isolated process/thread limits.
+
 ## What the runner establishes
 
 | Check | Contract | Boundary |

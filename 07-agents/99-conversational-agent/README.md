@@ -46,8 +46,22 @@ python -m pip install -e ".[dev]"
 ```powershell
 python 07-agents/99-conversational-agent/example.py
 python 07-agents/99-conversational-agent/from_scratch.py
+python scripts/validate_repo.py tests --scope 07-agents/99-conversational-agent/tests/test_conversational_agent.py
+python scripts/validate_repo.py tests --scope 07-agents/99-conversational-agent/tests/test_decision_policy.py
+```
+
+Those two files check the analytical application and expected-loss policy.
+For the **complete topic suite**, also put **Node.js on PATH** for the visual
+Python/JavaScript parity test; Python extras do not install Node:
+
+```powershell
+node --version
 python scripts/validate_repo.py tests --scope 07-agents/99-conversational-agent
 ```
+
+The directory scope includes visual models and temporary real exports. See the
+[daily validation map](../../docs/validation.md#daily-agents-checks); a focused
+analytical run must not be reported as complete visual or browser validation.
 
 `example.py` prints JSON and exits unsuccessfully if a scenario check fails.
 The evaluator queries business storage separately from the returned messages.

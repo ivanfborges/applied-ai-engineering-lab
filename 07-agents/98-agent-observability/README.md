@@ -31,15 +31,29 @@ are fixture diagnostics. **Interpretation review by the author remains pending.*
 
 ## Run from the repository root
 
-Python 3.11+; runtime code uses only the standard library. Tests require pytest
+Python 3.11+; the analytical runtime uses only the standard library. Its tests require pytest
 from the canonical repository `dev` extra, installed with
 `python -m pip install -e ".[dev]"` when needed.
 
 ```powershell
 python 07-agents/98-agent-observability/example.py
 python 07-agents/98-agent-observability/from_scratch.py
+python scripts/validate_repo.py tests --scope 07-agents/98-agent-observability/tests/test_observability.py
+```
+
+That is the analytical-only check. The **complete topic suite** also exercises
+the visual simulator, real local OpenTelemetry SDK, JavaScript parity and exports.
+It requires the `agents` extra and **Node.js on PATH**, not just pytest:
+
+```powershell
+python -m pip install -e ".[dev,agents]"  # Explicit setup only when needed.
+node --version
 python scripts/validate_repo.py tests --scope 07-agents/98-agent-observability
 ```
+
+Tests use local mocks and in-memory export, without credentials or network calls.
+See the [daily validation map](../../docs/validation.md#daily-agents-checks)
+to choose a proportional scope; analytical-only success is not full-topic coverage.
 
 `example.py` prints JSON with configuration, summary, per-task outcomes and
 every span. IDs, timings and totals are deterministic within each fresh run.
