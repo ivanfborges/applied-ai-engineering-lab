@@ -13,7 +13,7 @@ do not install Node. Day 86's analytical-only file does not require Node.
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents,mlops]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
 python 06-rag-semantic-search/84-reranking/example.py --prepare-model
@@ -375,6 +375,26 @@ The Day 92 export/AppTest file took 170.27 s, Day 90 exports 96.14 s and Day 91
 exports 95.69 s. Those are dated, different-coverage durations, not benchmark
 speedups or predictions for CI. Documentation edits after that review do not
 constitute a new full test run. Keep the current isolated process/thread limits.
+
+## Daily MLOps checks
+
+Day 101's [MLOps overview](../08-mlops-llmops/101-mlops-overview/) requires
+`.[dev,mlops]` for real local MLflow/SQLite registry integration. Tests create
+temporary databases and artifacts; they require MLflow directly and do not
+skip when it is absent. No tracking server, cloud credentials or LLM is used.
+
+```powershell
+python scripts/validate_repo.py tests --scope 08-mlops-llmops/101-mlops-overview
+python scripts/validate_repo.py syntax
+python scripts/validate_repo.py links
+```
+
+This checks policy boundaries, synthetic split integrity, train-fitted
+preprocessing, conditional registration, pinned-version inference and
+mean-shift calculations. It does not establish deployment, production drift
+detection, rollback or author approval. CI installs the `mlops` extra as part
+of its complete dependency contract; focused local checks are separate from
+a completed remote CI run.
 
 ## What the runner establishes
 

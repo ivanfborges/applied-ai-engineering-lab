@@ -10,7 +10,7 @@ production-oriented reasoning across Data Science and Applied AI Engineering.
 
 ## Current Status
 
-**100 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics and 12 agents topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
+**101 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics, 12 agents topics and 1 MLOps/LLMOps topic.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
 
 Explore [Foundations](00-foundations/) for mathematical and statistical building
 blocks, and [Classical ML](01-classical-machine-learning/) for leakage-aware
@@ -29,9 +29,9 @@ fitting and generalization. [NLP, Transformers and LLMs](05-transformers-llms/)
 connects text representations, attention and training objectives to decoding,
 prompt evaluation and structured-output contracts, with bounded synthetic studies.
 
-- Latest topic: [Day 100 — Practical Agent Project](07-agents/100-agent-project/)
-- Latest module with implemented studies: [Agents and Agentic Workflows](07-agents/) — 12 of 12 topics implemented; interpretation review pending
-- Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/), [Embeddings, Semantic Search and RAG](06-rag-semantic-search/) and [Agents and Agentic Workflows](07-agents/)
+- Latest topic: [Day 101 — MLOps Overview](08-mlops-llmops/101-mlops-overview/)
+- Latest module with implemented studies: [MLOps and LLMOps](08-mlops-llmops/) — 1 of 14 topics implemented; interpretation review pending
+- Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/), [Embeddings, Semantic Search and RAG](06-rag-semantic-search/), [Agents and Agentic Workflows](07-agents/) and [MLOps and LLMOps](08-mlops-llmops/)
 - Full plan: [140-day study roadmap](ROADMAP.md)
 
 Planned modules are not presented as completed work. A module directory is
@@ -61,7 +61,7 @@ inspect its code and tests. For the full curriculum, use the inventory below.
 Interpretations explicitly marked for author review remain pending across the
 [ML module](01-classical-machine-learning/). Implementation and passing tests
 do not approve them on the author's behalf.
-The same distinction applies to the unsupervised, experimentation, deep learning, NLP, embeddings and agents modules:
+The same distinction applies to the unsupervised, experimentation, deep learning, NLP, embeddings, agents and MLOps/LLMOps modules:
 explicitly pending items remain pending; scoped technical reviews are identified
 separately in the [curation record](docs/CURATION.md).
 
@@ -173,6 +173,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 98 | [Agent Observability](07-agents/98-agent-observability/) | Standard-library tracer separates errors, direct costs and evaluated outcomes; separate [visual lab](07-agents/98-agent-observability/VISUAL_LAB.md) adds virtual-time diagnostics and real local OpenTelemetry SDK spans with in-memory export and W3C carrier propagation; no deployed distributed service or LLM benchmark; author interpretation review required |
 | 99 | [Enterprise Conversational Agent Architecture](07-agents/99-conversational-agent/) | TF-IDF evidence, scoped SQLite reads, action/state-bound consent, atomic mock receipts and timeout reconciliation; separate [visual lab](07-agents/99-conversational-agent/VISUAL_LAB.md) replays transaction traces and models routing, retrieval, queues and resource trade-offs; no LLM, remote API or production validation; author interpretation review required |
 | 100 | [Practical Agent Project](07-agents/100-agent-project/) | Standard-library inventory controller plus a separate [interactive visual lab](07-agents/100-agent-project/VISUAL_LAB.md): measured local spans, nine runtime scenarios, paired 10,000-task synthetic evaluation, validation/freshness/outage and cost/latency studies, Streamlit explorer and four inspected previews; 118 topic tests; no LLM, remote API or production validation; interpretation review pending |
+| 101 | [MLOps Overview](08-mlops-llmops/101-mlops-overview/) | Synthetic classification with real local MLflow/SQLite tracking and registry, validation-only selection, test eligibility, version-pinned inference and mean-shift diagnostics; 33 topic tests; no deployment; interpretation review pending |
 
 ## Roadmap
 
@@ -186,7 +187,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 5 | [NLP, Transformers, and LLMs](05-transformers-llms/) | 63–77 | **15/15 studies implemented; interpretation review pending** |
 | 6 | [Embeddings, Semantic Search, and RAG](06-rag-semantic-search/) | 78–88 | **11/11 studies implemented; interpretation review pending** |
 | 7 | [Agents and Agentic Workflows](07-agents/) | 89–100 | **12/12 studies implemented; interpretation review pending** |
-| 8 | MLOps and LLMOps | 101–114 | Planned |
+| 8 | [MLOps and LLMOps](08-mlops-llmops/) | 101–114 | **1/14 studies implemented; interpretation review pending** |
 | 9 | AI System Design | 115–122 | Planned |
 | 10 | Interview Preparation | 123–132 | Planned |
 | 11 | Portfolio Projects | 133–140 | Planned |
@@ -238,7 +239,7 @@ Run all repository quality checks:
 
 ```bash
 python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents]"
+python -m pip install -e ".[dev,imbalance,explainability,boosting,manifold,experimentation,deep-learning,nlp,embeddings,vector-search,agents,mlops]"
 python -m nltk.downloader -d .local/nltk_data wordnet
 python -c "import tiktoken; [tiktoken.get_encoding(n) for n in ('cl100k_base', 'o200k_base')]"
 python 06-rag-semantic-search/78-modern-embeddings/example.py --prepare-model
@@ -307,7 +308,7 @@ applied-ai-engineering-lab/
 ├── 05-transformers-llms/                   # Days 63–77 implemented
 ├── 06-rag-semantic-search/                 # Days 78–88 implemented
 ├── 07-agents/                              # Days 89–100 implemented; interpretation review pending
-├── 08-mlops-llmops/                        # published when started
+├── 08-mlops-llmops/                        # Day 101 implemented; interpretation review pending
 ├── 09-ai-system-design/                    # published when started
 ├── 10-interview-preparation/               # published when started
 └── portfolio-projects/                     # Days 133–140
