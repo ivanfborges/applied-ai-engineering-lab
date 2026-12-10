@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**101 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 1 de MLOps/LLMOps.** O roteiro
+**102 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 2 de MLOps/LLMOps.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,8 +20,8 @@ São oito módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15),
 [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88)
 e [Agentes e workflows agênticos](07-agents/) (**12/12**, Dias 89–100).
-O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **1/14** estudos
-implementados; os Dias 102–114 permanecem planejados.
+O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **2/14** estudos
+implementados. Os Dias 103–114 permanecem planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -35,12 +35,16 @@ decodificação e cache teórico; não medem qualidade de LLM ou serving real.
 O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.md)
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
-O tópico mais recente é o [Dia 101 — MLOps Overview](08-mlops-llmops/101-mlops-overview/).
-O estudo usa classificação sintética com tracking e registry reais em
+O tópico mais recente é o Dia 102 — Feature Stores. O estudo usa dados
+sintéticos para comparar a consulta histórica com duas junções que admitem
+dados futuros e com snapshots online em memória. As interpretações e as políticas
+de disponibilidade e expiração aguardam revisão do autor. [Estudo do Dia 102](08-mlops-llmops/102-feature-stores/)
+
+O Dia 101 — MLOps Overview usa classificação sintética com tracking e registry reais em
 MLflow/SQLite local, seleção pela validação, gate no teste e inferência com
 versão explícita. A suíte do tópico passou em 33 testes locais. O diagnóstico
 de mudança de média é separado de degradação preditiva; não há serviço
-implantado. Limiares e interpretações permanecem pendentes de revisão do autor.
+implantado. Limiares e interpretações permanecem pendentes de revisão do autor. [Estudo do Dia 101](08-mlops-llmops/101-mlops-overview/)
 
 O [Dia 100 — Practical Agent Project](07-agents/100-agent-project/) mantém seu estudo de agente.
 O controlador de estoque usa propostas estritas, permissões de leitura,
