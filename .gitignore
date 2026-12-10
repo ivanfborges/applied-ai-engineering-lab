@@ -519,3 +519,10 @@ outputs/
 !07-agents/100-agent-project/assets/execution_trace_waterfall.png
 !07-agents/100-agent-project/assets/validation_ablation.png
 !07-agents/100-agent-project/assets/preview_manifest.json
+
+# Day 103: selected previews only. Full galleries and registry data stay local.
+08-mlops-llmops/103-model-registry/assets/*
+!08-mlops-llmops/103-model-registry/assets/01_model_lineage.gif
+!08-mlops-llmops/103-model-registry/assets/03_model_promotion_space.png
+!08-mlops-llmops/103-model-registry/assets/04_model_promotion_and_rollback.gif
+!08-mlops-llmops/103-model-registry/assets/preview_manifest.json
