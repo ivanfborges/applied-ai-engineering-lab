@@ -10,7 +10,7 @@ production-oriented reasoning across Data Science and Applied AI Engineering.
 
 ## Current Status
 
-**103 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics, 12 agents topics and 3 MLOps/LLMOps topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
+**104 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics, 12 agents topics and 4 MLOps/LLMOps topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
 
 Explore [Foundations](00-foundations/) for mathematical and statistical building
 blocks, and [Classical ML](01-classical-machine-learning/) for leakage-aware
@@ -29,8 +29,8 @@ fitting and generalization. [NLP, Transformers and LLMs](05-transformers-llms/)
 connects text representations, attention and training objectives to decoding,
 prompt evaluation and structured-output contracts, with bounded synthetic studies.
 
-- Latest topic: [Day 103 — Model Registry and Versioning](08-mlops-llmops/103-model-registry/)
-- Latest module with implemented studies: [MLOps and LLMOps](08-mlops-llmops/) — 3 of 14 topics implemented, with interpretation review pending
+- Latest topic: [Day 104 — Model Serving Patterns](08-mlops-llmops/104-model-serving-patterns/)
+- Latest module with implemented studies: [MLOps and LLMOps](08-mlops-llmops/) — 4 of 14 topics implemented, with interpretation review pending
 - Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/), [Embeddings, Semantic Search and RAG](06-rag-semantic-search/), [Agents and Agentic Workflows](07-agents/) and [MLOps and LLMOps](08-mlops-llmops/)
 - Full plan: [140-day study roadmap](ROADMAP.md)
 
@@ -176,6 +176,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 101 | [MLOps Overview](08-mlops-llmops/101-mlops-overview/) | Synthetic classification with real local MLflow/SQLite tracking and registry, validation-only selection, test eligibility, version-pinned inference and mean-shift diagnostics; 33 topic tests; no deployment; interpretation review pending |
 | 102 | [Feature Stores](08-mlops-llmops/102-feature-stores/) | Synthetic point-in-time lookup with delayed availability, TTL and online snapshots. Compared aligned reads and refresh lag in memory. Interpretation review pending. |
 | 103 | [Model Registry and Versioning](08-mlops-llmops/103-model-registry/) | Two synthetic MLflow model versions with data and code lineage, validation-only selection, pinned recovery and prediction checks. Local SQLite alias history and integrity tests. Interpretation review pending. |
+| 104 | [Model Serving Patterns](08-mlops-llmops/104-model-serving-patterns/) | Shared synthetic scoring across batch, online-style, streamed and deferred delivery. Seeded single-worker queue simulation with analytical comparison. Interpretation review pending. |
 
 ## Roadmap
 
@@ -189,7 +190,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 5 | [NLP, Transformers, and LLMs](05-transformers-llms/) | 63–77 | **15/15 studies implemented; interpretation review pending** |
 | 6 | [Embeddings, Semantic Search, and RAG](06-rag-semantic-search/) | 78–88 | **11/11 studies implemented; interpretation review pending** |
 | 7 | [Agents and Agentic Workflows](07-agents/) | 89–100 | **12/12 studies implemented; interpretation review pending** |
-| 8 | [MLOps and LLMOps](08-mlops-llmops/) | 101–114 | **3/14 studies implemented, with interpretation review pending** |
+| 8 | [MLOps and LLMOps](08-mlops-llmops/) | 101–114 | **4/14 studies implemented, with interpretation review pending** |
 | 9 | AI System Design | 115–122 | Planned |
 | 10 | Interview Preparation | 123–132 | Planned |
 | 11 | Portfolio Projects | 133–140 | Planned |
@@ -310,7 +311,7 @@ applied-ai-engineering-lab/
 ├── 05-transformers-llms/                   # Days 63–77 implemented
 ├── 06-rag-semantic-search/                 # Days 78–88 implemented
 ├── 07-agents/                              # Days 89–100 implemented; interpretation review pending
-├── 08-mlops-llmops/                        # Days 101–103 implemented, with interpretation review pending
+├── 08-mlops-llmops/                        # Days 101–104 implemented, with interpretation review pending
 ├── 09-ai-system-design/                    # published when started
 ├── 10-interview-preparation/               # published when started
 └── portfolio-projects/                     # Days 133–140

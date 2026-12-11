@@ -2,8 +2,8 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 8 covers global Days 101–114. **3 of 14 studies are implemented.**
-Days 104–114 remain planned. Implementation and local automated checks are
+Module 8 covers global Days 101–114. **4 of 14 studies are implemented.**
+Days 105–114 remain planned. Implementation and local automated checks are
 separate from author review of interpretations and from production evidence.
 
 | Day | Implemented study | Evidence and review status |
@@ -11,6 +11,7 @@ separate from author review of interpretations and from production evidence.
 | 101 | [MLOps Overview](101-mlops-overview/) | Synthetic classification, real local MLflow/SQLite tracking and registry, validation-only selection, test gate, version-pinned inference and mean-shift diagnostics; no deployment; author interpretation review required |
 | 102 | [Feature Stores](102-feature-stores/) | Synthetic point-in-time lookup, availability, TTL and materialization. The separate [visual lab](102-feature-stores/VISUAL_LAB.md) replays delayed availability and refresh, compares paired feature parity and plots a chronological model evaluation. Author interpretation review required. |
 | 103 | [Model Registry and Versioning](103-model-registry/) | Shared synthetic dataset and code lineage across two MLflow versions. Validation-only selection, pinned artifact recovery and same-runtime training repeat. A SQLite example exercises alias history and integrity. Author interpretation review required. |
+| 104 | [Model Serving Patterns](104-model-serving-patterns/) | Shared synthetic scoring across offline batch, online-style calls, incremental records and deferred jobs. Seeded single-worker queue simulation with a stationary M/M/1 reference. Author interpretation review required. |
 
 Start with the lifecycle distinction: tracking explains how an artifact was
 produced, a registry identifies available versions, and deployment makes a
@@ -21,6 +22,6 @@ Day 102 follows the data that feeds a model. Historical retrieval accounts for
 when an update became available, and online reads depend on when that update
 was materialized.
 
-Future studies cover serving, APIs, classical ML and LLM
+Future studies cover model APIs, classical ML and LLM
 monitoring, evaluation, CI/CD, cost, latency, observability, security and cloud
 architecture.
