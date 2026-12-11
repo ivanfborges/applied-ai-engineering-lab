@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**106 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 6 de MLOps/LLMOps.** O roteiro
+**107 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 7 de MLOps/LLMOps.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,8 +20,8 @@ São oito módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15),
 [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88)
 e [Agentes e workflows agênticos](07-agents/) (**12/12**, Dias 89–100).
-O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **6/14** estudos
-implementados. Os Dias 107–114 permanecem planejados.
+O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **7/14** estudos
+implementados. Os Dias 108–114 permanecem planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -36,7 +36,13 @@ O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
 
-O tópico mais recente é o Dia 106 — Monitoring Classical ML Models. Cinco
+O tópico mais recente é o Dia 107 — Monitoring LLM Applications. Duas
+janelas sintéticas pareadas comparam cobertura da avaliação, erros factuais,
+apoio nas fontes, toxicidade, latência de cauda e custo de inferência por
+tarefa aceita. A interpretação aguarda revisão do autor.
+[Estudo do Dia 107](08-mlops-llmops/107-monitoring-llm/)
+
+No Dia 106 — Monitoring Classical ML Models, cinco
 cenários sintéticos com regressão logística congelada comparam drift de
 entradas e escores, skew de serving e qualidade medida com rótulos. A
 interpretação aguarda revisão do autor.

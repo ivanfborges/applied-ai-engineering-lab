@@ -2,8 +2,8 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 8 covers global Days 101–114. **6 of 14 studies are implemented.**
-Days 107–114 remain planned. Implementation and local automated checks are
+Module 8 covers global Days 101–114. **7 of 14 studies are implemented.**
+Days 108–114 remain planned. Implementation and local automated checks are
 separate from author review of interpretations and from production evidence.
 
 | Day | Implemented study | Evidence and review status |
@@ -14,6 +14,7 @@ separate from author review of interpretations and from production evidence.
 | 104 | [Model Serving Patterns](104-model-serving-patterns/) | Shared synthetic scoring across offline batch, online-style calls, incremental records and deferred jobs. Seeded single-worker queue simulation with a stationary M/M/1 reference. Author interpretation review required. |
 | 105 | [APIs for ML and AI Systems](105-api-for-ml-ai-systems/) | FastAPI serves synthetic scores over HTTP with strict validation, typed errors, health probes and tested OpenAPI. The notes compare a gRPC schema. Author interpretation review required. |
 | 106 | [Monitoring Classical ML Models](106-monitoring-ml/) | Frozen logistic regression across five paired synthetic scenarios. Compares KS, PSI and Wasserstein-1 with labeled model quality. The separate [visual lab](106-monitoring-ml/VISUAL_LAB.md) adds offline drift experiments and delayed-label replay. Author interpretation review required. |
+| 107 | [Monitoring LLM Applications](107-monitoring-llm/) | Paired synthetic telemetry with a claim audit of the same candidate replies. The [visual lab](107-monitoring-llm/VISUAL_LAB.md) explores evaluator error, tail latency, cost, discrete Pareto trade-offs and a request-level incident replay with asynchronous reviews. Author interpretation review required. |
 
 Start with the lifecycle distinction: tracking explains how an artifact was
 produced, a registry identifies available versions, and deployment makes a
@@ -24,5 +25,5 @@ Day 102 follows the data that feeds a model. Historical retrieval accounts for
 when an update became available, and online reads depend on when that update
 was materialized.
 
-Future studies cover LLM monitoring, evaluation, CI/CD, cost, latency,
+Future studies cover LLM evaluation, CI/CD, cost and latency optimization,
 observability, security and cloud architecture.
