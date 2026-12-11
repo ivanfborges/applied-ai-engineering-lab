@@ -51,7 +51,7 @@ jobs:
       - name: Check installed dependency contract
         run: |
           python -m pip check
-          python -c "import imblearn, shap, xgboost, lightgbm, catboost, umap, statsmodels, torch, nltk, tiktoken, tokenizers, sentencepiece, sentence_transformers, faiss, pydantic, httpx, mlflow"
+          python -c "import imblearn, shap, xgboost, lightgbm, catboost, umap, statsmodels, torch, nltk, tiktoken, tokenizers, sentencepiece, sentence_transformers, faiss, pydantic, httpx, mlflow, fastapi, uvicorn"
 
       - name: Check Python syntax
         run: python scripts/validate_repo.py syntax

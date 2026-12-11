@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API capacity and retry explorer</title>
+<style>
+:root{color-scheme:dark;--bg:#101925;--panel:#182535;--rule:#41536a;--text:#eef5ff;--muted:#b5c6d9;--blue:#56b4ef;--green:#65d3aa;--orange:#ffb35c;--purple:#c0a9ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.55 system-ui,sans-serif}
+main{max-width:75rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{border-bottom:1px solid var(--rule);margin-bottom:1.5rem;padding-bottom:1rem;max-width:60rem}
+h1,h2,h3,p{margin:0 0 .65rem}h1{font-size:clamp(1.65rem,5vw,2.8rem);line-height:1.1}
+h2{font-size:1.2rem}h3{font-size:1rem}p,small{color:var(--muted)}
+.workspace{display:grid;grid-template-columns:minmax(16rem,22rem) minmax(0,1fr);gap:1.25rem}
+section,form{background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:1.15rem}
+section+section{margin-top:1rem}.control{display:grid;grid-template-columns:1fr auto;gap:.25rem .7rem;margin:.7rem 0}
+output{color:var(--blue);font-variant-numeric:tabular-nums}input{grid-column:1/-1;width:100%;accent-color:var(--blue)}
+button{color:var(--text);background:var(--bg);border:1px solid var(--rule);padding:.43rem .8rem;border-radius:.4rem;cursor:pointer}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.2rem,1fr));gap:.6rem;margin:1rem 0}
+dl>div{background:var(--bg);border-radius:.4rem;padding:.6rem .7rem}
+dt{color:var(--muted);font-size:.78rem}dd{margin:0;font-weight:650;font-size:1.12rem;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:2.5rem 1fr 5.3rem;gap:.65rem;align-items:center;font-variant-numeric:tabular-nums}
+.track{background:var(--bg);height:.53rem;border-radius:.3rem}.bar i{display:block;background:var(--purple);height:100%;border-radius:inherit}
+#stability{color:var(--orange)}
+@media(max-width:770px){.workspace{grid-template-columns:1fr}}
+</style>
+<main>
+<header>
+  <h1>API capacity and retry explorer</h1>
+  <p>Change demand and retry policy to see where work accumulates in a finite, synthetic service. Compare it with the stationary single-server reference.</p>
+</header>
+<div class="workspace">
+  <form id="controls">
+    <h2>Workload and service</h2>
+    <div id="sliders"></div>
+    <button type="reset">Reset scenario</button>
+  </form>
+  <div>
+    <section aria-labelledby="simulation-title">
+      <h2 id="simulation-title">Synthetic operations</h2>
+      <p id="setup"></p>
+      <dl id="simulation"></dl>
+      <h3>Successful response latency</h3>
+      <div id="percentiles"></div>
+    </section>
+    <section aria-labelledby="analysis-title">
+      <h2 id="analysis-title">Analytical M/M/1 reference</h2>
+      <p>One server, Poisson arrivals, exponential service and an unlimited queue. This reference omits retries, network time and the selected worker count.</p>
+      <dl id="analysis"></dl>
+      <p id="stability" role="status"></p>
+    </section>
+  </div>
+</div>
+</main>
+<script>
+"use strict";
+const seed = /* run seed */ 42;
+const count = /* run count */ 420;
+const deadline = 2.5;
+const fields = [
+  ["arrival", "Arrival rate", 2, 50, 1, 12, "req/s"],
+  ["capacity", "Nominal service capacity per worker", 5, 40, 1, 18, "req/s"],
+  ["inference", "Mean inference floor", 10, 200, 5, 50, "ms"],
+  ["network", "Round-trip network delay", 0, 160, 5, 30, "ms"],
+  ["workers", "Concurrency limit", 1, 8, 1, 2, "workers"],
+  ["failure", "Dependency failure probability", 0, 60, 1, 12, "%"],
+  ["retries", "Maximum retry attempts", 0, 5, 1, 2, "retries"],
+  ["initial", "Initial retry delay", 25, 300, 5, 100, "ms"],
+  ["cap", "Backoff cap", 100, 1500, 25, 600, "ms"],
+];
+const controls = document.getElementById("controls");
+const sliders = document.getElementById("sliders");
+for (const [id, name, min, max, step, initial, unit] of fields) {
+  const block = document.createElement("div");
+  block.className = "control";
+  block.innerHTML = '<label for="' + id + '">' + name + '</label><output for="' + id + '"></output>' +
+    '<input id="' + id + '" type="range" min="' + min + '" max="' + max +
+    '" step="' + step + '" value="' + initial + '" aria-label="' + name + ' (' + unit + ')">';
+  sliders.append(block);
+}
+
+function rng(initial) {
+  let state = initial >>> 0;
+  return () => {
+    state = (Math.imul(1664525, state) + 1013904223) >>> 0;
+    return (state + 0.5) / 4294967296;
+  };
+}
+
+function percentile(values, q) {
+  if (!values.length) return null;
+  const rank = (values.length - 1) * q, left = Math.floor(rank);
+  return values[left] + (rank - left) * (values[Math.ceil(rank)] - values[left]);
+}
+
+function simulate(cfg, meanService) {
+  const arrivals = rng(seed), draws = rng(seed ^ 0x746daf91);
+  const events = [], successTimes = [];
+  let queue = [], busy = 0, inFlight = 0, retries = 0, completed = 0;
+  let queueArea = 0, busyArea = 0, workArea = 0, now = 0;
+  const network = cfg.network / 2000;
+
+  function add(time, type, job, attempt = 0, failed = false) {
+    let lo = 0, hi = events.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >>> 1;
+      if (events[mid].time <= time) lo = mid + 1;
+      else hi = mid;
+    }
+    events.splice(lo, 0, {time, type, job, attempt, failed});
+  }
+
+  function settle(job, success) {
+    job.done = true;
+    inFlight--;
+    completed++;
+    if (success) successTimes.push(now - job.offer);
+  }
+
+  function startWaiting() {
+    while (busy < cfg.workers && queue.length) {
+      const {job, attempt} = queue.shift();
+      if (job.done) continue;
+      busy++;
+      const service = -Math.log(1 - draws()) * meanService;
+      add(now + service, "finish", job, attempt, draws() < cfg.failure / 100);
+    }
+  }
+
+  let offer = 0;
+  for (let i = 0; i < count; i++) {
+    offer += -Math.log(1 - arrivals()) / cfg.arrival;
+    const job = {offer, until: offer + deadline, done: false};
+    add(offer, "offer", job);
+  }
+
+  while (events.length) {
+    const event = events.shift(), {time, type, job, attempt, failed} = event;
+    const duration = time - now;
+    queueArea += duration * queue.length;
+    busyArea += duration * busy;
+    workArea += duration * inFlight;
+    now = time;
+    if (type === "offer") {
+      inFlight++;
+      add(now + network, "queue", job);
+      add(job.until, "expire", job);
+    } else if (type === "finish") {
+      busy--;
+      if (!job.done && now + network <= job.until) add(now + network, "reply", job, attempt, failed);
+    } else if (!job.done && type === "queue") {
+      if (attempt) retries++;
+      queue.push(event);
+    } else if (!job.done && type === "reply") {
+      if (!failed) {
+        settle(job, true);
+      } else if (attempt >= cfg.retries) {
+        settle(job, false);
+      } else {
+        const delay = draws() * Math.min(cfg.cap, cfg.initial * 2 ** attempt) / 1000;
+        if (now + delay + network < job.until) add(now + delay + network, "queue", job, attempt + 1);
+        else settle(job, false);
+      }
+    } else if (!job.done && type === "expire") {
+      settle(job, false);
+      queue = queue.filter(item => item.job !== job);
+    }
+    startWaiting();
+    if (completed === count && busy === 0) break;
+  }
+  successTimes.sort((a, b) => a - b);
+  return {
+    succeeded: successTimes.length, throughput: successTimes.length / now,
+    error: (count - successTimes.length) / count, utilization: busyArea / (cfg.workers * now),
+    queue: queueArea / now, inFlight: workArea / now, retries,
+    mean: successTimes.length ? successTimes.reduce((a, b) => a + b, 0) / successTimes.length : null,
+    quantiles: [0.5, 0.95, 0.99].map(q => percentile(successTimes, q)),
+  };
+}
+
+function metricList(id, rows) {
+  document.getElementById(id).innerHTML = rows.map(([key, value]) =>
+    "<div><dt>" + key + "</dt><dd>" + value + "</dd></div>").join("");
+}
+const ms = value => value === null ? "—" : (value * 1000).toFixed(0) + " ms";
+const percent = value => (value * 100).toFixed(1) + "%";
+
+function render() {
+  const cfg = {};
+  for (const [id, , , , , , unit] of fields) {
+    cfg[id] = document.getElementById(id).valueAsNumber;
+    sliders.querySelector('output[for="' + id + '"]').textContent = cfg[id] + " " + unit;
+  }
+  const meanService = Math.max(1 / cfg.capacity, cfg.inference / 1000);
+  const mu = 1 / meanService;
+  const result = simulate(cfg, meanService);
+  document.getElementById("setup").textContent =
+    count + " offered operations, seed " + seed + ", exponential service with mean " + ms(meanService) +
+    ", 2.5 s deadline, full-jitter retries. Window runs from time zero to terminal outcomes and active worker drain.";
+  metricList("simulation", [
+    ["Successful throughput", result.throughput.toFixed(1) + " req/s"], ["Worker occupancy", percent(result.utilization)],
+    ["Mean queue", result.queue.toFixed(1)], ["Mean operations in flight", result.inFlight.toFixed(1)],
+    ["Terminal error rate", percent(result.error)], ["Retry attempts admitted", result.retries],
+    ["Successful mean latency", ms(result.mean)], ["Successful operations", result.succeeded + " / " + count],
+  ]);
+  const max = Math.max(0.001, ...result.quantiles);
+  document.getElementById("percentiles").innerHTML = result.quantiles.map((value, index) =>
+    '<div class="bar"><span>' + ["p50", "p95", "p99"][index] +
+    '</span><div class="track"><i style="width:' + (value === null ? 0 : 100 * value / max) +
+    '%"></i></div><span>' + ms(value) + '</span></div>').join("");
+  const rho = cfg.arrival / mu, stable = cfg.arrival < mu;
+  const response = stable ? 1 / (mu - cfg.arrival) : null;
+  metricList("analysis", [
+    ["Service rate μ", mu.toFixed(1) + " req/s"], ["Offered load λ/μ", percent(rho)],
+    ["Mean response W", ms(response)], ["Mean queued wait Wq", ms(stable ? rho * response : null)],
+    ["Mean in flight L", stable ? (cfg.arrival * response).toFixed(2) : "—"],
+  ]);
+  document.getElementById("stability").textContent = stable ? "Stationary reference: λ < μ."
+    : "Unstable single-server reference: λ ≥ μ. No finite stationary mean.";
+}
+
+let frame = null;
+function schedule() {
+  if (frame === null) frame = requestAnimationFrame(() => { frame = null; render(); });
+}
+controls.addEventListener("input", schedule);
+controls.addEventListener("reset", schedule);
+controls.addEventListener("submit", event => event.preventDefault());
+render();
+</script>
+</html>

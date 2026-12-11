@@ -396,6 +396,12 @@ detection, rollback or author approval. CI installs the `mlops` extra as part
 of its complete dependency contract; focused local checks are separate from
 a completed remote CI run.
 
+Day 105's [inference API](../08-mlops-llmops/105-api-for-ml-ai-systems/)
+uses the same `.[dev,mlops]` extra for FastAPI, Pydantic, Uvicorn and HTTPX.
+Run its tests with `python scripts/validate_repo.py tests --scope 08-mlops-llmops/105-api-for-ml-ai-systems`.
+The tests send in-process ASGI requests and require no service listener.
+The topic README shows the separate Uvicorn loopback example.
+
 ## What the runner establishes
 
 | Check | Contract | Boundary |
