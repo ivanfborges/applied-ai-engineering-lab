@@ -10,7 +10,7 @@ production-oriented reasoning across Data Science and Applied AI Engineering.
 
 ## Current Status
 
-**107 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics, 12 agents topics and 7 MLOps/LLMOps topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
+**108 implemented studies: 15 foundations, 20 classical ML topics, 9 unsupervised learning/recommender topics, 8 experimentation topics, 10 deep learning topics, 15 NLP/Transformers/LLMs topics, 11 embeddings/semantic search/RAG topics, 12 agents topics and 8 MLOps/LLMOps topics.** The 140-topic roadmap is a learning plan, not 140 delivered projects. Numerical implementations, reported observations and author-reviewed conclusions have different evidence requirements; see the [curation record](docs/CURATION.md).
 
 Explore [Foundations](00-foundations/) for mathematical and statistical building
 blocks, and [Classical ML](01-classical-machine-learning/) for leakage-aware
@@ -29,8 +29,8 @@ fitting and generalization. [NLP, Transformers and LLMs](05-transformers-llms/)
 connects text representations, attention and training objectives to decoding,
 prompt evaluation and structured-output contracts, with bounded synthetic studies.
 
-- Latest topic: [Day 107 — Monitoring LLM Applications](08-mlops-llmops/107-monitoring-llm/)
-- Latest module with implemented studies: [MLOps and LLMOps](08-mlops-llmops/) — 7 of 14 topics implemented, with interpretation review pending
+- Latest topic: [Day 108 — LLM Evaluation](08-mlops-llmops/108-llm-evaluation/)
+- Latest module with implemented studies: [MLOps and LLMOps](08-mlops-llmops/) — 8 of 14 topics implemented, with interpretation review pending
 - Modules with implemented studies: [Foundations](00-foundations/), [Classical Machine Learning](01-classical-machine-learning/), [Unsupervised Learning and Recommender Systems](02-unsupervised-recommender-systems/), [Experimentation, Causality and Product Thinking](03-statistics-experimentation/), [Deep Learning](04-deep-learning/), [NLP, Transformers and LLMs](05-transformers-llms/), [Embeddings, Semantic Search and RAG](06-rag-semantic-search/), [Agents and Agentic Workflows](07-agents/) and [MLOps and LLMOps](08-mlops-llmops/)
 - Full plan: [140-day study roadmap](ROADMAP.md)
 
@@ -180,6 +180,7 @@ and [Rio Airbnb geospatial ML study](https://github.com/ivanfborges/eng_dados-an
 | 105 | [APIs for ML and AI Systems](08-mlops-llmops/105-api-for-ml-ai-systems/) | FastAPI contract for synthetic scoring, with strict validation, structured errors, readiness and OpenAPI checks. gRPC contract comparison in the notes. Interpretation review pending. |
 | 106 | [Monitoring Classical ML Models](08-mlops-llmops/106-monitoring-ml/) | Five paired synthetic scenarios compare input and score drift, serving skew and labeled model quality. Tested educational PSI and frozen-model controls. Interpretation review pending. |
 | 107 | [Monitoring LLM Applications](08-mlops-llmops/107-monitoring-llm/) | Paired synthetic windows track claim review coverage, hallucination, groundedness, toxicity, tail latency and inference cost per accepted task. Interpretation review pending. |
+| 108 | [LLM Evaluation](08-mlops-llmops/108-llm-evaluation/) | Paired golden-case regression, critical-case gate, bootstrap and simulated judge calibration. Interpretation review pending. |
 
 ## Roadmap
 
@@ -314,7 +315,7 @@ applied-ai-engineering-lab/
 ├── 05-transformers-llms/                   # Days 63–77 implemented
 ├── 06-rag-semantic-search/                 # Days 78–88 implemented
 ├── 07-agents/                              # Days 89–100 implemented; interpretation review pending
-├── 08-mlops-llmops/                        # Days 101–107 implemented, with interpretation review pending
+├── 08-mlops-llmops/                        # Days 101–108 implemented, with interpretation review pending
 ├── 09-ai-system-design/                    # published when started
 ├── 10-interview-preparation/               # published when started
 └── portfolio-projects/                     # Days 133–140
