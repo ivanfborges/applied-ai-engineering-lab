@@ -6,7 +6,7 @@ Laboratório público de estudos de Ciência de Dados e IA aplicada, com apoio d
 IA na pesquisa, implementação e edição. Conecta teoria, código executável,
 experimentos sintéticos, visualizações e testes.
 
-**109 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 9 de MLOps/LLMOps.** O roteiro
+**110 estudos implementados: 15 de fundamentos, 20 de ML clássico, 9 de aprendizado não supervisionado/recomendação, 8 de experimentação, 10 de deep learning, 15 de NLP/Transformers/LLMs, 11 de embeddings/busca semântica/RAG, 12 de agentes e 10 de MLOps/LLMOps.** O roteiro
 de 140 tópicos é um plano de aprendizado. As próximas áreas não são projetos
 já entregues. [Inventário completo em inglês](README.md#implemented-studies)
 e [roteiro](ROADMAP.md).
@@ -20,8 +20,8 @@ São oito módulos com todos os tópicos implementados:
 [NLP, Transformers e LLMs](05-transformers-llms/) (15/15),
 [Embeddings, busca semântica e RAG](06-rag-semantic-search/) (11/11, Dias 78–88)
 e [Agentes e workflows agênticos](07-agents/) (**12/12**, Dias 89–100).
-O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **9/14** estudos
-implementados. Os Dias 110–114 permanecem planejados.
+O nono módulo, [MLOps e LLMOps](08-mlops-llmops/), tem **10/14** estudos
+implementados. Os Dias 111–114 permanecem planejados.
 A revisão das interpretações permanece separada da implementação.
 
 Os estudos conectam implementação numérica, avaliação sem vazamento,
@@ -36,7 +36,12 @@ O [guia visual do Dia 76](05-transformers-llms/76-prompt-engineering/VISUAL_LAB.
 distingue simulação, replay e adaptador opcional de provedor: implementação não
 é evidência de comparação executada com um modelo.
 
-O tópico mais recente é o Dia 109 — CI/CD for ML and LLM Apps. Dois candidatos
+O tópico mais recente é o Dia 110 — Cost Optimization in GenAI. A simulação
+pareada compara orçamento de tokens, cache de prefixo, roteamento, tarifa em lote
+e fallback pelo custo e pelo sucesso das tarefas. A interpretação aguarda
+revisão do autor. [Estudo do Dia 110](08-mlops-llmops/110-cost-optimization/)
+
+No Dia 109 — CI/CD for ML and LLM Apps, dois candidatos
 sintéticos passam pelas mesmas verificações funcionais. O gate de avaliação
 bloqueia o candidato regredido. A interpretação aguarda revisão do autor.
 [Estudo do Dia 109](08-mlops-llmops/109-ci-cd-for-ml-llm-apps/)

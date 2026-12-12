@@ -2,8 +2,8 @@
 
 [Repository overview](../README.md) · [Full roadmap](../ROADMAP.md)
 
-Module 8 covers global Days 101–114. **9 of 14 studies are implemented.**
-Days 110–114 remain planned. Implementation and local automated checks are
+Module 8 covers global Days 101–114. **10 of 14 studies are implemented.**
+Days 111–114 remain planned. Implementation and local automated checks are
 separate from author review of interpretations and from production evidence.
 
 | Day | Implemented study | Evidence and review status |
@@ -17,6 +17,7 @@ separate from author review of interpretations and from production evidence.
 | 107 | [Monitoring LLM Applications](107-monitoring-llm/) | Paired synthetic telemetry with a claim audit of the same candidate replies. The [visual lab](107-monitoring-llm/VISUAL_LAB.md) explores evaluator error, tail latency, cost, discrete Pareto trade-offs and a request-level incident replay with asynchronous reviews. Author interpretation review required. |
 | 108 | [LLM Evaluation](108-llm-evaluation/) | Synthetic golden-case pairs expose a critical regression, quantify uncertainty and calibrate a simulated judge against fixture labels. Author interpretation review required. |
 | 109 | [CI/CD for ML and LLM Apps](109-ci-cd-for-ml-llm-apps/) | Synthetic release checks enforce behavioral gates with process exit codes. A paired bootstrap illustrates uncertainty about non-regression. Author interpretation review required. |
+| 110 | [Cost Optimization in GenAI](110-cost-optimization/) | Eight policies on one synthetic workload compare token budgets, prefix caching, routing, batch tariffs and fallback. Outcomes include hard-slice success and spend-cap blocks. Author interpretation review required. |
 
 Start with the lifecycle distinction: tracking explains how an artifact was
 produced, a registry identifies available versions, and deployment makes a
@@ -27,5 +28,5 @@ Day 102 follows the data that feeds a model. Historical retrieval accounts for
 when an update became available, and online reads depend on when that update
 was materialized.
 
-Future studies cover cost and latency optimization,
-observability, security and cloud architecture.
+Future studies cover latency optimization, observability, security and cloud
+architecture.
